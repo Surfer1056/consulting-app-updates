@@ -1,8 +1,8 @@
 {
- "ver": 255,
+ "ver": 256,
  "shell": 2,
- "file": "patch-255.html.gz",
- "sha256": "eff4ff0e2bb0bafc9e98c93a3f384ce1b23e0db0bf2e7659cfe1f30708d4ebef",
- "sig": "Rwf8Pbwe3feRFyDllVa7uQ7vGQhAwL1G5pTwJ2/uEF1KoTNo3fuAWcqBvpVrkozo3uXC2KRYC+g2ouYpcWFMDA==",
- "notes": "간병 점수: 간병인 지원 100%, 일당형 최대 85%\n비교표 증감에 '간병인 지원' 표시와 설명 추가"
+ "file": "patch-256.html.gz",
+ "sha256": "1ceafcd542aa2f15541e85276c0697d33bdbe337e90eea86926f2aaf5ed3b807",
+ "sig": "nnp/aEm6g9TxfdSzseI+/AXrYFyyitzuzaWx7D5VIiS1I0EI9p028Fmd/9t7c1POi2UB4EGq4MKIDjjjulAECg==",
+ "notes": "업데이트 안내 창: 닫기(✕) 버튼 추가\n적용 중 표시와 완료 알림 추가"
 }
