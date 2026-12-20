@@ -1,8 +1,8 @@
 {
- "ver": 259,
+ "ver": 260,
  "shell": 2,
- "file": "patch-259.html.gz",
- "sha256": "6f4c64ba8583d04dce4b472f0768d802e0944a10b33530217fb0c94cf584958f",
- "sig": "2t/LgZGbkeqUKewbp0Zqb+xF7YKIC3HtERpT56Mg69YwXU7E9E3cC9tkD5orXBLP4g7e/lpzud+/Z91ne2qMDw==",
- "notes": "A4 바로 인쇄: 미리보기 그대로 여러 장을 한 번에 인쇄\n고객 보장분석 자동 저장"
+ "file": "patch-260.html.gz",
+ "sha256": "0c03be5190d7847bddc82b07d84736f8e9c83b17414d8384e2c0ea6af1ac911f",
+ "sig": "HBFIjMkn431PR6sPsqvURo06UqPVjvv808FbRBfyOkYDimUh/Y2ZnpQ8JzJkWSEjINNtmVMtBXfpaSCNI65kDQ==",
+ "notes": "제목 옆 문구 직접 입력 ([1페이지] 대신 플랜 이름)\n가입제안서 조합(A안·B안)마다 따로 기억\nA4 바로 인쇄"
 }
