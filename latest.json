@@ -1,8 +1,8 @@
 {
- "ver": 263,
+ "ver": 264,
  "shell": 2,
- "file": "patch-263.html.gz",
- "sha256": "661b98a4318874458e86b4a1989cdaf72e5086d4de7e0688cfb1ff0e21d4dd9a",
- "sig": "kx5l4fKxwEoP808VdunhAeWWlfKmzRw7cKJo1UNEr3NLpOfb4pKRCFk3gj5eKEM/jgu646pehTtmdwIsuaw/AQ==",
- "notes": "A4 바로 인쇄 선명하게: 그림이 아닌 글자 그대로 인쇄 (작은 글자도 또렷)\nA4 인쇄용 PDF 해상도 300dpi로 올림"
+ "file": "patch-264.html.gz",
+ "sha256": "1b84eaf3dce6cfb8934805a7dd882806d2535b7e49a5e902304440334aa3b2d9",
+ "sig": "AnPfmBliecPrYrnkN0rkfL8S62RyyFyfe5D6qbiBdTjt0zxnFzWDnBeAkn5kjvJrfVPfrVtqn8i6Q74G9O9RBg==",
+ "notes": "A4 인쇄에서 비교표 아래 설명 상자 빼고 표를 더 크게\nA4 바로 인쇄 선명하게 (글자 그대로 인쇄)"
 }
