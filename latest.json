@@ -1,8 +1,8 @@
 {
- "ver": 257,
+ "ver": 258,
  "shell": 2,
- "file": "patch-257.html.gz",
- "sha256": "b1a8a5f9d88190e0818f49449df0c30cab50aabfd13dc99de5bf81d531ec72bc",
- "sig": "rEsxo9WBlYKPCHgsqOR/yehdbs5sQDkxLApDlwsgj8hmmodIfxSvHpDerxeFDodf2rrtt1Ts0vNgyzwRQA52BQ==",
- "notes": "계약 목록을 신규 가입제안서·기존 계약으로 나눔 (각각 접기)\n꺼 둔 가입제안서는 신규 목록 안에 그대로"
+ "file": "patch-258.html.gz",
+ "sha256": "6c262812960b17d42b808c489784ed4002d2dc366f03d93d09fb3de5e57a84c5",
+ "sig": "Vln4ZYV0gi9nt9CTAw4p/xrlNvxoP3C8KbkRDyxh2QipBRkwMrthe84FsYMlA+jl24HZBTU7IeRNbpcjpelICw==",
+ "notes": "고객 보장분석 자동 저장 (저장·불러온 고객은 바꾼 내용 바로 저장)\n신규 가입제안서·꺼 둔 가입제안서도 함께 저장\n계약 목록 신규·기존 분리, 접기"
 }
