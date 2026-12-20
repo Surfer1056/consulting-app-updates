@@ -1,8 +1,8 @@
 {
- "ver": 253,
+ "ver": 254,
  "shell": 2,
- "file": "patch-253.html.gz",
- "sha256": "325552afc628c067defad111092034f884500c15344f043c82ff8b54fadaa64a",
- "sig": "4IPcQtm/dop9r+LPDas4WBn1j4tF7OsN6pbzvg3RJ96IveJSTi78x2PYhqz4aOvMt/en31P02h5TmZ59ZQpUDg==",
- "notes": "프로그램 안 업데이트 기능 추가\n설계안 A·B 반영 ON/OFF\n간호간병(간병인지원형) 인식"
+ "file": "patch-254.html.gz",
+ "sha256": "5931d72af4aca08514f2f5394f8c9e0a7b85a5e72e732d9b9a69956b867443ef",
+ "sig": "kTZbEbx2xgsJpCRpD6XEz+qeXoosOhtTKYr9iqTQo9pEn77HW53CB8trfSurxvUNULmrVt6y93ZjxFQr7RkzCQ==",
+ "notes": "메리츠 간병인지원: 요양병원 간병인도 지원으로 표시\n13만·8만 플랜 간병 점수 바로잡음"
 }
