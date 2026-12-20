@@ -1,8 +1,8 @@
 {
- "ver": 261,
+ "ver": 262,
  "shell": 2,
- "file": "patch-261.html.gz",
- "sha256": "fcfafdada4bbc6786408458668c1c1383c86e78cd18c3bd603a4b1dffd4eee7f",
- "sig": "76t9M34xUFpgqRHWnxVQ69JxsOx3mkRPMLzkD+JC926whtQCL6R4ZzvftxmLsJhb2kP52mTfn2h+KMFZ4HT5Bw==",
- "notes": "비교표: 기존·변경 후 판정을 따로 바꾸기 (변경 후를 바꿔도 기존은 그대로)\n직접 바꾼 판정이 보장 점수(육각형)에도 반영\n제목 옆 문구 직접 입력"
+ "file": "patch-262.html.gz",
+ "sha256": "575d9a96c43fbfbc4a240c4f35b855b4e7c80c3c4152a84ce649ab6eb1d9a585",
+ "sig": "OmVDPk7bwqR3+usV3kO18il8WhrNFFaxH9M9750+teL4Aia2LGZE2XE5GeImzwIeOxlurx9Wo9cmv9giRGnaAg==",
+ "notes": "가입제안서 암수술비(체증형 포함) → 일반암 수술에 반영\n비교표: 기존·변경 후 판정 따로 바꾸기"
 }
