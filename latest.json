@@ -1,8 +1,8 @@
 {
- "ver": 258,
+ "ver": 259,
  "shell": 2,
- "file": "patch-258.html.gz",
- "sha256": "6c262812960b17d42b808c489784ed4002d2dc366f03d93d09fb3de5e57a84c5",
- "sig": "Vln4ZYV0gi9nt9CTAw4p/xrlNvxoP3C8KbkRDyxh2QipBRkwMrthe84FsYMlA+jl24HZBTU7IeRNbpcjpelICw==",
- "notes": "고객 보장분석 자동 저장 (저장·불러온 고객은 바꾼 내용 바로 저장)\n신규 가입제안서·꺼 둔 가입제안서도 함께 저장\n계약 목록 신규·기존 분리, 접기"
+ "file": "patch-259.html.gz",
+ "sha256": "6f4c64ba8583d04dce4b472f0768d802e0944a10b33530217fb0c94cf584958f",
+ "sig": "2t/LgZGbkeqUKewbp0Zqb+xF7YKIC3HtERpT56Mg69YwXU7E9E3cC9tkD5orXBLP4g7e/lpzud+/Z91ne2qMDw==",
+ "notes": "A4 바로 인쇄: 미리보기 그대로 여러 장을 한 번에 인쇄\n고객 보장분석 자동 저장"
 }
