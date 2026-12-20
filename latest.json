@@ -1,8 +1,8 @@
 {
- "ver": 256,
+ "ver": 257,
  "shell": 2,
- "file": "patch-256.html.gz",
- "sha256": "1ceafcd542aa2f15541e85276c0697d33bdbe337e90eea86926f2aaf5ed3b807",
- "sig": "nnp/aEm6g9TxfdSzseI+/AXrYFyyitzuzaWx7D5VIiS1I0EI9p028Fmd/9t7c1POi2UB4EGq4MKIDjjjulAECg==",
- "notes": "업데이트 안내 창: 닫기(✕) 버튼 추가\n적용 중 표시와 완료 알림 추가"
+ "file": "patch-257.html.gz",
+ "sha256": "b1a8a5f9d88190e0818f49449df0c30cab50aabfd13dc99de5bf81d531ec72bc",
+ "sig": "rEsxo9WBlYKPCHgsqOR/yehdbs5sQDkxLApDlwsgj8hmmodIfxSvHpDerxeFDodf2rrtt1Ts0vNgyzwRQA52BQ==",
+ "notes": "계약 목록을 신규 가입제안서·기존 계약으로 나눔 (각각 접기)\n꺼 둔 가입제안서는 신규 목록 안에 그대로"
 }
