@@ -1,8 +1,8 @@
 {
- "ver": 262,
+ "ver": 263,
  "shell": 2,
- "file": "patch-262.html.gz",
- "sha256": "575d9a96c43fbfbc4a240c4f35b855b4e7c80c3c4152a84ce649ab6eb1d9a585",
- "sig": "OmVDPk7bwqR3+usV3kO18il8WhrNFFaxH9M9750+teL4Aia2LGZE2XE5GeImzwIeOxlurx9Wo9cmv9giRGnaAg==",
- "notes": "가입제안서 암수술비(체증형 포함) → 일반암 수술에 반영\n비교표: 기존·변경 후 판정 따로 바꾸기"
+ "file": "patch-263.html.gz",
+ "sha256": "661b98a4318874458e86b4a1989cdaf72e5086d4de7e0688cfb1ff0e21d4dd9a",
+ "sig": "kx5l4fKxwEoP808VdunhAeWWlfKmzRw7cKJo1UNEr3NLpOfb4pKRCFk3gj5eKEM/jgu646pehTtmdwIsuaw/AQ==",
+ "notes": "A4 바로 인쇄 선명하게: 그림이 아닌 글자 그대로 인쇄 (작은 글자도 또렷)\nA4 인쇄용 PDF 해상도 300dpi로 올림"
 }
