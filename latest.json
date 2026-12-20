@@ -1,8 +1,8 @@
 {
- "ver": 254,
+ "ver": 255,
  "shell": 2,
- "file": "patch-254.html.gz",
- "sha256": "5931d72af4aca08514f2f5394f8c9e0a7b85a5e72e732d9b9a69956b867443ef",
- "sig": "kTZbEbx2xgsJpCRpD6XEz+qeXoosOhtTKYr9iqTQo9pEn77HW53CB8trfSurxvUNULmrVt6y93ZjxFQr7RkzCQ==",
- "notes": "메리츠 간병인지원: 요양병원 간병인도 지원으로 표시\n13만·8만 플랜 간병 점수 바로잡음"
+ "file": "patch-255.html.gz",
+ "sha256": "eff4ff0e2bb0bafc9e98c93a3f384ce1b23e0db0bf2e7659cfe1f30708d4ebef",
+ "sig": "Rwf8Pbwe3feRFyDllVa7uQ7vGQhAwL1G5pTwJ2/uEF1KoTNo3fuAWcqBvpVrkozo3uXC2KRYC+g2ouYpcWFMDA==",
+ "notes": "간병 점수: 간병인 지원 100%, 일당형 최대 85%\n비교표 증감에 '간병인 지원' 표시와 설명 추가"
 }
