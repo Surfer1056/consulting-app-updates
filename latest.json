@@ -1,8 +1,8 @@
 {
- "ver": 267,
+ "ver": 268,
  "shell": 2,
- "file": "patch-267.html.gz",
- "sha256": "f9cde18b7335250760b7ed727c60db4e657499516e26391a2da981db7d65dbef",
- "sig": "31nhcfF3f9O4owmY7RRCO2Pf9Q18VrKXprt+dr+Sj+5rlbmwQK203YIbqTy9GXrnYAt9vjQ1g+hDjNosBk+nDw==",
- "notes": "A4 인쇄: 상품 5개씩 · 한 장에 / 상품 5개씩 · 크게 두 가지\n점검 의견·사유를 제목 옆에 모아서 표시"
+ "file": "patch-268.html.gz",
+ "sha256": "f9a1809634064bab15b67a212b69a8fea9929ead1307012dfd798ce7294984a2",
+ "sig": "z61nDv/ZGAf7FjprO2flqrJTkxhWjtf2jMkhtBq5TNPHyRoE/aOemOKYLeOyeCrIqKsz7apOFvjSXJ0vUbBoCQ==",
+ "notes": "A4 인쇄: 상품 개수 −/+ 조절 (2~10개)\n표 정리: 암 통합치료비 줄 제거, 비급여 표적·면역 → 비급여 항암 약물, 비급여 양성자 → 비급여 항암 방사선"
 }
