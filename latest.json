@@ -1,8 +1,8 @@
 {
- "ver": 277,
+ "ver": 278,
  "shell": 2,
- "file": "patch-277.html.gz",
- "sha256": "3d031e00f1be4df8a97237ce2cc9068d105ac4f5329d62d4569ffafbf37c97e2",
- "sig": "TlWl6n+AyXUEOSwcnirMvUkUNTNGGAC0/DGx6TyQVkoQgVijyGDUCYx/P4I8s74HcEw+ZyDG+gIQDYbdUNXnCw==",
- "notes": "보장 간단 진단 메뉴 없앰 (기존 보험 점검으로 열림)"
+ "file": "patch-278.html.gz",
+ "sha256": "403f77649da9389e64e5a562da8bb5aeaaa20fd441330e61f5b77093a5ca5bc8",
+ "sig": "B49osjlkXxGvWB8rDQS10wTAelliEYtyae+Sd0wlOH4ubPi0XwDL4eXXHZwSkjEGaHxbt1KkI/HCEgyPJFxNAw==",
+ "notes": "비교표: 해지·신규 상품을 짧게 (예: AIA 암+뇌+심장(갱신형)) + 총 N건\n기존 보험료 글씨 진하게, 갱신형 비중·늘어난/줄어든 항목 칸 제거"
 }
