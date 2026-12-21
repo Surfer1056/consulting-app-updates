@@ -1,8 +1,8 @@
 {
- "ver": 265,
+ "ver": 266,
  "shell": 2,
- "file": "patch-265.html.gz",
- "sha256": "3aa0c2472ed63b7d80257428053c45a1ee3bf58dce3fca7505485dd0752db6f8",
- "sig": "w7GrSGJ+6GxBTLx8701aFhKRfXnvKCQJWoAspmdLCIvX+lUdSCcuy3WA7NzqTGZSm6Cy/vSuz9E6vnvMBwSpAA==",
- "notes": "제목 옆 [1페이지] 없앰 (직접 적은 문구만 표시)\nA4 인쇄 선명하게 · 설명 상자 인쇄 제외"
+ "file": "patch-266.html.gz",
+ "sha256": "f3ae88bd2abd97bda30624d30e02d25601aed05630ab08e7749dc5abf9511313",
+ "sig": "r/sjsn9KfEloeMP2PThjhE85FiG7VDgA5G30hTjCMRU6I6IUHIm9lI8BakYfcegzQ4jYkYueddLPFLrWPwvSBQ==",
+ "notes": "A4 인쇄: 상품 5개씩 (글자 크게) 선택 추가\n인쇄할 때 점검 의견·사유를 제목 옆에 모아서 표시"
 }
