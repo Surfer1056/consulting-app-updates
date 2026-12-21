@@ -1,8 +1,8 @@
 {
- "ver": 282,
+ "ver": 283,
  "shell": 2,
- "file": "patch-282.html.gz",
- "sha256": "903154f7cdebdfa095b3b57b01bc65ddaaf1bee3fceb9a6c51577a40b0034bdf",
- "sig": "EA8tJQPiBGFoV6YPbMGNVh7lpGUz6UNLsutN2chjpYOQOTgFzr0ParCdfR80rspQ0IKz0up7S7I8phnW71sSAg==",
- "notes": "비교표: 보험료가 늘면 금액 대신 좋아진 점 (갱신형→비갱신형, 미가입 보완 등)\n보장 점수 표: 컨설팅 전/후 칸 색으로 구분"
+ "file": "patch-283.html.gz",
+ "sha256": "88e656a7289d0e52f1bb14dd21c8640ebecaa9cd9662c48d009d2e13ed3b44e9",
+ "sig": "uV4mzgn2Xvs0/GEFbgHgr1jK2GqzP7lhIUJY6sn8/7dxa+QnhegN5JoWhH+bMwtBNjQ3LMB1957qzOexKqD1BA==",
+ "notes": "보장 점수 표: 컨설팅 전/후 이름표 배경색 없앰 (글자색만)"
 }
