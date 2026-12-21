@@ -1,8 +1,8 @@
 {
- "ver": 278,
+ "ver": 279,
  "shell": 2,
- "file": "patch-278.html.gz",
- "sha256": "403f77649da9389e64e5a562da8bb5aeaaa20fd441330e61f5b77093a5ca5bc8",
- "sig": "B49osjlkXxGvWB8rDQS10wTAelliEYtyae+Sd0wlOH4ubPi0XwDL4eXXHZwSkjEGaHxbt1KkI/HCEgyPJFxNAw==",
- "notes": "비교표: 해지·신규 상품을 짧게 (예: AIA 암+뇌+심장(갱신형)) + 총 N건\n기존 보험료 글씨 진하게, 갱신형 비중·늘어난/줄어든 항목 칸 제거"
+ "file": "patch-279.html.gz",
+ "sha256": "1834ad38765d82a632197329a4c7f4efd76491d32277cda670cf91f4f8f53fdf",
+ "sig": "zHfwZJsmM+R7MtcIFEylvFA71YP9zfbjWP+q4+tVYbGaFqKYI71Wx+OnS22HzAYU+4dSIb72W3/IK3CMX+7WCw==",
+ "notes": "상품 종류: 치매보험은 치매로 (기타로 나오던 문제)\n운전자·교통상해·화재·재물·척추 보험도 이름으로 구분"
 }
