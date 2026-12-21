@@ -1,8 +1,8 @@
 {
- "ver": 268,
+ "ver": 269,
  "shell": 2,
- "file": "patch-268.html.gz",
- "sha256": "f9a1809634064bab15b67a212b69a8fea9929ead1307012dfd798ce7294984a2",
- "sig": "z61nDv/ZGAf7FjprO2flqrJTkxhWjtf2jMkhtBq5TNPHyRoE/aOemOKYLeOyeCrIqKsz7apOFvjSXJ0vUbBoCQ==",
- "notes": "A4 인쇄: 상품 개수 −/+ 조절 (2~10개)\n표 정리: 암 통합치료비 줄 제거, 비급여 표적·면역 → 비급여 항암 약물, 비급여 양성자 → 비급여 항암 방사선"
+ "file": "patch-269.html.gz",
+ "sha256": "1cfa6f1bd51a9ba2af5a81cb112a7242dc673fdc9f6c4786f49e3f00ad973e74",
+ "sig": "G+7Ffgy/p97f2MuoMYxR/LMBQfhlXFgfu5QqaYeSNDMPCnP42Isykojf3hkIlXGxUx1eKKddI5RWuzEpIZPXDQ==",
+ "notes": "A4 인쇄 기본값: 상품 N개씩 · 한 장에 (담보 전부)"
 }
