@@ -1,8 +1,8 @@
 {
- "ver": 275,
+ "ver": 276,
  "shell": 2,
- "file": "patch-275.html.gz",
- "sha256": "1251c7e62aa125185eccbf5c1f747be6eb5339ed197372b8c78fb1da70805266",
- "sig": "TB6plHboITN3id2yBYD1l7LRu9ZxNPSWf0Xm3ESt0DxOd9C07+X8tY/i6J/jd1QDZ89PnNQ1/henK4KawMqPBg==",
- "notes": "업데이트 안내 창: 닫기(✕·닫기 버튼·Esc) 잘 되게 수정\n적용 후 같은 안내가 다시 뜨던 문제 수정"
+ "file": "patch-276.html.gz",
+ "sha256": "4681d093d860dfe38a5128e442c3dfcc9fc0c7cacbc555a0eba0767a81613a1c",
+ "sig": "jMJaeAUwWqwEH6lgYnYT5XVb1JXi+cTS5Tgg0kBDvL6T011LMGJ4UpRMgULXfiUAluuiExSCs0eeUWOM3o0mBg==",
+ "notes": "표 순서: 비급여 암 수술을 다빈치 암 수술 밑으로"
 }
