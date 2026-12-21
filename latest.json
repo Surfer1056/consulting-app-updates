@@ -1,8 +1,8 @@
 {
- "ver": 283,
+ "ver": 284,
  "shell": 2,
- "file": "patch-283.html.gz",
- "sha256": "88e656a7289d0e52f1bb14dd21c8640ebecaa9cd9662c48d009d2e13ed3b44e9",
- "sig": "uV4mzgn2Xvs0/GEFbgHgr1jK2GqzP7lhIUJY6sn8/7dxa+QnhegN5JoWhH+bMwtBNjQ3LMB1957qzOexKqD1BA==",
- "notes": "보장 점수 표: 컨설팅 전/후 이름표 배경색 없앰 (글자색만)"
+ "file": "patch-284.html.gz",
+ "sha256": "038183e0abfc579ac4cad4b0ec090a7f2ea7a81d428e849da72c4b94e247845b",
+ "sig": "91LuOpzCS/bVSU/MgA6EtCXDRd3Do2yhTNNGzGNOOD/s3bYKIrEkRUarLDX2d2Tfzgi7CxTBZbcL+d9thbJkDA==",
+ "notes": "비교표: 보험료 옆 보완 내용을 직접 입력 (자동 문구 없앰)"
 }
