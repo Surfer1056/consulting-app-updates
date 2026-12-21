@@ -1,8 +1,8 @@
 {
- "ver": 272,
+ "ver": 273,
  "shell": 2,
- "file": "patch-272.html.gz",
- "sha256": "2d8d6c6ed031848c5405de9a252cb52b6b816e32684ad2a868aa3898ae1b63ab",
- "sig": "ezreslVouXMvhuGpQ8AlGZRNxNb40XTq3aEEnD+kqGpO3q+8jSxklNvkYDPNgZV3D2BWSRKZzctU1VqbzWHDDw==",
- "notes": "암 통합치료비 → 암 주요치료비로 잡음 (비급여도 같이)\n치료 칸 표시: 통합치료비 가입 → 주요치료비 가입"
+ "file": "patch-273.html.gz",
+ "sha256": "df0404236e23218a4f3ddfa8a2e2872d7c9fe6f4a8447b16c316095e6e732d95",
+ "sig": "wp6R2IpLoI4Mj6m0zfQgqXZx/cfLWLfYj6nMd6G0dKQZt4lOgzB5S159I2vvns3o8TXDeuV9w7nHa89Z/stjAw==",
+ "notes": "암 주요치료비: 연간 ○○만 한도로 표시\n보장기간(10년간·만기까지)을 알면 함께 표시"
 }
