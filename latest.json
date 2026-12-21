@@ -1,8 +1,8 @@
 {
- "ver": 279,
+ "ver": 280,
  "shell": 2,
- "file": "patch-279.html.gz",
- "sha256": "1834ad38765d82a632197329a4c7f4efd76491d32277cda670cf91f4f8f53fdf",
- "sig": "zHfwZJsmM+R7MtcIFEylvFA71YP9zfbjWP+q4+tVYbGaFqKYI71Wx+OnS22HzAYU+4dSIb72W3/IK3CMX+7WCw==",
- "notes": "상품 종류: 치매보험은 치매로 (기타로 나오던 문제)\n운전자·교통상해·화재·재물·척추 보험도 이름으로 구분"
+ "file": "patch-280.html.gz",
+ "sha256": "b6467dcde6c3880c6cfe9375b797ef1e5366236cf52a8c447d37ec676d5fa933",
+ "sig": "KamEF2QimU5h7eyh09opZzVb/wUtsQPOX7SB1A4h7pkcakqqEXbuJPQcpnabWxePi39gsSLXTJFxf99WrG8aBw==",
+ "notes": "비교표: 월 보험료를 크게 (전 → 후, 매달·1년 절약/증가 금액)"
 }
