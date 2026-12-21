@@ -1,8 +1,8 @@
 {
- "ver": 269,
+ "ver": 270,
  "shell": 2,
- "file": "patch-269.html.gz",
- "sha256": "1cfa6f1bd51a9ba2af5a81cb112a7242dc673fdc9f6c4786f49e3f00ad973e74",
- "sig": "G+7Ffgy/p97f2MuoMYxR/LMBQfhlXFgfu5QqaYeSNDMPCnP42Isykojf3hkIlXGxUx1eKKddI5RWuzEpIZPXDQ==",
- "notes": "A4 인쇄 기본값: 상품 N개씩 · 한 장에 (담보 전부)"
+ "file": "patch-270.html.gz",
+ "sha256": "d9835415b3147e42e393279b2287a47c1b87b2cea6d37c8b91213db3dcd05755",
+ "sig": "vZhpUnCErV4Et+Et2R7znPbCI7C72XfWiFsi25xxQDWbDDYk79pmW4ramx+dNlLQaYnR9h64r/tcT1FfVv8EBg==",
+ "notes": "4세대 실손: 입원 5,000만 · 통원 20만으로 바로 표시 (두 번 더해지던 문제 수정)\n변경 권장 사유 글씨 진하게 · 가운데 정렬"
 }
