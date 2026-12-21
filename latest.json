@@ -1,8 +1,8 @@
 {
- "ver": 276,
+ "ver": 277,
  "shell": 2,
- "file": "patch-276.html.gz",
- "sha256": "4681d093d860dfe38a5128e442c3dfcc9fc0c7cacbc555a0eba0767a81613a1c",
- "sig": "jMJaeAUwWqwEH6lgYnYT5XVb1JXi+cTS5Tgg0kBDvL6T011LMGJ4UpRMgULXfiUAluuiExSCs0eeUWOM3o0mBg==",
- "notes": "표 순서: 비급여 암 수술을 다빈치 암 수술 밑으로"
+ "file": "patch-277.html.gz",
+ "sha256": "3d031e00f1be4df8a97237ce2cc9068d105ac4f5329d62d4569ffafbf37c97e2",
+ "sig": "TlWl6n+AyXUEOSwcnirMvUkUNTNGGAC0/DGx6TyQVkoQgVijyGDUCYx/P4I8s74HcEw+ZyDG+gIQDYbdUNXnCw==",
+ "notes": "보장 간단 진단 메뉴 없앰 (기존 보험 점검으로 열림)"
 }
