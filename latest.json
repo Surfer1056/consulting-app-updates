@@ -1,8 +1,8 @@
 {
- "ver": 273,
+ "ver": 274,
  "shell": 2,
- "file": "patch-273.html.gz",
- "sha256": "df0404236e23218a4f3ddfa8a2e2872d7c9fe6f4a8447b16c316095e6e732d95",
- "sig": "wp6R2IpLoI4Mj6m0zfQgqXZx/cfLWLfYj6nMd6G0dKQZt4lOgzB5S159I2vvns3o8TXDeuV9w7nHa89Z/stjAw==",
- "notes": "암 주요치료비: 연간 ○○만 한도로 표시\n보장기간(10년간·만기까지)을 알면 함께 표시"
+ "file": "patch-274.html.gz",
+ "sha256": "1e7eb5b3118884f6fcbcf7f8fe9dc4327a8f3e78d047ed5cebc9b7dff27c67bc",
+ "sig": "nauqIqpBs18pOzi1V18CV2tbkoKBf67FCGsWLJ3jy3tiEDVDfxMexTouh0v/1VNmsS9etf6pS69g3DixgrQuBg==",
+ "notes": "메리츠 암 통합치료비(→ 주요치료비): 만기까지로 표시"
 }
