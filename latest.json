@@ -1,8 +1,8 @@
 {
- "ver": 264,
+ "ver": 265,
  "shell": 2,
- "file": "patch-264.html.gz",
- "sha256": "1b84eaf3dce6cfb8934805a7dd882806d2535b7e49a5e902304440334aa3b2d9",
- "sig": "AnPfmBliecPrYrnkN0rkfL8S62RyyFyfe5D6qbiBdTjt0zxnFzWDnBeAkn5kjvJrfVPfrVtqn8i6Q74G9O9RBg==",
- "notes": "A4 인쇄에서 비교표 아래 설명 상자 빼고 표를 더 크게\nA4 바로 인쇄 선명하게 (글자 그대로 인쇄)"
+ "file": "patch-265.html.gz",
+ "sha256": "3aa0c2472ed63b7d80257428053c45a1ee3bf58dce3fca7505485dd0752db6f8",
+ "sig": "w7GrSGJ+6GxBTLx8701aFhKRfXnvKCQJWoAspmdLCIvX+lUdSCcuy3WA7NzqTGZSm6Cy/vSuz9E6vnvMBwSpAA==",
+ "notes": "제목 옆 [1페이지] 없앰 (직접 적은 문구만 표시)\nA4 인쇄 선명하게 · 설명 상자 인쇄 제외"
 }
