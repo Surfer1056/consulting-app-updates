@@ -1,8 +1,8 @@
 {
- "ver": 274,
+ "ver": 275,
  "shell": 2,
- "file": "patch-274.html.gz",
- "sha256": "1e7eb5b3118884f6fcbcf7f8fe9dc4327a8f3e78d047ed5cebc9b7dff27c67bc",
- "sig": "nauqIqpBs18pOzi1V18CV2tbkoKBf67FCGsWLJ3jy3tiEDVDfxMexTouh0v/1VNmsS9etf6pS69g3DixgrQuBg==",
- "notes": "메리츠 암 통합치료비(→ 주요치료비): 만기까지로 표시"
+ "file": "patch-275.html.gz",
+ "sha256": "1251c7e62aa125185eccbf5c1f747be6eb5339ed197372b8c78fb1da70805266",
+ "sig": "TB6plHboITN3id2yBYD1l7LRu9ZxNPSWf0Xm3ESt0DxOd9C07+X8tY/i6J/jd1QDZ89PnNQ1/henK4KawMqPBg==",
+ "notes": "업데이트 안내 창: 닫기(✕·닫기 버튼·Esc) 잘 되게 수정\n적용 후 같은 안내가 다시 뜨던 문제 수정"
 }
