@@ -1,8 +1,8 @@
 {
- "ver": 270,
+ "ver": 271,
  "shell": 2,
- "file": "patch-270.html.gz",
- "sha256": "d9835415b3147e42e393279b2287a47c1b87b2cea6d37c8b91213db3dcd05755",
- "sig": "vZhpUnCErV4Et+Et2R7znPbCI7C72XfWiFsi25xxQDWbDDYk79pmW4ramx+dNlLQaYnR9h64r/tcT1FfVv8EBg==",
- "notes": "4세대 실손: 입원 5,000만 · 통원 20만으로 바로 표시 (두 번 더해지던 문제 수정)\n변경 권장 사유 글씨 진하게 · 가운데 정렬"
+ "file": "patch-271.html.gz",
+ "sha256": "848a39b0d44cdeded5dbb7f6acd5391de1f759597d354e31620fea959224c930",
+ "sig": "ii9F56FaWrIOnOE8haZCcrdZkSlIL9oYDW1QDUlpzMTKJegTGrUYXVGcFV3SegR+IUS2+gGsJlJKt+9KTjtBBQ==",
+ "notes": "저장·인쇄 구분: 이미지 한 장(모든 보험) / A4 인쇄(상품 나눠서)"
 }
