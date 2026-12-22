@@ -1,8 +1,8 @@
 {
- "ver": 296,
+ "ver": 297,
  "shell": 2,
- "file": "patch-296.html.gz",
- "sha256": "776a85f49317c8ac5701dfa4afc2aa2ee84eaba2371efdd75f66bd6947755995",
- "sig": "9sEyP2wXLeGEtx8gjmhQwE0g5r244mJDco3o5C5ieiSgYATVyPLys4eHItmtPkOKNZpznPHq8f0Dp5jJSxJtDw==",
- "notes": "현재 보장만: 소분류와 보장총액 사이 간격 좁힘"
+ "file": "patch-297.html.gz",
+ "sha256": "a8364f5043fb1a9b0f807caef8741871e101ad3cdb6b72d9606d9c9d11724ca7",
+ "sig": "Eaj+aflkqI4wc4HSsnTkm9Jfv8euWVkVEjJ66TF7xoRDtIWWU6z+kztXD7tQTmXRB1hQl8hcaKYJ5sR4SNpFAQ==",
+ "notes": "비교표: 소분류와 보장 금액 사이 간격 좁힘"
 }
