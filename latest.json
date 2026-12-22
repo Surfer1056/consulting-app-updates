@@ -1,8 +1,8 @@
 {
- "ver": 313,
+ "ver": 314,
  "shell": 2,
- "file": "patch-313.html.gz",
- "sha256": "12cc3c8c7c8a4915fe7d4111cca507dab2bb6cfecb3b143fe10022a23169ab37",
- "sig": "0twwKV+L5NcKSQbNUC4jSfQnZPYOOPzDCDmccP77HhUO4ifQAqvYyEInG/4O+JWykTHrAhMC/XfMt8lj3ii4Dg==",
- "notes": "보장분석표: 현재 보장·상품별 금액 칸 가운데 정렬"
+ "file": "patch-314.html.gz",
+ "sha256": "ad346d91640e6fed501d783ebbe067dcb979a81562bbc491e52fb04aa1e0cf9b",
+ "sig": "hmIPJWffbV4/x10zx7eiULTPC4TkyYXsF+UlUvougIKPKOK0ifbQQO2T9HIA9rJoKvqRgijyj8YPL/h19FIFCw==",
+ "notes": "상품별 상세: A4 미리보기·이미지 복사 시 표가 잘리지 않게 한 장에 통째로"
 }
