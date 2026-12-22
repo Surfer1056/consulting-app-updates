@@ -1,8 +1,8 @@
 {
- "ver": 310,
+ "ver": 311,
  "shell": 2,
- "file": "patch-310.html.gz",
- "sha256": "10a45508ad2e08e640da8d8634a9f59716afa7d46dbcc7bd69b16bb743ca8287",
- "sig": "ILFqtLWgBrsYMnqqij34REwh6LKpBj6dBawgbFt08HnXRDlLGZsTirO9UbVjZDR+CMecMq4JeEBTjlf7MZSVAQ==",
- "notes": "상품별 상세: 상품명 옆에도 노란 꼬리표 직접 입력"
+ "file": "patch-311.html.gz",
+ "sha256": "c96671a3558b449fce17b4c5e4d41ee7b4075f6d00d9cc4dfb553c185ad20c69",
+ "sig": "HnF22LOEBqWpIRi60xHSms10xJieIqr0Dx/XNo1uNDM3+uTeBgIBJrf6iOH3yWw/c1Ys09LpXAcLN3EW771LBQ==",
+ "notes": "상품별 상세: A4 미리보기 옆 ◀ ▶ 로 다음 상품 바로 넘기기"
 }
