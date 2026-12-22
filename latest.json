@@ -1,8 +1,8 @@
 {
- "ver": 349,
+ "ver": 350,
  "shell": 2,
- "file": "patch-349.html.gz",
- "sha256": "bb3bca17603e9d87cd8b479e508c2fb8964439f32e0bf4c8f33b859ec3afc09d",
- "sig": "zx2hDCzlduoMmZIUIhZ9gaQjrFh/a9jcLBPYq/et5HJJ0K1JO+toWRhkqhLDisNoaxVTeEuULMSnF8XErYiSAQ==",
- "notes": "치료별로 나뉜 암 주요치료비는 가장 큰 금액만, 암 통합생활지원비(월간)는 진단비에서 제외"
+ "file": "patch-350.html.gz",
+ "sha256": "1ab411951facb5eedf2f87181bd2b3bd577f2b86902cd46c139c6f793e452a87",
+ "sig": "nY5hnEsDF5VSnXzZe4nJgw3IJewAxq+0QZYqKAJQ7YIvMQhAau3DTf6lOwQ0vt7xu21KD/nem62da2m34cBmAw==",
+ "notes": "'암(특정유사암포함)' 담보를 일반암 치료비로 읽기"
 }
