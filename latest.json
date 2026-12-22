@@ -1,8 +1,8 @@
 {
- "ver": 299,
+ "ver": 300,
  "shell": 2,
- "file": "patch-299.html.gz",
- "sha256": "09ab811311f7a36d7dd68f464ebaec310dfc7ce33cf8839376f68dda01e3aa92",
- "sig": "HQi/GHGC5lDxYoDHohaSv7DCGLmtUZNeZnW/p3y1ybdw+mrI79WIZqaZFtlil3pix4MVTM/kZ7XxYM/THpyACA==",
- "notes": "비교표: 기존 보장 머리 칸을 연한 빨강(암 분류 색)으로"
+ "file": "patch-300.html.gz",
+ "sha256": "abd663da61226c7ba4ef384d91e0515e1194bf6cb980e6aa11aae2047af66832",
+ "sig": "UQ6NjOoaxrenlDEFeqI1XTpV4O60Tf4Hgyo6yfcyQmZ9CcnSI11O8NVDtgm4o4LoUHAZ7OZGKSEIJXzeSkhhDA==",
+ "notes": "비교표: 기존 보장과 변경 후 보장 사이에 화살표 칸 추가"
 }
