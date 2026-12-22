@@ -1,8 +1,8 @@
 {
- "ver": 327,
+ "ver": 328,
  "shell": 2,
- "file": "patch-327.html.gz",
- "sha256": "bb041a37ab5a6b34df617b37b0f22808acfe2e4e477f190a2bc662ff6b968392",
- "sig": "iB/GOxL1AA2k5ZwjE0YHxMHbL3DqvqtIrQGpvyMzEaJD5ULamh1WjpniGZxMeNUQY8HvtpF5NCCJnq0NoL7hDg==",
- "notes": "저장한 고객을 열면 새 읽기 규칙이 자동 반영 (직접 고친 칸은 그대로)\n같은 고객에 보장분석지를 다시 넣으면 처음부터가 아니라 합치기 (해지·나를 통해 가입·가입제안서 유지)\n삼성 골절 진단비(치아 파절 제외) 분류"
+ "file": "patch-328.html.gz",
+ "sha256": "50bf615b72c7da1aba83e71d56093fc07695619ecb35ac1f8cc515778bed7113",
+ "sig": "CwuSNW8a4kNJibhnxw1teehZRzopbxkWW3So1qJrm5+cZNEx9aOz7O+w1HsPhN8UQ8lDEDPtmEce8zXu0/2KCA==",
+ "notes": "KB 보장분석지를 넣으면 고객별 보장분석에 자동 저장\n저장해 둔 같은 이름 고객이면 그 자료를 불러와 합침"
 }
