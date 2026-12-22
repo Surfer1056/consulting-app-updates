@@ -1,8 +1,8 @@
 {
- "ver": 295,
+ "ver": 296,
  "shell": 2,
- "file": "patch-295.html.gz",
- "sha256": "9b663aacac33264a2696bb265c7cacfb21bfe9d0ab6046e4ca2556687c10a73b",
- "sig": "KdbfIX/YeT9efnAhz2CwWTPZKhl9PdiKBoVLs6Np1hAT1IhRusUlWx2g/NQvpvWjC9+LmpdLKbuuX9Cn7ek8AA==",
- "notes": "보장분석표 월 보험료 합계 글씨 크게 (현재 보장만 화면은 더 크게)"
+ "file": "patch-296.html.gz",
+ "sha256": "776a85f49317c8ac5701dfa4afc2aa2ee84eaba2371efdd75f66bd6947755995",
+ "sig": "9sEyP2wXLeGEtx8gjmhQwE0g5r244mJDco3o5C5ieiSgYATVyPLys4eHItmtPkOKNZpznPHq8f0Dp5jJSxJtDw==",
+ "notes": "현재 보장만: 소분류와 보장총액 사이 간격 좁힘"
 }
