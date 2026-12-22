@@ -1,8 +1,8 @@
 {
- "ver": 315,
+ "ver": 316,
  "shell": 2,
- "file": "patch-315.html.gz",
- "sha256": "8ceb430d531be39682f92b794584132f32044f5e783c9754235f5355cd4d7440",
- "sig": "8mPjyawXVzaKSCCXodqcWF9QoG32n3gVAzJn5qsyJ/Rh6lqph07N+azEZI//LwyIIN2p54nWzD3ZBur/7kKGCA==",
- "notes": "보장분석지·가입제안서 칸 아래에 지금 들어 있는 상품 목록 표시 (저장한 고객을 불러와도 보임)"
+ "file": "patch-316.html.gz",
+ "sha256": "2dc2dfa63924b7560c05597555eabb280b401fa5f541190eb41abf997b98e614",
+ "sig": "z/3Sfbp5qSeDNFEv5XJMM23+KmTTcIH1kiiDS80yjEMfqT7NK+loKO2Xoi5DTYvqLeJd481teQqvpxMe6oQbAA==",
+ "notes": "불러온 자료 목록: \"메리츠 암+뇌+심장 보험 월 보험료 29,500원\" 형태로"
 }
