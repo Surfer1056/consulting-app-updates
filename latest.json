@@ -1,8 +1,8 @@
 {
- "ver": 308,
+ "ver": 309,
  "shell": 2,
- "file": "patch-308.html.gz",
- "sha256": "9298614efb091c8bb0896a7f44a37bbfc5834178a3a4770a4d1c6a1fef73c273",
- "sig": "8e7AFBChw1OwLYYAo104ZVU3k+2G7g5RMbFYUGhEP6+S05Fpk0/NiljYqBlgg7Nki4k/ISXhdYvSFexLAV9JDA==",
- "notes": "상품별 상세: 회사 담보명 칸 다시 추가"
+ "file": "patch-309.html.gz",
+ "sha256": "8b7e245a387f77f8747bd568aba19131d040e750d031219b30adfe3e02ff7db5",
+ "sig": "K5FmeoLOpw3y1+dFVUbjkp4un6+jtbYraA9AceE4am639Ls0/opNF4Is++kcvBEaZq2eJs2TtHZWySnGgfobBA==",
+ "notes": "상품별 상세: 보험사 옆 노란 꼬리표(예: 암+뇌+심장 보험(갱신형)) 직접 입력"
 }
