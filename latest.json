@@ -1,8 +1,8 @@
 {
- "ver": 330,
+ "ver": 331,
  "shell": 2,
- "file": "patch-330.html.gz",
- "sha256": "1cd77d04c7008e7168a8513eca2226285af5a53363621063eb510dc625ac3810",
- "sig": "HPzAvcxElhoXmeFh48ZhO6lZyw5oE8uxtd170G5Ip/ysFJwKroNKgqnJSF8hvdz8OsgGWXXtCwFFzVn0H1+5Dw==",
- "notes": "모든 보장분석 이미지 아래에 안내 문구(약관·계약 조건에 따라 차이) 작게 추가"
+ "file": "patch-331.html.gz",
+ "sha256": "c74a9c75350dec6c2c468a45c5aa43eb43f6ce57be6486fdf3e93c9c0c6b1996",
+ "sig": "ib1lO1HgqghYJFPcXAPs2PdVWEb3VC1hAOgyQmdTfqAt/jSc45XXW+FFGtkmpw/wp6Fx8SWYPRhYKJMkEAWPBQ==",
+ "notes": "유사암 진단 과잉 없음, 골절 진단비(치아 포함·제외) 과잉 55만"
 }
