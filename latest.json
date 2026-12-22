@@ -1,8 +1,8 @@
 {
- "ver": 338,
+ "ver": 339,
  "shell": 2,
- "file": "patch-338.html.gz",
- "sha256": "10f0edb748c8d6356420437f335b1a32bc4e05d24b113e8abfa31cca49baba41",
- "sig": "+KPfC6UgOomH/R4tShk2o5z5e8sGfOo/qAxAbp4S5irwX5dOKH0jq6l3fKLcgv13ItZmPmmKFND4mHtCjKauBg==",
- "notes": "간병인·간호간병 상해질병입원비는 상해·질병 두 칸 모두\n잘린 (요양,정신,한방병원제외) 간병 담보는 181일 이상으로 보고 제외"
+ "file": "patch-339.html.gz",
+ "sha256": "5540e449529039fbee855f388810f5308e2265a482333951fcd2412eeb3fc0dd",
+ "sig": "LZGjowzoEzL9KOZgEmZfPWAD+ZxWx1E/lMUJQtTL89+kGq02qyQERIZjKIFKFw42pHU0W91V9uc+bA4yR22uDg==",
+ "notes": "흥국 플래티넘 건강 리셋월렛: 비급여 암 수술·항암 약물·방사선, 뇌혈관·허혈심장 수술비 칸에 '리셋월렛 치료비 가입'\n간병인·간호간병 상해질병입원비는 상해·질병 두 칸 모두"
 }
