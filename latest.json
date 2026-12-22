@@ -1,8 +1,8 @@
 {
- "ver": 339,
+ "ver": 340,
  "shell": 2,
- "file": "patch-339.html.gz",
- "sha256": "5540e449529039fbee855f388810f5308e2265a482333951fcd2412eeb3fc0dd",
- "sig": "LZGjowzoEzL9KOZgEmZfPWAD+ZxWx1E/lMUJQtTL89+kGq02qyQERIZjKIFKFw42pHU0W91V9uc+bA4yR22uDg==",
- "notes": "흥국 플래티넘 건강 리셋월렛: 비급여 암 수술·항암 약물·방사선, 뇌혈관·허혈심장 수술비 칸에 '리셋월렛 치료비 가입'\n간병인·간호간병 상해질병입원비는 상해·질병 두 칸 모두"
+ "file": "patch-340.html.gz",
+ "sha256": "800bbb335f6d3a12b45fb141a82fe7c12eff30922c28b8692d4f11e08c021223",
+ "sig": "1GZit5Ws4EKywuY1mjE39Q4zAIe+1N2jN9E08Xgj8CDmJ4KrrUyaqDat8z5aMGgmKCewvPRi3YMfu4MY4xNKBQ==",
+ "notes": "리셋월렛: 다른 계약 금액이 있는 칸은 합계에 '금액(+리셋월렛)'으로 같이 표시 (판정 충분)\n흥국 플래티넘 건강 리셋월렛 치료비 칸 표시"
 }
