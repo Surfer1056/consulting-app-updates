@@ -1,8 +1,8 @@
 {
- "ver": 305,
+ "ver": 306,
  "shell": 2,
- "file": "patch-305.html.gz",
- "sha256": "ba69a1b05b7e200fe7e346c4a929df16b5b80deeac4a18e6f30ee218c7e21444",
- "sig": "/erwtLH8QXznKbEnhf1/VqJbFi5z9TZY/7rWoHScZb8iMsv6883rLyH+jCWB7eQiLtZ6NTlYvIIsraphxqaeBg==",
- "notes": "상품별 상세: 새 양식 (파란 머리 · 기납/잔여/총 보험료 · 신정원 담보명)\n◀ ▶ 화살표로 상품 하나씩 넘기기"
+ "file": "patch-306.html.gz",
+ "sha256": "e50955a2fc378ca326e082474d0117500a163619bdd5477bcca42088fcadcf8e",
+ "sig": "F3fkd/vumMa1shzeAENL/i3pkR1c8rrS/4aZ/swL++TynPe3v77WcXXm6bYqgj+gVGntAnJjj+yd4+tZAOeLAw==",
+ "notes": "상품별 상세: 담보명·가입금액 가운데 정렬\n갱신형은 총 보험료 뒤에 (갱신 미반영)"
 }
