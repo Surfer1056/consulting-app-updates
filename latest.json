@@ -1,8 +1,8 @@
 {
- "ver": 289,
+ "ver": 290,
  "shell": 2,
- "file": "patch-289.html.gz",
- "sha256": "70b2499a29a86d03826ff4cb78c871047be0a6ffd67f0da963043c78bb628709",
- "sig": "bVholwcuYhpbRcWOGHgfEaz+19mDgUgVTwwSKg9VCDY/fwMWKcXUxHdynGZq0WSKySTlt6HPZhnRU8BQhPt4CQ==",
- "notes": "비교표: 아래 간병인 지원 설명 문구 제거"
+ "file": "patch-290.html.gz",
+ "sha256": "07538c6897c6a107678ea64647010d3cd6e5e11cbbdf55df240280e0c4a8b390",
+ "sig": "APWQFs00stA6Jm2KavSn/zW+9jTU9J1J4U+5M5aGRrpc/Ta+wtOJZ8/uzw1w/Scsaagdu/6YvWzU20+GSjAmDA==",
+ "notes": "비교표: 아래 설명 문구(간병 계산·바뀐 항목만 표시) 모두 제거"
 }
