@@ -1,8 +1,8 @@
 {
- "ver": 307,
+ "ver": 308,
  "shell": 2,
- "file": "patch-307.html.gz",
- "sha256": "bfe3f4622be0b77f5717c3caa8acc2d9a74fb41373a09a54497bddeff3e24760",
- "sig": "V6IVSnpRBNcbYZC9HUw1aMwjRi+qO7vLcu4y0PhryJMHRwEC5H+0c3fCYtE6ZRoD+RuFIlGubsb6k61Z9KjCCA==",
- "notes": "상품별 상세: (갱신 미반영)·갱신형 담보 (갱신) 빨간색"
+ "file": "patch-308.html.gz",
+ "sha256": "9298614efb091c8bb0896a7f44a37bbfc5834178a3a4770a4d1c6a1fef73c273",
+ "sig": "8e7AFBChw1OwLYYAo104ZVU3k+2G7g5RMbFYUGhEP6+S05Fpk0/NiljYqBlgg7Nki4k/ISXhdYvSFexLAV9JDA==",
+ "notes": "상품별 상세: 회사 담보명 칸 다시 추가"
 }
