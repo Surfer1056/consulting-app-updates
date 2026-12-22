@@ -1,8 +1,8 @@
 {
- "ver": 298,
+ "ver": 299,
  "shell": 2,
- "file": "patch-298.html.gz",
- "sha256": "e35b721d8ba9a40f19cb940c6c1d9e84e7a47237bed2339c6ddb57bcf98e26c0",
- "sig": "kl8R+sMPB2EXXSSyP3Izw8hvt1cE6GzhVx6/SguEPxQSvJcBf118yS4EyitAZmTruCA2OLWSJrOVl1YLwx0dAg==",
- "notes": "비교표: 증감 칸 좁힘 (표 전체 폭 줄임)"
+ "file": "patch-299.html.gz",
+ "sha256": "09ab811311f7a36d7dd68f464ebaec310dfc7ce33cf8839376f68dda01e3aa92",
+ "sig": "HQi/GHGC5lDxYoDHohaSv7DCGLmtUZNeZnW/p3y1ybdw+mrI79WIZqaZFtlil3pix4MVTM/kZ7XxYM/THpyACA==",
+ "notes": "비교표: 기존 보장 머리 칸을 연한 빨강(암 분류 색)으로"
 }
