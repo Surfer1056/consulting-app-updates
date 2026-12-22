@@ -1,8 +1,8 @@
 {
- "ver": 286,
+ "ver": 287,
  "shell": 2,
- "file": "patch-286.html.gz",
- "sha256": "217b078498ce5da66b4058d9ba546a0990afbf9a1d881c8fe74ca60f8755b4e4",
- "sig": "WZVVcAQ+WGs5AkmkALJaifokbGcErwewOYV0U3BW4Ve02nzDBwgZrDavCyubw6XqLKQXKsgrqHY/X7hx8H6UCw==",
- "notes": "비교표: 빈 메모 칸이 이미지·인쇄에 나오던 문제 수정\n보험료가 줄 때도 메모 칸으로 (절약 문구 고치기·지우기 가능)"
+ "file": "patch-287.html.gz",
+ "sha256": "f8ca2441bc53033590f8359d6c5acdae98330742ca8c54e48f7034195dd9cb7f",
+ "sig": "zLugpFuLs/z7JJ2RuStb53gvOCgbUJg86mCd1GtyEAxIb71AVgNvvwfqVAIVSCI4ZGgCa5V5oddjfuvgwX+CBA==",
+ "notes": "비교표: 소분류·기존 보장·변경 후 보장 머리 줄 크게\n꺼 둔 가입제안서의 통합치료비 표시도 주요치료비로"
 }
