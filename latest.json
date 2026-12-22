@@ -1,8 +1,8 @@
 {
- "ver": 332,
+ "ver": 333,
  "shell": 2,
- "file": "patch-332.html.gz",
- "sha256": "e3f546bb420bec8ee969cd3dd08f64bb7894bbcf87aab62b4acc045719b3ca65",
- "sig": "kkQaHBpKS2kcfLFUK4cwODFj5TJZ7B/3IwRm4WHk493Vt0+FU4ECY99fAejo97SE/cNsT4QAHsfMGWitiu78BA==",
- "notes": "KB 보장분석지 기존 계약을 가입일 최근 순으로"
+ "file": "patch-333.html.gz",
+ "sha256": "f4932bd9dbfe7080dd386394ec3bc1022a3ce38270f26ac4a18404f6ba9f3d31",
+ "sig": "5I61tKoukxQdIoTKxi2ux92Bc+Vi6wsJOFxTSzymBHciSm6YnsVTB4jSy6bDmA5jVaY48miTei7X0gyy+Ly2Bw==",
+ "notes": "신정원 분류 우선: 골절진단·치과치료(보존)·보철치료·상해/질병후유장해 분류 담보는 담보명이 달라도 해당 칸으로"
 }
