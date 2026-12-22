@@ -1,8 +1,8 @@
 {
- "ver": 314,
+ "ver": 315,
  "shell": 2,
- "file": "patch-314.html.gz",
- "sha256": "ad346d91640e6fed501d783ebbe067dcb979a81562bbc491e52fb04aa1e0cf9b",
- "sig": "hmIPJWffbV4/x10zx7eiULTPC4TkyYXsF+UlUvougIKPKOK0ifbQQO2T9HIA9rJoKvqRgijyj8YPL/h19FIFCw==",
- "notes": "상품별 상세: A4 미리보기·이미지 복사 시 표가 잘리지 않게 한 장에 통째로"
+ "file": "patch-315.html.gz",
+ "sha256": "8ceb430d531be39682f92b794584132f32044f5e783c9754235f5355cd4d7440",
+ "sig": "8mPjyawXVzaKSCCXodqcWF9QoG32n3gVAzJn5qsyJ/Rh6lqph07N+azEZI//LwyIIN2p54nWzD3ZBur/7kKGCA==",
+ "notes": "보장분석지·가입제안서 칸 아래에 지금 들어 있는 상품 목록 표시 (저장한 고객을 불러와도 보임)"
 }
