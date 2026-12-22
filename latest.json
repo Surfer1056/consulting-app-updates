@@ -1,8 +1,8 @@
 {
- "ver": 319,
+ "ver": 320,
  "shell": 2,
- "file": "patch-319.html.gz",
- "sha256": "5cb85bfc97d5cc51d184b3213409c88b6125f01a592404901bb398f12e1119d3",
- "sig": "vUhbY1kZh5K3PWgj5mMRXdRCMHn3+P5JJy3h+xjPszq6P4lEQaSn/U4eZzNyUaa6+EGClVTigA4e5/0EEe3lAA==",
- "notes": "암 주요치료비: 과잉 판정 없음 (금액이 커도 충분)"
+ "file": "patch-320.html.gz",
+ "sha256": "f30819e99224018e0e6ecc727168b37fcee27342fae41aaf7351abc526000ee5",
+ "sig": "tjHiqjSi0FrBPGbORuZLP3e4x+VfdDm3bwojEfZfGqwAFwY2fzLzpY9/q3U2c/jkCzRtKsJMEeYEJUGtaOiTAw==",
+ "notes": "암 주요치료비: 적정 여부 칸 비움"
 }
