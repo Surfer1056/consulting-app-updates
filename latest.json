@@ -1,8 +1,8 @@
 {
- "ver": 301,
+ "ver": 302,
  "shell": 2,
- "file": "patch-301.html.gz",
- "sha256": "68c7d3fe2462ca5cf54272d3be2a16923befc7f632734dfb257ea588f698b6e5",
- "sig": "TCj8yfczfM3gPohcxnEfRQRytaWJpYPJra5YCR6crBeYxBiLxvKBTDEEBGZC4/zl5XIBdfhZAgwuEg+oVPidBg==",
- "notes": "저장 수정: 고친 직후 다른 고객(또는 같은 고객)을 열거나 창을 닫아도 마지막 수정이 저장되게"
+ "file": "patch-302.html.gz",
+ "sha256": "85064f0787b246c63d8bc9712e85f28960d152a79a33c14439cb7216bfce086b",
+ "sig": "znioar89HfeKZAguKNy5D9UO4GEghuG2TXJmxU2dAIRMprhxgBMVJP5EKjaE8zIFOTzRAa6poSul3N4Cew2QDQ==",
+ "notes": "비교표: 화살표 칸 배경색 없앰"
 }
