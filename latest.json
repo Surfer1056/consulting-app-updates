@@ -1,8 +1,8 @@
 {
- "ver": 323,
+ "ver": 324,
  "shell": 2,
- "file": "patch-323.html.gz",
- "sha256": "467cabc5019347f111b50ba22346716ac560f13e81588fba0abba39e11978a95",
- "sig": "4Pd3KUCYzmoKUoUzYkylOnIIdu1/N9UdksgQ0pDahuLKb0sG8vveQeU/nMP3oFYlJ3T8J8mv/zctlAp3W6icBQ==",
- "notes": "나를 통해 가입을 켜면 그 상품이 앞쪽으로 (이미 켜진 상품 바로 뒤)"
+ "file": "patch-324.html.gz",
+ "sha256": "adee12cd1724487a341ff4ea08b20a1bb07b76f36191862aa22fdfe77027d42b",
+ "sig": "3KHAM/ro9/mi7GbtoLwnX8JSoOi4YDudFkCF36FIXy4xeM5nogt1x4EOSY+3xX3wUfMas1A1A3UhPz5HeZhfCQ==",
+ "notes": "저장한 고객 카드에 [기가입] 체크 → 전체·기가입·상담 중 탭으로 따로 보기"
 }
