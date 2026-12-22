@@ -1,8 +1,8 @@
 {
- "ver": 309,
+ "ver": 310,
  "shell": 2,
- "file": "patch-309.html.gz",
- "sha256": "8b7e245a387f77f8747bd568aba19131d040e750d031219b30adfe3e02ff7db5",
- "sig": "K5FmeoLOpw3y1+dFVUbjkp4un6+jtbYraA9AceE4am639Ls0/opNF4Is++kcvBEaZq2eJs2TtHZWySnGgfobBA==",
- "notes": "상품별 상세: 보험사 옆 노란 꼬리표(예: 암+뇌+심장 보험(갱신형)) 직접 입력"
+ "file": "patch-310.html.gz",
+ "sha256": "10a45508ad2e08e640da8d8634a9f59716afa7d46dbcc7bd69b16bb743ca8287",
+ "sig": "ILFqtLWgBrsYMnqqij34REwh6LKpBj6dBawgbFt08HnXRDlLGZsTirO9UbVjZDR+CMecMq4JeEBTjlf7MZSVAQ==",
+ "notes": "상품별 상세: 상품명 옆에도 노란 꼬리표 직접 입력"
 }
