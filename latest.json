@@ -1,8 +1,8 @@
 {
- "ver": 340,
+ "ver": 341,
  "shell": 2,
- "file": "patch-340.html.gz",
- "sha256": "800bbb335f6d3a12b45fb141a82fe7c12eff30922c28b8692d4f11e08c021223",
- "sig": "1GZit5Ws4EKywuY1mjE39Q4zAIe+1N2jN9E08Xgj8CDmJ4KrrUyaqDat8z5aMGgmKCewvPRi3YMfu4MY4xNKBQ==",
- "notes": "리셋월렛: 다른 계약 금액이 있는 칸은 합계에 '금액(+리셋월렛)'으로 같이 표시 (판정 충분)\n흥국 플래티넘 건강 리셋월렛 치료비 칸 표시"
+ "file": "patch-341.html.gz",
+ "sha256": "5c28abfac1424ac87d7b3b45a78ff14084e2de33dc0baaaa7d9e7324436570ba",
+ "sig": "eZ3ixXl1tJPm/RTgg6r4ojI7/0VjsIAUHMs2P+4V6Ba65dtnXpQxWw5DdDZwknEjcfRODgtKkafdAXYmhECIDA==",
+ "notes": "관혈·비관혈 수술비가 한 계약에 함께 있으면 큰 금액만 '최대'로 (합산하지 않음)\n다발성 3대혈관질환 수술비는 뇌혈관·허혈심장 수술비에서 제외"
 }
