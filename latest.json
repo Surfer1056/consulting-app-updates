@@ -1,8 +1,8 @@
 {
- "ver": 292,
+ "ver": 293,
  "shell": 2,
- "file": "patch-292.html.gz",
- "sha256": "722612403f154be01f5df38c6d7a871c1e258a50bf0ec081dff392e120a741cd",
- "sig": "c2RE/r4t8ZGJtERFyudNxzbefo+9Ibmzyu8QLU+42u3PLshmhz9ch3YqdjSXBLV2fRUqLcwrDZUdT/WhxeybBw==",
- "notes": "보장분석표 맨 왼쪽에 큰 분류(실손·암·뇌·심장·수술 등) 칸 추가\n면책·감액 안내는 가입 후 보장 내역에서만 표시"
+ "file": "patch-293.html.gz",
+ "sha256": "7b13ce2144c24985463e1e8eae710ecc6f671f33905473db4f5dff09463acd90",
+ "sig": "1QJoLpqRaS/vtDPQbejg4p93zN01x/2f5uee/WI2K77qcEVcuJW/sLXUImqkNdhw8gA4D80p/SbMiHWifkqfDA==",
+ "notes": "비교표에도 왼쪽 큰 분류 칸 추가\n분류 칸 색 정리 (실손 파랑 · 암 빨강 계열로 구분)"
 }
