@@ -1,8 +1,8 @@
 {
- "ver": 346,
+ "ver": 347,
  "shell": 2,
- "file": "patch-346.html.gz",
- "sha256": "34f9bfcb5ee86b4f16ce3013d4485262ca6d8d35d2029b5544d07d1495cfaf59",
- "sig": "ASjEe/xMHUtoz2Kkib2bmborwSOOjbYVyFEK2N/ah0sqTR9gr4ugEyV18onT1DraXX8h+9r0aTXlvhIJdTcyDQ==",
- "notes": "저장한 고객 카드에 출생연도 표시, 같은 이름도 출생연도가 다르면 따로 저장, 기가입 버튼 작게"
+ "file": "patch-347.html.gz",
+ "sha256": "e97556f7016347f880420d354af41e2c2ead8b8dd4bcac0295d6ac88efa87249",
+ "sig": "+bngrl4CtTVGn2mTxIQpqCFzoPvRZFB15tWTVNsAgPfr2j6gHcy0KHigTblSkJYD12LjUOvX01Gpl6+4rqwjDg==",
+ "notes": "통합치료 생활비(연간 통합치료 2회이상 등)는 치료비 칸에서 제외"
 }
