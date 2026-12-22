@@ -1,8 +1,8 @@
 {
- "ver": 331,
+ "ver": 332,
  "shell": 2,
- "file": "patch-331.html.gz",
- "sha256": "c74a9c75350dec6c2c468a45c5aa43eb43f6ce57be6486fdf3e93c9c0c6b1996",
- "sig": "ib1lO1HgqghYJFPcXAPs2PdVWEb3VC1hAOgyQmdTfqAt/jSc45XXW+FFGtkmpw/wp6Fx8SWYPRhYKJMkEAWPBQ==",
- "notes": "유사암 진단 과잉 없음, 골절 진단비(치아 포함·제외) 과잉 55만"
+ "file": "patch-332.html.gz",
+ "sha256": "e3f546bb420bec8ee969cd3dd08f64bb7894bbcf87aab62b4acc045719b3ca65",
+ "sig": "kkQaHBpKS2kcfLFUK4cwODFj5TJZ7B/3IwRm4WHk493Vt0+FU4ECY99fAejo97SE/cNsT4QAHsfMGWitiu78BA==",
+ "notes": "KB 보장분석지 기존 계약을 가입일 최근 순으로"
 }
