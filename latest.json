@@ -1,8 +1,8 @@
 {
- "ver": 302,
+ "ver": 303,
  "shell": 2,
- "file": "patch-302.html.gz",
- "sha256": "85064f0787b246c63d8bc9712e85f28960d152a79a33c14439cb7216bfce086b",
- "sig": "znioar89HfeKZAguKNy5D9UO4GEghuG2TXJmxU2dAIRMprhxgBMVJP5EKjaE8zIFOTzRAa6poSul3N4Cew2QDQ==",
- "notes": "비교표: 화살표 칸 배경색 없앰"
+ "file": "patch-303.html.gz",
+ "sha256": "554b26b1971d17d703a83861a1821e39ca52f7f1abfdc02b9403a60046e1240d",
+ "sig": "XVgaBaJvrzGJaXKsERxeUBeloVh3LYmSc3ybwNW7J0NdhcAxxA4OGA7vE1pUD2Yubj0BIWrObGcNGwUN2+CRBw==",
+ "notes": "새 기능: 상품별 상세 (KB 보장분석지 상품별 담보표)\n줄 색칠·숨기기, 글자 형광·색, 글자 고치기, 상품 제목 꼬리표\nKB 보장분석지를 새로 넣어야 담보 목록이 나옵니다"
 }
