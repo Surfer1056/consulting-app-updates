@@ -1,8 +1,8 @@
 {
- "ver": 342,
+ "ver": 343,
  "shell": 2,
- "file": "patch-342.html.gz",
- "sha256": "4fa610937ac475ba08b23c095a172dbdbe39977d3ef5c2997a6d9ceff9d8ca73",
- "sig": "uf58ETYowNk3Udq5+xdc8zskxYsLEBV9WYJpSfzvUXi9PhaBDHzgw1vxuwpuCUN9imW0MT4s+UHQza2GBf1xDw==",
- "notes": "플래티넘 건강 리셋월렛은 갱신형: '리셋월렛 치료비 가입(갱신)', 합계는 '금액(+리셋월렛 갱신)'\n관혈·비관혈 수술비 최대, 다발성 3대 수술비 제외"
+ "file": "patch-343.html.gz",
+ "sha256": "007e2aa15adad361c39817d642887c72669c82f960c3f7be41558049dc266c2c",
+ "sig": "smbckOz+EAJIS47OgcE6lSjj9ppUaP3L+064Wqz7y8NgjuHgffLd+OgVXFO2WrN0YC3CJ0AYRNY/Qv9GaJmOCg==",
+ "notes": "칸이 좁아 '리셋'을 빼고 '월렛 치료비 가입(갱신)', 합계는 '금액(+월렛 갱신)'"
 }
