@@ -1,8 +1,8 @@
 {
- "ver": 306,
+ "ver": 307,
  "shell": 2,
- "file": "patch-306.html.gz",
- "sha256": "e50955a2fc378ca326e082474d0117500a163619bdd5477bcca42088fcadcf8e",
- "sig": "F3fkd/vumMa1shzeAENL/i3pkR1c8rrS/4aZ/swL++TynPe3v77WcXXm6bYqgj+gVGntAnJjj+yd4+tZAOeLAw==",
- "notes": "상품별 상세: 담보명·가입금액 가운데 정렬\n갱신형은 총 보험료 뒤에 (갱신 미반영)"
+ "file": "patch-307.html.gz",
+ "sha256": "bfe3f4622be0b77f5717c3caa8acc2d9a74fb41373a09a54497bddeff3e24760",
+ "sig": "V6IVSnpRBNcbYZC9HUw1aMwjRi+qO7vLcu4y0PhryJMHRwEC5H+0c3fCYtE6ZRoD+RuFIlGubsb6k61Z9KjCCA==",
+ "notes": "상품별 상세: (갱신 미반영)·갱신형 담보 (갱신) 빨간색"
 }
