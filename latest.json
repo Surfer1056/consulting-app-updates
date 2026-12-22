@@ -1,8 +1,8 @@
 {
- "ver": 297,
+ "ver": 298,
  "shell": 2,
- "file": "patch-297.html.gz",
- "sha256": "a8364f5043fb1a9b0f807caef8741871e101ad3cdb6b72d9606d9c9d11724ca7",
- "sig": "Eaj+aflkqI4wc4HSsnTkm9Jfv8euWVkVEjJ66TF7xoRDtIWWU6z+kztXD7tQTmXRB1hQl8hcaKYJ5sR4SNpFAQ==",
- "notes": "비교표: 소분류와 보장 금액 사이 간격 좁힘"
+ "file": "patch-298.html.gz",
+ "sha256": "e35b721d8ba9a40f19cb940c6c1d9e84e7a47237bed2339c6ddb57bcf98e26c0",
+ "sig": "kl8R+sMPB2EXXSSyP3Izw8hvt1cE6GzhVx6/SguEPxQSvJcBf118yS4EyitAZmTruCA2OLWSJrOVl1YLwx0dAg==",
+ "notes": "비교표: 증감 칸 좁힘 (표 전체 폭 줄임)"
 }
