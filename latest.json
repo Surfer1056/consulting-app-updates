@@ -1,8 +1,8 @@
 {
- "ver": 294,
+ "ver": 295,
  "shell": 2,
- "file": "patch-294.html.gz",
- "sha256": "b3f1ad1e7180a36622b75919ed1d38c0159a216d1362836a526e755f7f1ee65a",
- "sig": "Jzje6KAeK1LQ3pKIFfJ2ilwU5GwiBauRqEu07t7pS+pOSOmdmsPXuezcnbORcx9DGqe2UaHHR8AFc5YdcBI3CQ==",
- "notes": "보장분석표 [현재 보장만] 버튼: 상품별 칸 없이 분류·소분류·보장총액·적정 여부만"
+ "file": "patch-295.html.gz",
+ "sha256": "9b663aacac33264a2696bb265c7cacfb21bfe9d0ab6046e4ca2556687c10a73b",
+ "sig": "KdbfIX/YeT9efnAhz2CwWTPZKhl9PdiKBoVLs6Np1hAT1IhRusUlWx2g/NQvpvWjC9+LmpdLKbuuX9Cn7ek8AA==",
+ "notes": "보장분석표 월 보험료 합계 글씨 크게 (현재 보장만 화면은 더 크게)"
 }
