@@ -1,8 +1,8 @@
 {
- "ver": 343,
+ "ver": 344,
  "shell": 2,
- "file": "patch-343.html.gz",
- "sha256": "007e2aa15adad361c39817d642887c72669c82f960c3f7be41558049dc266c2c",
- "sig": "smbckOz+EAJIS47OgcE6lSjj9ppUaP3L+064Wqz7y8NgjuHgffLd+OgVXFO2WrN0YC3CJ0AYRNY/Qv9GaJmOCg==",
- "notes": "칸이 좁아 '리셋'을 빼고 '월렛 치료비 가입(갱신)', 합계는 '금액(+월렛 갱신)'"
+ "file": "patch-344.html.gz",
+ "sha256": "19ec29651231910dcaa1d9757aab0f36171cbeaf280cfbe277897b0633d605ac",
+ "sig": "INoy4gdbjiKoKHXoZphN/2SraHhd/3pEu0ph6e+bOVPXx+TXOeuW20agU4f+Ovn91LLjVzu4gB+FRDighJpvCw==",
+ "notes": "KB 분류 '간병'(장기간병 일시금)이 담보명에 붙어 읽힌 줄은 간병인 일당에서 제외 (삼성생명 퍼펙트통합보험)"
 }
