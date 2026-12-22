@@ -1,8 +1,8 @@
 {
- "ver": 304,
+ "ver": 305,
  "shell": 2,
- "file": "patch-304.html.gz",
- "sha256": "c5e30e5254072d0bc9bbde5c1960a13b39fa65a4ca865d5b0da238ccde5f122c",
- "sig": "KbhI4g8ecbod4n1DixnGy+QVXgjKZ5W7hm9xihcLYHzdMITZKQYLoGTLhxTIlTHPCjWXBewq5n/eqoOqusHZBg==",
+ "file": "patch-305.html.gz",
+ "sha256": "ba69a1b05b7e200fe7e346c4a929df16b5b80deeac4a18e6f30ee218c7e21444",
+ "sig": "/erwtLH8QXznKbEnhf1/VqJbFi5z9TZY/7rWoHScZb8iMsv6883rLyH+jCWB7eQiLtZ6NTlYvIIsraphxqaeBg==",
  "notes": "상품별 상세: 새 양식 (파란 머리 · 기납/잔여/총 보험료 · 신정원 담보명)\n◀ ▶ 화살표로 상품 하나씩 넘기기"
 }
