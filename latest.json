@@ -1,8 +1,8 @@
 {
- "ver": 300,
+ "ver": 301,
  "shell": 2,
- "file": "patch-300.html.gz",
- "sha256": "abd663da61226c7ba4ef384d91e0515e1194bf6cb980e6aa11aae2047af66832",
- "sig": "UQ6NjOoaxrenlDEFeqI1XTpV4O60Tf4Hgyo6yfcyQmZ9CcnSI11O8NVDtgm4o4LoUHAZ7OZGKSEIJXzeSkhhDA==",
- "notes": "비교표: 기존 보장과 변경 후 보장 사이에 화살표 칸 추가"
+ "file": "patch-301.html.gz",
+ "sha256": "68c7d3fe2462ca5cf54272d3be2a16923befc7f632734dfb257ea588f698b6e5",
+ "sig": "TCj8yfczfM3gPohcxnEfRQRytaWJpYPJra5YCR6crBeYxBiLxvKBTDEEBGZC4/zl5XIBdfhZAgwuEg+oVPidBg==",
+ "notes": "저장 수정: 고친 직후 다른 고객(또는 같은 고객)을 열거나 창을 닫아도 마지막 수정이 저장되게"
 }
