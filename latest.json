@@ -1,8 +1,8 @@
 {
- "ver": 345,
+ "ver": 346,
  "shell": 2,
- "file": "patch-345.html.gz",
- "sha256": "4e09d51ba57a4b2bf102e80d98f8bc63e4be8d67d9c3b9fe0ceb1bc14a8376f9",
- "sig": "wyXY2eIe090CUN9KbSGRKhVyaGtON2nTzXut03f4CuhdIwFhVFD5ELf/HzRsmH26ftWgXSSsMcGHkAeeXeb+Dg==",
- "notes": "간병 181~365일 구간 제외, 요양병원및의원제외 인식, 간호간병 일반/재활병동 중복 제외, 세기조절방사선은 항암 방사선으로"
+ "file": "patch-346.html.gz",
+ "sha256": "34f9bfcb5ee86b4f16ce3013d4485262ca6d8d35d2029b5544d07d1495cfaf59",
+ "sig": "ASjEe/xMHUtoz2Kkib2bmborwSOOjbYVyFEK2N/ah0sqTR9gr4ugEyV18onT1DraXX8h+9r0aTXlvhIJdTcyDQ==",
+ "notes": "저장한 고객 카드에 출생연도 표시, 같은 이름도 출생연도가 다르면 따로 저장, 기가입 버튼 작게"
 }
