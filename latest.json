@@ -1,8 +1,8 @@
 {
- "ver": 287,
+ "ver": 288,
  "shell": 2,
- "file": "patch-287.html.gz",
- "sha256": "f8ca2441bc53033590f8359d6c5acdae98330742ca8c54e48f7034195dd9cb7f",
- "sig": "zLugpFuLs/z7JJ2RuStb53gvOCgbUJg86mCd1GtyEAxIb71AVgNvvwfqVAIVSCI4ZGgCa5V5oddjfuvgwX+CBA==",
- "notes": "비교표: 소분류·기존 보장·변경 후 보장 머리 줄 크게\n꺼 둔 가입제안서의 통합치료비 표시도 주요치료비로"
+ "file": "patch-288.html.gz",
+ "sha256": "dd515f571b3fec4a51ebfc3718898b68b0461a8a9da8ad5c261e3d5d28b1883f",
+ "sig": "sCORc4jKhs8q9go5uLO4MzSB17PEkXGzW/Fw6sK3eAfjGV35Y/K2PpUC0JK/kt5vRMRs+9erSRXv3E16VKHPDQ==",
+ "notes": "비교표: 해지·신규 상품 줄은 총 건수만 (월 보험료 뺌)"
 }
