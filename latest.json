@@ -1,8 +1,8 @@
 {
- "ver": 348,
+ "ver": 349,
  "shell": 2,
- "file": "patch-348.html.gz",
- "sha256": "01fe7019a95c8d53bab0a8fff0ab5c39368105e0a40d6f26be979d48ba6de599",
- "sig": "3qPESsRnrurU5HEpSRbtYODmE83gSQMLkKQ6oErd5DjOTmdZi4AgBK0WFTWOrD+QzaCuho/R4zbX7UejyuG6DA==",
- "notes": "CI 보장 금액 옆에 (CI) 표시, 통합암·4대유사암 종류별 담보 읽기"
+ "file": "patch-349.html.gz",
+ "sha256": "bb3bca17603e9d87cd8b479e508c2fb8964439f32e0bf4c8f33b859ec3afc09d",
+ "sig": "zx2hDCzlduoMmZIUIhZ9gaQjrFh/a9jcLBPYq/et5HJJ0K1JO+toWRhkqhLDisNoaxVTeEuULMSnF8XErYiSAQ==",
+ "notes": "치료별로 나뉜 암 주요치료비는 가장 큰 금액만, 암 통합생활지원비(월간)는 진단비에서 제외"
 }
