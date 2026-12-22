@@ -1,8 +1,8 @@
 {
- "ver": 291,
+ "ver": 292,
  "shell": 2,
- "file": "patch-291.html.gz",
- "sha256": "fce1b2837f0da1a2418cce212a50d074284b525f9722076f85bba32c6ad123ae",
- "sig": "0oX1XxlihAOmgJgTX9JJtfxscECpAJxbx88AUcga5UKRvcAyYfoovyhfWJW0rkUsm2JUl+OVHCe8zFktxklVDw==",
- "notes": "보장 점수 막대 색 설명: 증가 / 감소"
+ "file": "patch-292.html.gz",
+ "sha256": "722612403f154be01f5df38c6d7a871c1e258a50bf0ec081dff392e120a741cd",
+ "sig": "c2RE/r4t8ZGJtERFyudNxzbefo+9Ibmzyu8QLU+42u3PLshmhz9ch3YqdjSXBLV2fRUqLcwrDZUdT/WhxeybBw==",
+ "notes": "보장분석표 맨 왼쪽에 큰 분류(실손·암·뇌·심장·수술 등) 칸 추가\n면책·감액 안내는 가입 후 보장 내역에서만 표시"
 }
