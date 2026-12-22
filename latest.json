@@ -1,8 +1,8 @@
 {
- "ver": 333,
+ "ver": 334,
  "shell": 2,
- "file": "patch-333.html.gz",
- "sha256": "f4932bd9dbfe7080dd386394ec3bc1022a3ce38270f26ac4a18404f6ba9f3d31",
- "sig": "5I61tKoukxQdIoTKxi2ux92Bc+Vi6wsJOFxTSzymBHciSm6YnsVTB4jSy6bDmA5jVaY48miTei7X0gyy+Ly2Bw==",
- "notes": "신정원 분류 우선: 골절진단·치과치료(보존)·보철치료·상해/질병후유장해 분류 담보는 담보명이 달라도 해당 칸으로"
+ "file": "patch-334.html.gz",
+ "sha256": "9708be3a8e76f8934965e99a19aa37d4f4ff832b31c98430c579ddf8ab8eb707",
+ "sig": "aAslpUELuNFqX7zZ7YqEd/n/YYBef13Yn2ZSwkng2kQng1Zuf7bRHaA555EtzITxOMaCSg9V0E2H0DjLEHH/Bg==",
+ "notes": "골절부목치료비 제외\n신정원 분류가 없거나 표에 없는 담보는 회사 담보명으로 읽기 (심·뇌혈관 수술비, 산정특례, 암 특정치료비, 골절치료비)"
 }
