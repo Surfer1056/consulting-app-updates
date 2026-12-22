@@ -1,8 +1,8 @@
 {
- "ver": 347,
+ "ver": 348,
  "shell": 2,
- "file": "patch-347.html.gz",
- "sha256": "e97556f7016347f880420d354af41e2c2ead8b8dd4bcac0295d6ac88efa87249",
- "sig": "+bngrl4CtTVGn2mTxIQpqCFzoPvRZFB15tWTVNsAgPfr2j6gHcy0KHigTblSkJYD12LjUOvX01Gpl6+4rqwjDg==",
- "notes": "통합치료 생활비(연간 통합치료 2회이상 등)는 치료비 칸에서 제외"
+ "file": "patch-348.html.gz",
+ "sha256": "01fe7019a95c8d53bab0a8fff0ab5c39368105e0a40d6f26be979d48ba6de599",
+ "sig": "3qPESsRnrurU5HEpSRbtYODmE83gSQMLkKQ6oErd5DjOTmdZi4AgBK0WFTWOrD+QzaCuho/R4zbX7UejyuG6DA==",
+ "notes": "CI 보장 금액 옆에 (CI) 표시, 통합암·4대유사암 종류별 담보 읽기"
 }
