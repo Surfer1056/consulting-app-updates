@@ -1,8 +1,8 @@
 {
- "ver": 328,
+ "ver": 329,
  "shell": 2,
- "file": "patch-328.html.gz",
- "sha256": "50bf615b72c7da1aba83e71d56093fc07695619ecb35ac1f8cc515778bed7113",
- "sig": "CwuSNW8a4kNJibhnxw1teehZRzopbxkWW3So1qJrm5+cZNEx9aOz7O+w1HsPhN8UQ8lDEDPtmEce8zXu0/2KCA==",
- "notes": "KB 보장분석지를 넣으면 고객별 보장분석에 자동 저장\n저장해 둔 같은 이름 고객이면 그 자료를 불러와 합침"
+ "file": "patch-329.html.gz",
+ "sha256": "05c0eeb51720717bc32e6de76df55b74b60208f66282bb16206bf3cd6e31fe67",
+ "sig": "7FqYfhmF6j421HRgyR2Y+iboyd5zh3k20lLdQi32qTNHwoksSxAcCUDXPDRBO60BTYc7IB7wwPOph4OaJFmmCw==",
+ "notes": "고객 목록 탭 순서: 전체 · 상담 중 · 기가입"
 }
