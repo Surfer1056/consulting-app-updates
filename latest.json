@@ -1,8 +1,8 @@
 {
- "ver": 284,
+ "ver": 285,
  "shell": 2,
- "file": "patch-284.html.gz",
- "sha256": "038183e0abfc579ac4cad4b0ec090a7f2ea7a81d428e849da72c4b94e247845b",
- "sig": "91LuOpzCS/bVSU/MgA6EtCXDRd3Do2yhTNNGzGNOOD/s3bYKIrEkRUarLDX2d2Tfzgi7CxTBZbcL+d9thbJkDA==",
- "notes": "비교표: 보험료 옆 보완 내용을 직접 입력 (자동 문구 없앰)"
+ "file": "patch-285.html.gz",
+ "sha256": "f06734cd57ae824adaa303026b46b2186c9398d6ddb3e0e86006103ca6303f99",
+ "sig": "jNIEFqePpBJxayjJdySl6WNdPTcav3anobMxlIhIG44XMQfcGntSHYy1S96e7AP5qaz3X14pQJoL6SLWB9xHCw==",
+ "notes": "비교표: 보완 내용 칸 여러 개 + 글자색(빨강·파랑·초록·검정)\n보장 점수 막대: 늘어난 만큼 초록, 줄어든 만큼 빨강"
 }
