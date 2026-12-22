@@ -1,8 +1,8 @@
 {
- "ver": 303,
+ "ver": 304,
  "shell": 2,
- "file": "patch-303.html.gz",
- "sha256": "554b26b1971d17d703a83861a1821e39ca52f7f1abfdc02b9403a60046e1240d",
- "sig": "XVgaBaJvrzGJaXKsERxeUBeloVh3LYmSc3ybwNW7J0NdhcAxxA4OGA7vE1pUD2Yubj0BIWrObGcNGwUN2+CRBw==",
- "notes": "새 기능: 상품별 상세 (KB 보장분석지 상품별 담보표)\n줄 색칠·숨기기, 글자 형광·색, 글자 고치기, 상품 제목 꼬리표\nKB 보장분석지를 새로 넣어야 담보 목록이 나옵니다"
+ "file": "patch-304.html.gz",
+ "sha256": "c5e30e5254072d0bc9bbde5c1960a13b39fa65a4ca865d5b0da238ccde5f122c",
+ "sig": "KbhI4g8ecbod4n1DixnGy+QVXgjKZ5W7hm9xihcLYHzdMITZKQYLoGTLhxTIlTHPCjWXBewq5n/eqoOqusHZBg==",
+ "notes": "상품별 상세: 새 양식 (파란 머리 · 기납/잔여/총 보험료 · 신정원 담보명)\n◀ ▶ 화살표로 상품 하나씩 넘기기"
 }
