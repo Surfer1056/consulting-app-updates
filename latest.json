@@ -1,8 +1,8 @@
 {
- "ver": 320,
+ "ver": 321,
  "shell": 2,
- "file": "patch-320.html.gz",
- "sha256": "f30819e99224018e0e6ecc727168b37fcee27342fae41aaf7351abc526000ee5",
- "sig": "tjHiqjSi0FrBPGbORuZLP3e4x+VfdDm3bwojEfZfGqwAFwY2fzLzpY9/q3U2c/jkCzRtKsJMEeYEJUGtaOiTAw==",
- "notes": "암 주요치료비: 적정 여부 칸 비움"
+ "file": "patch-321.html.gz",
+ "sha256": "849df1c1ab7d587577daf06eeb318fae4c3b58dad6f561d5d843156d49d561f6",
+ "sig": "ToJNY5/ZperCJ/05rR+9rXbIcDmJ47KRjjXJ0RJPjtSqKs6HxCgcaLL9NuvhLh6tsCyGe9lE1qyANmcCCtGMCw==",
+ "notes": "암 주요치료비: 적정 기준 1,000만 · 과잉 기준 빈칸 (적정 여부 칸은 다시 표시)"
 }
