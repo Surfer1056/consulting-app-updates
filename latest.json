@@ -1,8 +1,8 @@
 {
- "ver": 336,
+ "ver": 337,
  "shell": 2,
- "file": "patch-336.html.gz",
- "sha256": "7264363e5ebac307d714473f1781ce36ac37936b90226d4000ca1055a335dc12",
- "sig": "vmEqA4u+l1ssUPWkpRdKJd1Zh7ZjRcnP+gzVOsyB0tFXFEcSCqA+v4SAeqW+gHbK9Sf1fLVWvEYsS89rMTMqAQ==",
- "notes": "메리츠 신골절치료비(치아파절포함)는 골절 진단비에 넣지 않음"
+ "file": "patch-337.html.gz",
+ "sha256": "58824412df14b5f5ecf89b130cc3feb5ffb2074809bf5ae39c711a0f0bf51f5d",
+ "sig": "/n81dbi9o+mNHom2WrSk9KScMhPiWhduza50rU3gcbTnU5sMJQ7EG9OzGpdPo3wY2RMgDO0r6Zg3m+oblyYZCA==",
+ "notes": "간병인·간호간병: 담보명이 잘린 (요양,정신,한방병원제외) 담보는 181일 이상 담보로 보고 180일 기준 표에서 뺌\n메리츠 신골절치료비는 골절 진단비에서 제외"
 }
