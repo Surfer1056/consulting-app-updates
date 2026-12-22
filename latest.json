@@ -1,8 +1,8 @@
 {
- "ver": 321,
+ "ver": 322,
  "shell": 2,
- "file": "patch-321.html.gz",
- "sha256": "849df1c1ab7d587577daf06eeb318fae4c3b58dad6f561d5d843156d49d561f6",
- "sig": "ToJNY5/ZperCJ/05rR+9rXbIcDmJ47KRjjXJ0RJPjtSqKs6HxCgcaLL9NuvhLh6tsCyGe9lE1qyANmcCCtGMCw==",
- "notes": "암 주요치료비: 적정 기준 1,000만 · 과잉 기준 빈칸 (적정 여부 칸은 다시 표시)"
+ "file": "patch-322.html.gz",
+ "sha256": "bdd8777da665abf4b0fd08798c6e59d2368c10107bdf98b79b43b8c5de431174",
+ "sig": "YAkp+dQNZKTsd4LRFRC8nPpr5W+anjxi/weXbNk3m/uWbpsDM1tB+TEVfg3a/XU0pmk5K1q5cyvucibH0CRWDA==",
+ "notes": "보장분석지 읽기 보강: 혈전제거·특정혈전 치료비 → 뇌혈관/허혈심장 치료비\n130대질병수술비[뇌혈관·심장] → 수술비, 하이클래스암특정치료비 → 비급여 암주요치료비\n방사선약물치료비(한화 등) → 항암 방사선·약물, 단체보험 전체 보험료는 미표시"
 }
