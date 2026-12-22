@@ -1,8 +1,8 @@
 {
- "ver": 325,
+ "ver": 326,
  "shell": 2,
- "file": "patch-325.html.gz",
- "sha256": "54924a9856d572dc773f0e19e42cc8ddea9f38209852688edc95a470ee137d90",
- "sig": "RAfUtLiqk2DJhMUG41ib539eAMMAwm2J1DbMLrfTyRGhzbYOC//SB0J453X6xhE8SP2mEvBuZQxTulxEIql1Aw==",
- "notes": "치과치료(보존치료)·(보철치료) 담보도 보존 치료·보철 치료로 읽기"
+ "file": "patch-326.html.gz",
+ "sha256": "adad57c4ee333b5e3193d95d095e259319b3e3ab1043701344040be54826acb8",
+ "sig": "hS6+ysPR63N4UWw3fQor6m/fwltH1U6UHmOM2xuejVP3PVpQSCbchriebotWqBdaCT/zlbNRMTJQk4y3qWqzDQ==",
+ "notes": "삼성 골절 진단비(치아 파절(깨짐, 부러짐) 제외)를 치아제외 칸으로"
 }
