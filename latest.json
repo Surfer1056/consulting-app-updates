@@ -1,8 +1,8 @@
 {
- "ver": 293,
+ "ver": 294,
  "shell": 2,
- "file": "patch-293.html.gz",
- "sha256": "7b13ce2144c24985463e1e8eae710ecc6f671f33905473db4f5dff09463acd90",
- "sig": "1QJoLpqRaS/vtDPQbejg4p93zN01x/2f5uee/WI2K77qcEVcuJW/sLXUImqkNdhw8gA4D80p/SbMiHWifkqfDA==",
- "notes": "비교표에도 왼쪽 큰 분류 칸 추가\n분류 칸 색 정리 (실손 파랑 · 암 빨강 계열로 구분)"
+ "file": "patch-294.html.gz",
+ "sha256": "b3f1ad1e7180a36622b75919ed1d38c0159a216d1362836a526e755f7f1ee65a",
+ "sig": "Jzje6KAeK1LQ3pKIFfJ2ilwU5GwiBauRqEu07t7pS+pOSOmdmsPXuezcnbORcx9DGqe2UaHHR8AFc5YdcBI3CQ==",
+ "notes": "보장분석표 [현재 보장만] 버튼: 상품별 칸 없이 분류·소분류·보장총액·적정 여부만"
 }
