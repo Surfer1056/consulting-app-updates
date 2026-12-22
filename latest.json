@@ -1,8 +1,8 @@
 {
- "ver": 290,
+ "ver": 291,
  "shell": 2,
- "file": "patch-290.html.gz",
- "sha256": "07538c6897c6a107678ea64647010d3cd6e5e11cbbdf55df240280e0c4a8b390",
- "sig": "APWQFs00stA6Jm2KavSn/zW+9jTU9J1J4U+5M5aGRrpc/Ta+wtOJZ8/uzw1w/Scsaagdu/6YvWzU20+GSjAmDA==",
- "notes": "비교표: 아래 설명 문구(간병 계산·바뀐 항목만 표시) 모두 제거"
+ "file": "patch-291.html.gz",
+ "sha256": "fce1b2837f0da1a2418cce212a50d074284b525f9722076f85bba32c6ad123ae",
+ "sig": "0oX1XxlihAOmgJgTX9JJtfxscECpAJxbx88AUcga5UKRvcAyYfoovyhfWJW0rkUsm2JUl+OVHCe8zFktxklVDw==",
+ "notes": "보장 점수 막대 색 설명: 증가 / 감소"
 }
