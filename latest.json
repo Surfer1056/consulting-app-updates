@@ -1,16 +1,16 @@
 {
- "ver": 376,
+ "ver": 377,
  "shell": 2,
- "file": "patch-376.html.gz",
- "sha256": "62c6aa4599c33055cd663d03e542de8c1e8c3fd9005d5aaa181b0769943a9cd1",
- "sig": "MXRh7O6o6w4TdB4T+BI1OnYmZyyJ7sz1yJOpsA3Lbs9yI6x0Fc4f3r3U1LB8YSHyrtqJWrBasX4pMXAmzZppCQ==",
- "notes": "확인 창을 닫은 뒤 입력칸이 안 눌리던 문제 고침 (본체 9)",
+ "file": "patch-377.html.gz",
+ "sha256": "ad1c5ff6ef85718dd009896a10e826b1e70a1bfd352f7b73d79ba9e5893c4e19",
+ "sig": "+27lCQAZVXk/B9VEDGU0hpSqIOk+MotUgdgpzKNOCCgQLZUDEDcvUVRgfAozuQ7tTIpYz1Bq5ZLcNOrA2zfcDA==",
+ "notes": "카톡 친구 읽기: 상태메시지 빼기, 물산→울산, 이번에 안 읽힌 이름 모아 보기 (본체 10)",
  "core": {
-  "ver": 9,
+  "ver": 10,
   "shell": 4,
   "loader": 1,
-  "file": "core-9.json.gz",
-  "sha256": "c393496e43bd46770f4eea6cc89b85b8cd29001648ba2b43fba59310834b8cb8",
-  "sig": "J5J1T+WRl65OZ+R63Ln+z5bOzx62e6VIU3i6AxJ6mrtuwmZlZPeIE2bM0fbJWcszXovrxpQj0kcAhjP7w2MQBQ=="
+  "file": "core-10.json.gz",
+  "sha256": "0bd07b8f96ff446a17eb3481b75ba2837b5d90c4899d2f4dc4155666ec46f41e",
+  "sig": "eBRnyLfbvkSWM3EzHjTA6VYfr9/rm4NyZxCoNknegjdINKpV7nKa6aq/3fgP9jQb1EbhjaWrxjj91JdmvMQFBw=="
  }
 }
