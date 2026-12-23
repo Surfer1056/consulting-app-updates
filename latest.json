@@ -1,10 +1,10 @@
 {
- "ver": 385,
+ "ver": 386,
  "shell": 2,
- "file": "patch-385.html.gz",
- "sha256": "3a8820d9f1e23226871e184d55ca6838a3b8975b9f7bee1ef0d5588342abad5e",
- "sig": "B/kPcmEvr8AQTnRoGGv5UbEE0tlBIEyzu/GDj5KOls+GF2V0Z45PqNBGIkU28xLHkaytC2BZfu6Ka1bLzfQqAQ==",
- "notes": "카톡 친구 고침 제안: 부&→부천, 서。→서울 00, 규害→규흠",
+ "file": "patch-386.html.gz",
+ "sha256": "729aec8ab140e5a26505d5d3398a872a0c387383c6de1469e42398bb7169a193",
+ "sig": "O5MECSP0HzgmhWK8FO/52aO85nYztOtilFT9FDg3Ogm/Sc8lYcHo9Qe8uGnO+DPzhyNeqEZwaWvEE1QOrD+fDg==",
+ "notes": "카톡 순서 칸: 같은 사람으로 이어지는 중복 줄 표시·지우기",
  "core": {
   "ver": 12,
   "shell": 4,
