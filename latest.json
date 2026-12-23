@@ -1,8 +1,8 @@
 {
- "ver": 353,
+ "ver": 354,
  "shell": 2,
- "file": "patch-353.html.gz",
- "sha256": "cf902b7e85d13d755839c980dc59d47644f0c121701864f8c9326b3db31f389f",
- "sig": "FrU+n81DUuet3UMdIiEN4qWUZC4mkA7gG+tGYkklW9M8ZGAhE9TIRJchfvtOQBIgE8TNxIABuoqgPl+dUwJmCg==",
- "notes": "왼쪽 메뉴: 만들 자료 분류(기존 보험 점검·설계 제안·가입 후), 병력 확인 심사 기준 바로가기(지금 고른 5.N.5·3.N.5 표시)"
+ "file": "patch-354.html.gz",
+ "sha256": "96ce272b5d64967363171d3dd863560833086b5369f45ab9c4b1200c767a8cea",
+ "sig": "vUyiU3x+wpi8GSg2pdbBGuMJChgNKtG6tQUYBBGXl7xkytE+WK7ToD8wi/kdDtSFes53tTp8La3ut+5ZzOnwCQ==",
+ "notes": "N대 수술비는 50대 이상만 집계"
 }
