@@ -1,8 +1,8 @@
 {
- "ver": 356,
+ "ver": 357,
  "shell": 2,
- "file": "patch-356.html.gz",
- "sha256": "81df43c921dfb112ad480d5cdfe613eac56c9e8c6b38901e521ea7a9bc85812a",
- "sig": "4kosX2jqZyih9JViDWyyBMDULUcoek4j21s5mZvVnMyqiYxZvQK3fAjQKvoGUN3YoMxX2ZeTEvg+rWEG3ZcGDA==",
- "notes": "회사 로고·회사명을 접는 칸으로, 고객명·출생연도·날짜 칸 높이 맞춤"
+ "file": "patch-357.html.gz",
+ "sha256": "315d1eaf0afe587745b96ba0a9930f667f8d129a6282e6b607df700e1b4518dc",
+ "sig": "f7cyiOsb8eGbsLwsKV4ERtzktO+P+NXbJYcbaeoJMe94D5k503cVr69tF/x4hukyGMaieE3nmC+caoTfjPE2Ag==",
+ "notes": "새 기능: 첫 연락 카톡 도우미 (소개 이미지·머리말·인사말 순서대로 복사)"
 }
