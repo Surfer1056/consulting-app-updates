@@ -1,10 +1,10 @@
 {
- "ver": 373,
+ "ver": 374,
  "shell": 2,
- "file": "patch-373.html.gz",
- "sha256": "ecb5fded0e83ff5f0f8b6c329b656bf9b18347ca5714632de9c9b0dcebb11622",
- "sig": "AVROWLRxolNLNGBqVyxL+egrDgpdkwRXtRGLNbxnmEwlOi+/k017BomDMNFIao7bG7z/fHrowsl2WrmQR3KUCw==",
- "notes": "카톡 친구: 카톡 순서 그대로 보기(번호·읽힌 글자 그대로), 휴지통 비우기, 자주 틀리는 글자 자동 고침",
+ "file": "patch-374.html.gz",
+ "sha256": "2cf7cfc358af4f00cb05c2d8821558c9cf9ed84929f87a41bd60c213577372f7",
+ "sig": "wzEyL9PESna0zzpE6/4/KRo/aUsk92SZDjqcoFwzr6b0WfpbvIC8oKvmWiTthO+lDnlHqoWG4HMbnIW3le+lBg==",
+ "notes": "카톡 친구: 전부 휴지통에 넣어도 휴지통이 보이게",
  "core": {
   "ver": 7,
   "shell": 4,
