@@ -1,8 +1,8 @@
 {
- "ver": 354,
+ "ver": 355,
  "shell": 2,
- "file": "patch-354.html.gz",
- "sha256": "96ce272b5d64967363171d3dd863560833086b5369f45ab9c4b1200c767a8cea",
- "sig": "vUyiU3x+wpi8GSg2pdbBGuMJChgNKtG6tQUYBBGXl7xkytE+WK7ToD8wi/kdDtSFes53tTp8La3ut+5ZzOnwCQ==",
- "notes": "N대 수술비는 50대 이상만 집계"
+ "file": "patch-355.html.gz",
+ "sha256": "4735326f80dd8b3ab43c6f13ae0c70a5ecd639870fac1372457400bcd7496fb2",
+ "sig": "AgenR/sm8YjHXEOPwbYMlKyyubRbCwAUZBfMJ7lihwZ00xavsO8zNXsH4y3xkD8GRH2oRE8RrFW9PFcPtxVrCg==",
+ "notes": "유사암 종류별로 나뉜 진단 줄(경계성종양·기타피부암·상피내암)은 가장 큰 금액만"
 }
