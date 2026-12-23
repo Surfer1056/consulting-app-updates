@@ -1,8 +1,8 @@
 {
- "ver": 359,
+ "ver": 360,
  "shell": 2,
- "file": "patch-359.html.gz",
- "sha256": "54706a1c81d94d68889099992954cab8cea93299ab0f851847b181ac7fd8a592",
- "sig": "gFyenNFCGWt1o3SrWUgHy0577/Q+Yu/hbsRLrXO+KQ1nWkrfMOI1PP56Z8em3U6lOOYTOPbZdmNUAHTvVByLBw==",
- "notes": "첫 연락 카톡: CRM 주소 넣는 칸 (평소 들어가는 주소로 열기)"
+ "file": "patch-360.html.gz",
+ "sha256": "25f9f22f6718b5e906e4326a4ef1edc7c54bd5f17b58d21e2e7a47c815807f4c",
+ "sig": "Cr/LKqaZACxkQie7Ds9vP0vU4HqX5lZ/dokdR7zr1UonjhvRigTGL0KJFfiAOtQfncHzngOKmD/jI8nThP18Bg==",
+ "notes": "첫 연락 카톡: 크롬 CRM에서 복사한 화면을 단축키로 그대로 붙여 넣기 선택"
 }
