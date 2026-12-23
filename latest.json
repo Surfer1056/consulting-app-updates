@@ -1,10 +1,10 @@
 {
- "ver": 371,
+ "ver": 372,
  "shell": 2,
- "file": "patch-371.html.gz",
- "sha256": "e9379cdb60fcbc3e0dccd6e6c05ac4fa452847a259daad40e37779bf421ea49a",
- "sig": "FRyZdV4VWmVWXpmz9bH1wJPTMddebnrVP66CuN00IthzAlqruZg6AFW0vk1zY2IAk0fMIGkEhigL3dTlrob7Bw==",
- "notes": "카톡 친구: 휴지통(되살리기), 한 줄에 한 명씩 세로 목록",
+ "file": "patch-372.html.gz",
+ "sha256": "5a186e24d8edb3c58d4a9bfe7f367b850d6c3951bbe06f6be023ece91b43eb39",
+ "sig": "Ntw4/PMr3Pv96WewOCCsWnKv9x61NVpQlVsaUs10866gElQtaQTTUqf/UKjDHyVP9R+LG9ftJ6OEdUDiAWf/Dg==",
+ "notes": "첫 연락 카톡: 프로그램 안 CRM 창 기능 제거 (크롬에서 복사해 붙이기만)",
  "core": {
   "ver": 7,
   "shell": 4,
