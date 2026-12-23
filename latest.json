@@ -1,10 +1,10 @@
 {
- "ver": 386,
+ "ver": 387,
  "shell": 2,
- "file": "patch-386.html.gz",
- "sha256": "729aec8ab140e5a26505d5d3398a872a0c387383c6de1469e42398bb7169a193",
- "sig": "O5MECSP0HzgmhWK8FO/52aO85nYztOtilFT9FDg3Ogm/Sc8lYcHo9Qe8uGnO+DPzhyNeqEZwaWvEE1QOrD+fDg==",
- "notes": "카톡 순서 칸: 같은 사람으로 이어지는 중복 줄 표시·지우기",
+ "file": "patch-387.html.gz",
+ "sha256": "27eebdfe19b7ed93bbf48567ca813c7b03c95b717e401394ef5fd0f071052a1e",
+ "sig": "vvkb4f/7ruckQQCGfA0tgP8SSfmxn2UfMUpUCziStAHxOeKmV7LMesq60YXHWZ8jRPaeWkhJEKFaR4R5R5ylDg==",
+ "notes": "카톡 친구 화면 정리: 더보기·정리 메뉴, 고른 사람이 있을 때만 버튼 줄",
  "core": {
   "ver": 12,
   "shell": 4,
