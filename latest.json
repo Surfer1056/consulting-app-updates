@@ -1,16 +1,16 @@
 {
- "ver": 380,
+ "ver": 381,
  "shell": 2,
- "file": "patch-380.html.gz",
- "sha256": "27e1c4825dc00290b705a0e7b5ccdf2b9d5d41e56ddf3f122ac6bc443d65c2fe",
- "sig": "geesFuRr4OamiTniogEpO+ppbMw1ZN32+2Ay96n78UNtZuvWhQdgJ9+1OW3ANIoWBI4CbdrlzJAyAfH1wySjCw==",
- "notes": "매크로 멈추기 버튼을 작게 (화면 오른쪽 아래 구석) — 본체 11",
+ "file": "patch-381.html.gz",
+ "sha256": "2076b2f91335ddf0ef6fcb0f067459881a4a445021335da193c43b341da6b083",
+ "sig": "z+sgjQQDGAsSiAGz+qXmrnUTB0Qw3WOYq9BZZMbnsGVB2xFH6xkwgv8uNFokxJxV1fqqLpQR2QFLxzkZrIKoBQ==",
+ "notes": "카톡 친구 읽기: 67명만 읽히던 문제(상태메시지는 글자색으로 구분), 미래에셋·DB 띄어쓰기 자동 고침 (본체 12)",
  "core": {
-  "ver": 11,
+  "ver": 12,
   "shell": 4,
   "loader": 1,
-  "file": "core-11.json.gz",
-  "sha256": "81c1685abd7783838b5de846bba8c0bc16395874f34d0d544f0a65a5d9cafb8f",
-  "sig": "lmDBBN4vTCRg6L+Vke1my155COAzTPRbPVsCPIc1+VaDAW/tCVUDp28X6cE5bspgkkJ0sUMxxPX2chwunkgFCw=="
+  "file": "core-12.json.gz",
+  "sha256": "f9b386a6d5ef3b7787082b3c464f7ca6f006e052a5a0a2ce6198ab096e6aa5c1",
+  "sig": "DOjVoi1KmQ/SU2miiinXzBXo++yPmcJ5fqQJke6FBIkDKu03bpUlJjE5Y3jlUTFe0P9gXto99mLw+ROKLbptDA=="
  }
 }
