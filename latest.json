@@ -1,8 +1,16 @@
 {
- "ver": 363,
+ "ver": 364,
  "shell": 2,
- "file": "patch-363.html.gz",
- "sha256": "bab91e442f2baf753ca8bc78f091b145058ddce24d47fc0ecaec452e91670220",
- "sig": "F3SLkiny0Lqver6csQoDjz86M/X8Lll/gbxVJ8rpsiwljY6/7KaqkrWgzewF7Q5pbqLoCkx1+Q5BVVl16jEmAw==",
- "notes": "본체도 프로그램 안에서 업데이트되는 설치본(v4) 준비"
+ "file": "patch-364.html.gz",
+ "sha256": "f8be794dfa43e072dc74bbb6a8b0f0d15c7a5362245c5a05d132ae0eaa4d0b23",
+ "sig": "RIhw4OB5ebSpXGPCcEGxgevYuS59uL2WaadBz7kJ3YweLJDao+VdKc71eZQvR7ETXBVzS8Kj0tgXwUO/Bt55AA==",
+ "notes": "카톡 친구 목록 불러오기 (새로 추가된 친구만 골라 명단에 넣기) — 본체 2",
+ "core": {
+  "ver": 2,
+  "shell": 4,
+  "loader": 1,
+  "file": "core-2.json.gz",
+  "sha256": "9889f62b75bc273c074956e546e647767f87f5344883ab0015673b085cf06f44",
+  "sig": "3UgJmCWLOotXUo/DrWh5N8R/f13rAVQTKilBf6QmOp13RDuCBM6Kl/SrUFNUeQk4xUCLxONPIzliKhMeJn1uBQ=="
+ }
 }
