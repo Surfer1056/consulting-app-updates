@@ -1,8 +1,8 @@
 {
- "ver": 360,
+ "ver": 361,
  "shell": 2,
- "file": "patch-360.html.gz",
- "sha256": "25f9f22f6718b5e906e4326a4ef1edc7c54bd5f17b58d21e2e7a47c815807f4c",
- "sig": "Cr/LKqaZACxkQie7Ds9vP0vU4HqX5lZ/dokdR7zr1UonjhvRigTGL0KJFfiAOtQfncHzngOKmD/jI8nThP18Bg==",
- "notes": "첫 연락 카톡: 크롬 CRM에서 복사한 화면을 단축키로 그대로 붙여 넣기 선택"
+ "file": "patch-361.html.gz",
+ "sha256": "ad87893d715b266858601880b4590a774c6876a5a5271923058702b8618da558",
+ "sig": "nhz5x/nw8vOv3Z+Jj+qinGtCOQqzr3iYGrjsqTqXLEQ2FNwjraDMvRHtWk/Xw0cpw8t31dnL2PdTzK4S+w4HAg==",
+ "notes": "첫 연락 카톡: '크롬에서 CRM 열기' 버튼"
 }
