@@ -1,16 +1,16 @@
 {
- "ver": 388,
+ "ver": 389,
  "shell": 2,
- "file": "patch-388.html.gz",
- "sha256": "a8c6fef229289b9130741b6c06c211585fdad7d0bc6afbe853320f8800df0239",
- "sig": "umnwsBH6HX6/lAyymUMBDWKR5bVYa1Nfk9jxn3eWGLTa+bRPP9g+TubXcw2t8M454r3M/+7LL9L4B6l6nE5yBQ==",
- "notes": "카톡 친구: 직접 추가 기능",
+ "file": "patch-389.html.gz",
+ "sha256": "68d95dee98be8fa4a565a8987e6cc562f2acdb0a97700c34f10fefdf09d58f32",
+ "sig": "NFcOEL2ShnUGQSc3eExfktP9l54cEASax9tFIc0Hg1ZknMIwXgShJDG+rDsxbsMTZ8l9KZT5zN/zroPLa0eZBw==",
+ "notes": "카톡 자동 발송: 검색칸 찾기 고침(키보드 대체), 고객별 CRM 보장분석지 보내기, 순서대로 복사 칸 뺌",
  "core": {
-  "ver": 12,
+  "ver": 13,
   "shell": 4,
   "loader": 1,
-  "file": "core-12.json.gz",
-  "sha256": "f9b386a6d5ef3b7787082b3c464f7ca6f006e052a5a0a2ce6198ab096e6aa5c1",
-  "sig": "DOjVoi1KmQ/SU2miiinXzBXo++yPmcJ5fqQJke6FBIkDKu03bpUlJjE5Y3jlUTFe0P9gXto99mLw+ROKLbptDA=="
+  "file": "core-13.json.gz",
+  "sha256": "22888c411bad9bbb7ddd0dec5a45aabbf26bb11ed7ef332354cbf0fd3ca02ed4",
+  "sig": "WSPG4hA5/1fIkhiuUiIhP+Ra5be16ArEha0YJ/C2q/ugDy1QEKJMlxQbw5fIP/2HdeM1n5DtGYuafiKTmi+dBQ=="
  }
 }
