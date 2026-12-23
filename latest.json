@@ -1,16 +1,16 @@
 {
- "ver": 392,
+ "ver": 393,
  "shell": 2,
- "file": "patch-392.html.gz",
+ "file": "patch-393.html.gz",
  "sha256": "5201a1fe88880e9b53570761fe1ac30ff991f8835f232f5793307d0b4db89e0a",
- "sig": "03mcyMmwZrLw96HCaMwvn6SnX+44xjDReh7+/R0LZVdLEcQmBCh7uAR51S5eKplI/nahunpUc6At5FU78oUADQ==",
- "notes": "카톡 자동 발송: 검색으로 잘못 열린 다른 대화방은 바로 닫기",
+ "sig": "6l7B3xSIz6qv46H+AuhvhAE4qQPBEKndeyZMKwl7C/8TcFP3lDlRs3OvqPZld7Z9MWWQUfLhfzIJNftEsm3aBw==",
+ "notes": "카톡 자동 발송: 대화방 창 이름 비교를 너그럽게, 못 찾을 때 대신 열린 방 이름 보여 주기",
  "core": {
-  "ver": 15,
+  "ver": 16,
   "shell": 4,
   "loader": 1,
-  "file": "core-15.json.gz",
-  "sha256": "89c698e2c97d6ff28a97d6c5a7424b2f3b27caa527c0480cb2bee8afbbd8e94b",
-  "sig": "NX5KHquAlm+AcQZFr659mbwornaLzb7Ml7rrhsbhXbrFj9IDSnAdfG+rr0N8iFVGO/t2/azhWRABrjq062GpBg=="
+  "file": "core-16.json.gz",
+  "sha256": "5874ec1d756b13eedc5f02e63ab9d29636ddde944a2610d6a78ac458803aac9b",
+  "sig": "MxtdBVmy7qc99DQgBuuH9OGGFjUQZ1LHrd5nQptVJyBh9zJeDiO3UEgeSkE4seWK2nc9p/sAq872CvImWVZgDQ=="
  }
 }
