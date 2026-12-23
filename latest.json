@@ -1,8 +1,8 @@
 {
- "ver": 351,
+ "ver": 352,
  "shell": 2,
- "file": "patch-351.html.gz",
- "sha256": "f9eff6ca6582ed49bf19c3169cf1d04fc49b381651f97743a6d9f6670759f997",
- "sig": "joijUivBM3K6UwZI3OK6YZ1EcUvSDsmvhydUXoon0oYbgmZIpT1zVde058yE9OlyZiKcRGPSFJnQ19RMy65RBw==",
- "notes": "상품별 상세: 줄 색칠 중일 때 끝내기 버튼·Esc 추가, 글자 형광 버튼을 누르면 줄 색칠을 끝냄"
+ "file": "patch-352.html.gz",
+ "sha256": "8c0b6b81d9e7fbd03480842b56654133a85d8d1122de46cc643084c4f3581d40",
+ "sig": "yNYWgcNAJnBKqzP14fd+5wszF/TsCD/DzUGfdPRht/Sd84Ts8NyGspXSvdDVTclcLbfR0vOiKMkiHftOOkw5AQ==",
+ "notes": "왼쪽 메뉴에 보장분석 '만들 자료' 바로가기(접기·펴기)"
 }
