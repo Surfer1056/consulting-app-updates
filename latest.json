@@ -1,16 +1,16 @@
 {
- "ver": 379,
+ "ver": 380,
  "shell": 2,
- "file": "patch-379.html.gz",
+ "file": "patch-380.html.gz",
  "sha256": "27e1c4825dc00290b705a0e7b5ccdf2b9d5d41e56ddf3f122ac6bc443d65c2fe",
- "sig": "Qq7svG87ke4emt4TqIuobdiSHQULtm17XaompiV4LP+fXqE41LMt2ZwRSpZUEiITdzTdtDl7w7G7ZcJMay2oDQ==",
- "notes": "카톡 순서 칸: (없음) 줄도 휴지통으로, (없음)·(이름 아님) 줄 한 번에 비우기",
+ "sig": "geesFuRr4OamiTniogEpO+ppbMw1ZN32+2Ay96n78UNtZuvWhQdgJ9+1OW3ANIoWBI4CbdrlzJAyAfH1wySjCw==",
+ "notes": "매크로 멈추기 버튼을 작게 (화면 오른쪽 아래 구석) — 본체 11",
  "core": {
-  "ver": 10,
+  "ver": 11,
   "shell": 4,
   "loader": 1,
-  "file": "core-10.json.gz",
-  "sha256": "0bd07b8f96ff446a17eb3481b75ba2837b5d90c4899d2f4dc4155666ec46f41e",
-  "sig": "eBRnyLfbvkSWM3EzHjTA6VYfr9/rm4NyZxCoNknegjdINKpV7nKa6aq/3fgP9jQb1EbhjaWrxjj91JdmvMQFBw=="
+  "file": "core-11.json.gz",
+  "sha256": "81c1685abd7783838b5de846bba8c0bc16395874f34d0d544f0a65a5d9cafb8f",
+  "sig": "lmDBBN4vTCRg6L+Vke1my155COAzTPRbPVsCPIc1+VaDAW/tCVUDp28X6cE5bspgkkJ0sUMxxPX2chwunkgFCw=="
  }
 }
