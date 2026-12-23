@@ -1,16 +1,16 @@
 {
- "ver": 391,
+ "ver": 392,
  "shell": 2,
- "file": "patch-391.html.gz",
+ "file": "patch-392.html.gz",
  "sha256": "5201a1fe88880e9b53570761fe1ac30ff991f8835f232f5793307d0b4db89e0a",
- "sig": "8C083IoHwBTmFOMjgAWpw0C9WaYUNSOEeRfpCd65/Ud/hpNeyYt7+fw4/Rs9WlFCejrLZo9WXknzappia1G4Aw==",
- "notes": "보장분석지: CRM 화면 복사 → Ctrl+V로 붙여 넣기, 다음 고객으로 자동 이동",
+ "sig": "03mcyMmwZrLw96HCaMwvn6SnX+44xjDReh7+/R0LZVdLEcQmBCh7uAR51S5eKplI/nahunpUc6At5FU78oUADQ==",
+ "notes": "카톡 자동 발송: 검색으로 잘못 열린 다른 대화방은 바로 닫기",
  "core": {
-  "ver": 14,
+  "ver": 15,
   "shell": 4,
   "loader": 1,
-  "file": "core-14.json.gz",
-  "sha256": "9c42103b1bd2647453b7133f67d0d5eaac706ffb1d255ac5fee2de20e9441667",
-  "sig": "IGfMeMzihrop7FH4YHInefxlBKUcifOj1rsE0nX/+ZFLnoyQ2Imglng0ED/XvU8yR9ZHztn8MOxYc5ohMQGwBA=="
+  "file": "core-15.json.gz",
+  "sha256": "89c698e2c97d6ff28a97d6c5a7424b2f3b27caa527c0480cb2bee8afbbd8e94b",
+  "sig": "NX5KHquAlm+AcQZFr659mbwornaLzb7Ml7rrhsbhXbrFj9IDSnAdfG+rr0N8iFVGO/t2/azhWRABrjq062GpBg=="
  }
 }
