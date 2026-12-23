@@ -1,10 +1,10 @@
 {
- "ver": 370,
+ "ver": 371,
  "shell": 2,
- "file": "patch-370.html.gz",
- "sha256": "40ccfd8751b8da1cdcbee1008605e5781135d1bd5ea3acc17c828496d3c234d4",
- "sig": "ZVKkSEVrBgW8MObSzve7nN6Dlyv7Y/yLEvKZ+j7e3Iln2z5O1vdCJFkR/SIhu0nKhgeD9pzZcEikKMfFgxBtAw==",
- "notes": "카톡 친구: 원드라이브로 다른 PC와 맞추기, 잘못 읽힌 글자 규칙 배우기, 기호 섞인 이름 모아 보기 (본체 7)",
+ "file": "patch-371.html.gz",
+ "sha256": "e9379cdb60fcbc3e0dccd6e6c05ac4fa452847a259daad40e37779bf421ea49a",
+ "sig": "FRyZdV4VWmVWXpmz9bH1wJPTMddebnrVP66CuN00IthzAlqruZg6AFW0vk1zY2IAk0fMIGkEhigL3dTlrob7Bw==",
+ "notes": "카톡 친구: 휴지통(되살리기), 한 줄에 한 명씩 세로 목록",
  "core": {
   "ver": 7,
   "shell": 4,
