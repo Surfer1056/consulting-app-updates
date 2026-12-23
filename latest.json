@@ -1,16 +1,16 @@
 {
- "ver": 375,
+ "ver": 376,
  "shell": 2,
- "file": "patch-375.html.gz",
- "sha256": "330fd5931205ce3c6b60fad348b764d3ae53d07b8571a3e30835c98e821262e2",
- "sig": "BhkjQI9hyKHQiB3ATS1pmpFd6LVmFNf1wS5lJpUhIHSQWvnFx+72NTiPbgF50UO4PnYMNHtp/SE+anD1lqEuAg==",
- "notes": "매크로 멈추기: 친구 목록 읽기·자동 발송 중 화면 오른쪽 아래 멈추기 버튼과 Esc (본체 8)",
+ "file": "patch-376.html.gz",
+ "sha256": "62c6aa4599c33055cd663d03e542de8c1e8c3fd9005d5aaa181b0769943a9cd1",
+ "sig": "MXRh7O6o6w4TdB4T+BI1OnYmZyyJ7sz1yJOpsA3Lbs9yI6x0Fc4f3r3U1LB8YSHyrtqJWrBasX4pMXAmzZppCQ==",
+ "notes": "확인 창을 닫은 뒤 입력칸이 안 눌리던 문제 고침 (본체 9)",
  "core": {
-  "ver": 8,
+  "ver": 9,
   "shell": 4,
   "loader": 1,
-  "file": "core-8.json.gz",
-  "sha256": "8577afe21c177fc97d6c5244746024a1c3ffc3ba2f3f3820932c182aa8dde90c",
-  "sig": "tfik+lkya1LNRlm6nyQbxhwRr1xypWPBcagq/PreigAGlOk58xOD2v6yz2iUWn5r6ILWq2YYttGeocj/AgPUAA=="
+  "file": "core-9.json.gz",
+  "sha256": "c393496e43bd46770f4eea6cc89b85b8cd29001648ba2b43fba59310834b8cb8",
+  "sig": "J5J1T+WRl65OZ+R63Ln+z5bOzx62e6VIU3i6AxJ6mrtuwmZlZPeIE2bM0fbJWcszXovrxpQj0kcAhjP7w2MQBQ=="
  }
 }
