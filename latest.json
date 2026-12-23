@@ -1,16 +1,16 @@
 {
- "ver": 364,
+ "ver": 365,
  "shell": 2,
- "file": "patch-364.html.gz",
- "sha256": "f8be794dfa43e072dc74bbb6a8b0f0d15c7a5362245c5a05d132ae0eaa4d0b23",
- "sig": "RIhw4OB5ebSpXGPCcEGxgevYuS59uL2WaadBz7kJ3YweLJDao+VdKc71eZQvR7ETXBVzS8Kj0tgXwUO/Bt55AA==",
- "notes": "카톡 친구 목록 불러오기 (새로 추가된 친구만 골라 명단에 넣기) — 본체 2",
+ "file": "patch-365.html.gz",
+ "sha256": "9886b0b40e95ddac8b9165b2327146606f4d9c9e4fa657203371229533bd90d2",
+ "sig": "fThsIR/XTrmfDhSMyuypRliye/xIMeEfNnHMne7cYQE/wfZI9c/Eup5RIReHfQeNJQaQ6a13uQYFvWoscfErCQ==",
+ "notes": "카톡 친구 목록: 화면 글자 인식으로 1,600명 끝까지 읽기, 문구에는 한글 이름만 (본체 3)",
  "core": {
-  "ver": 2,
+  "ver": 3,
   "shell": 4,
   "loader": 1,
-  "file": "core-2.json.gz",
-  "sha256": "9889f62b75bc273c074956e546e647767f87f5344883ab0015673b085cf06f44",
-  "sig": "3UgJmCWLOotXUo/DrWh5N8R/f13rAVQTKilBf6QmOp13RDuCBM6Kl/SrUFNUeQk4xUCLxONPIzliKhMeJn1uBQ=="
+  "file": "core-3.json.gz",
+  "sha256": "0a39d6747751c37c01ad74a2e6a82671c154da226ceb16bea85f38984abfd129",
+  "sig": "/4hZ8ef4F0iSg4aCmZbTPOmuCHkmvlgURYAf8NmHvvjK7Az1HCrfYWtaixwoL0qV9JisMymuCyDCVOAdJ95YCw=="
  }
 }
