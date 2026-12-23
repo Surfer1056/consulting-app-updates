@@ -1,10 +1,10 @@
 {
- "ver": 387,
+ "ver": 388,
  "shell": 2,
- "file": "patch-387.html.gz",
- "sha256": "27eebdfe19b7ed93bbf48567ca813c7b03c95b717e401394ef5fd0f071052a1e",
- "sig": "vvkb4f/7ruckQQCGfA0tgP8SSfmxn2UfMUpUCziStAHxOeKmV7LMesq60YXHWZ8jRPaeWkhJEKFaR4R5R5ylDg==",
- "notes": "카톡 친구 화면 정리: 더보기·정리 메뉴, 고른 사람이 있을 때만 버튼 줄",
+ "file": "patch-388.html.gz",
+ "sha256": "a8c6fef229289b9130741b6c06c211585fdad7d0bc6afbe853320f8800df0239",
+ "sig": "umnwsBH6HX6/lAyymUMBDWKR5bVYa1Nfk9jxn3eWGLTa+bRPP9g+TubXcw2t8M454r3M/+7LL9L4B6l6nE5yBQ==",
+ "notes": "카톡 친구: 직접 추가 기능",
  "core": {
   "ver": 12,
   "shell": 4,
