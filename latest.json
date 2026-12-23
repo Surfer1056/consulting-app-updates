@@ -1,16 +1,16 @@
 {
- "ver": 369,
+ "ver": 370,
  "shell": 2,
- "file": "patch-369.html.gz",
- "sha256": "5ba150603d9d260a734ef80b5dae5cfee48b3f8fa765fd3d282ea142b47a0e7a",
- "sig": "84RK8fiizGTbJTUD3gzhjkQCZs7049+YXejphw/1IVBD4L1/qu9Teikd0uGeoE041PE91FlrxmNqifWRgFkQAA==",
- "notes": "카톡 친구 목록: 다른 곳을 눌러도 체크 유지, 선택 인원 표시·선택 해제",
+ "file": "patch-370.html.gz",
+ "sha256": "40ccfd8751b8da1cdcbee1008605e5781135d1bd5ea3acc17c828496d3c234d4",
+ "sig": "ZVKkSEVrBgW8MObSzve7nN6Dlyv7Y/yLEvKZ+j7e3Iln2z5O1vdCJFkR/SIhu0nKhgeD9pzZcEikKMfFgxBtAw==",
+ "notes": "카톡 친구: 원드라이브로 다른 PC와 맞추기, 잘못 읽힌 글자 규칙 배우기, 기호 섞인 이름 모아 보기 (본체 7)",
  "core": {
-  "ver": 6,
+  "ver": 7,
   "shell": 4,
   "loader": 1,
-  "file": "core-6.json.gz",
-  "sha256": "598a7676f209997e888e40c570558876ce2304ec1bdfdb89f880af349a2a663a",
-  "sig": "tCRQ0LhwKbMSXrasyiHBscH5yMAjk/BBqfXkQKYJ13I1cmbQlHKx5GafKm/TAC230I2YBcFjYn6xktKtmok6Cg=="
+  "file": "core-7.json.gz",
+  "sha256": "33e920b277c8995812c073a6c02f5bd5582ab960cc79ba208f4c1df38da68fc1",
+  "sig": "oIyhUOb1Ism3i5hEj2lk9LELIZVJ51sss+QFhIBufzi+kZp04BaVYh7YiHRNgjmIlyBayMGuuMGUi0zY6UbzBg=="
  }
 }
