@@ -1,8 +1,8 @@
 {
- "ver": 350,
+ "ver": 351,
  "shell": 2,
- "file": "patch-350.html.gz",
- "sha256": "1ab411951facb5eedf2f87181bd2b3bd577f2b86902cd46c139c6f793e452a87",
- "sig": "nY5hnEsDF5VSnXzZe4nJgw3IJewAxq+0QZYqKAJQ7YIvMQhAau3DTf6lOwQ0vt7xu21KD/nem62da2m34cBmAw==",
- "notes": "'암(특정유사암포함)' 담보를 일반암 치료비로 읽기"
+ "file": "patch-351.html.gz",
+ "sha256": "f9eff6ca6582ed49bf19c3169cf1d04fc49b381651f97743a6d9f6670759f997",
+ "sig": "joijUivBM3K6UwZI3OK6YZ1EcUvSDsmvhydUXoon0oYbgmZIpT1zVde058yE9OlyZiKcRGPSFJnQ19RMy65RBw==",
+ "notes": "상품별 상세: 줄 색칠 중일 때 끝내기 버튼·Esc 추가, 글자 형광 버튼을 누르면 줄 색칠을 끝냄"
 }
