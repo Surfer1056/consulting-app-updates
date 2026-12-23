@@ -1,8 +1,8 @@
 {
- "ver": 355,
+ "ver": 356,
  "shell": 2,
- "file": "patch-355.html.gz",
- "sha256": "4735326f80dd8b3ab43c6f13ae0c70a5ecd639870fac1372457400bcd7496fb2",
- "sig": "AgenR/sm8YjHXEOPwbYMlKyyubRbCwAUZBfMJ7lihwZ00xavsO8zNXsH4y3xkD8GRH2oRE8RrFW9PFcPtxVrCg==",
- "notes": "유사암 종류별로 나뉜 진단 줄(경계성종양·기타피부암·상피내암)은 가장 큰 금액만"
+ "file": "patch-356.html.gz",
+ "sha256": "81df43c921dfb112ad480d5cdfe613eac56c9e8c6b38901e521ea7a9bc85812a",
+ "sig": "4kosX2jqZyih9JViDWyyBMDULUcoek4j21s5mZvVnMyqiYxZvQK3fAjQKvoGUN3YoMxX2ZeTEvg+rWEG3ZcGDA==",
+ "notes": "회사 로고·회사명을 접는 칸으로, 고객명·출생연도·날짜 칸 높이 맞춤"
 }
