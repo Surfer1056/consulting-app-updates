@@ -1,16 +1,16 @@
 {
- "ver": 394,
+ "ver": 395,
  "shell": 2,
- "file": "patch-394.html.gz",
- "sha256": "9fde8077c4737e6d9ac5884054a2132323b522ba739ddec5032dd0c378b5c35b",
- "sig": "DY6XhLKzIXlC7Tw6F2ca0J0nqVTlci14JDijd/tk446+pMUh03tVSr1XVGB+FdzfcbpnRuIXos3xU8KA67L2CA==",
- "notes": "카톡 자동 발송: 입력칸 클릭→붙여 넣기→Enter로 실제 전송 확인, 머리말→보장분석지→인사말 순서",
+ "file": "patch-395.html.gz",
+ "sha256": "bea8d0b6b1787dac3a59d2f0aab186bfd16adf11dde152f67029a34d9705adfe",
+ "sig": "nWHSkcdykOPz7YSdFHtPzY2nHy3yTyDD1wU46M80SnNaM763fzwVExIiuxLyVugR8ACSL7VllHtepWQ7eGrADw==",
+ "notes": "카톡 자동 발송: 사진 보내기 창 기다렸다 전송, 글 전송 확인 시간 늘림, 단계별 기록",
  "core": {
-  "ver": 17,
+  "ver": 18,
   "shell": 4,
   "loader": 1,
-  "file": "core-17.json.gz",
-  "sha256": "2c78d288a09b7c5be3b51d725d5d560b56ed2f7d765dc186ec1d8b6dbf676a95",
-  "sig": "pwo40Kiu71by1cIgv9FqyGhEhzYkuQo8zDAAuRHqkA/PNe91J9RJywn2/G8XKaHdk7BXatpirgkhVqGSVE0bCg=="
+  "file": "core-18.json.gz",
+  "sha256": "d94da9e4aae26d2d65b1e9869f8f96dc2e2170279f02c5c2f3f298b026a915af",
+  "sig": "W7jUjfEy5idZPsAxVk+nVOYAOJs4CKxDxFHNSDbhuccXREfvlxTmQgKGxuZ0HC/ECHmtI7X4EYMOFQrglPY1Cw=="
  }
 }
