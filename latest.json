@@ -1,8 +1,8 @@
 {
- "ver": 361,
+ "ver": 362,
  "shell": 2,
- "file": "patch-361.html.gz",
- "sha256": "ad87893d715b266858601880b4590a774c6876a5a5271923058702b8618da558",
- "sig": "nhz5x/nw8vOv3Z+Jj+qinGtCOQqzr3iYGrjsqTqXLEQ2FNwjraDMvRHtWk/Xw0cpw8t31dnL2PdTzK4S+w4HAg==",
- "notes": "첫 연락 카톡: '크롬에서 CRM 열기' 버튼"
+ "file": "patch-362.html.gz",
+ "sha256": "bab91e442f2baf753ca8bc78f091b145058ddce24d47fc0ecaec452e91670220",
+ "sig": "wn+FOG2SA+TJqCvLoZMgOyD4XMzkkSFRwe8d+QOtMIcaU+mq5Kthf+VusE1e0poD10iJtOxDgaWEEE0C5N2ABg==",
+ "notes": "첫 연락 카톡: 명단 전체 자동 발송 화면 (새 본체 v3.3 필요)"
 }
