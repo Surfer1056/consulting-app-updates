@@ -1,8 +1,8 @@
 {
- "ver": 357,
+ "ver": 358,
  "shell": 2,
- "file": "patch-357.html.gz",
- "sha256": "315d1eaf0afe587745b96ba0a9930f667f8d129a6282e6b607df700e1b4518dc",
- "sig": "f7cyiOsb8eGbsLwsKV4ERtzktO+P+NXbJYcbaeoJMe94D5k503cVr69tF/x4hukyGMaieE3nmC+caoTfjPE2Ag==",
- "notes": "새 기능: 첫 연락 카톡 도우미 (소개 이미지·머리말·인사말 순서대로 복사)"
+ "file": "patch-358.html.gz",
+ "sha256": "738cd96820c71f95e36c398f90270f25e1982b982e2c3bb81dc1bf4217942fe5",
+ "sig": "ioLDkTQEh15Qbtx0VAoUKlxz0u2yn1cEPbtUoGjr8mu66yGU0fa66gscehcRbIPRfjS3c8HquxZuTv7si1owBQ==",
+ "notes": "첫 연락 카톡: 새 본체용 CRM 열기·화면 가져오기·카톡 단축키 붙여 넣기 화면"
 }
