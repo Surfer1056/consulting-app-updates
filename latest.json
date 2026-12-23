@@ -1,10 +1,10 @@
 {
- "ver": 382,
+ "ver": 383,
  "shell": 2,
- "file": "patch-382.html.gz",
- "sha256": "0d5492c42f3c94f25bca0900ba041545745ad368d9564ae4373616634aa911e5",
- "sig": "jI/uKzoERGy/Z1ygPKQ5a45arfUkEirCorli/N0Zzxp4Fa7tF0qV3trVEoodKlYNyje4Zjv98D0BNPAuz9wsCA==",
- "notes": "카톡 친구: '(없음) 줄 비우기'가 친구 전체를 막아 11명만 들어오던 문제 고침, 완전히 지운 기록 풀기",
+ "file": "patch-383.html.gz",
+ "sha256": "56c62fcb22d6bcd3e274d6852ab72a24efdfb78c3b409bdcb618871ef5655213",
+ "sig": "N5KgJwRo0aJ9yCKKEw8mBMJU2J+HQ7ysHc3dQ/ROc6EULjOZvfhyFabIP83PRbtRV8btGtcZnk/j39DHM1cqAA==",
+ "notes": "카톡 친구: 친구 목록 전체 초기화 버튼",
  "core": {
   "ver": 12,
   "shell": 4,
