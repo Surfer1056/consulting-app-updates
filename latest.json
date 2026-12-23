@@ -1,16 +1,16 @@
 {
- "ver": 367,
+ "ver": 368,
  "shell": 2,
- "file": "patch-367.html.gz",
- "sha256": "e3ca0afab74f87ddb10590f5566ec725d575bcf3415961d48037631d3b87db1b",
- "sig": "DZZJl0vioo+mhEits3flnxjcUes6ip8fJ2r0i7ULAHf7LYiotrX+T8oceQj6msaheANLwR+2RkTuVbeHFtqXDw==",
- "notes": "카톡 친구 목록 끝까지 읽기 (스크롤 막힘 복구, 지금 위치부터 이어 읽기) — 본체 5",
+ "file": "patch-368.html.gz",
+ "sha256": "93f6c885fe29257304818913799b7e1cda1ca329caa81ec037a23387d563b6fe",
+ "sig": "tPDjAcqaGSAMp3MPqXsOv+/jE4La+xs5qlEp3fEmTChvCGrOBeLLCxuK4u7qzN+lhRcQIQEiC/fmwUyszf1NCw==",
+ "notes": "카톡 친구 읽기: 프로그램 창을 내려 두고 카톡 창만 읽기, 마우스는 프로필 왼쪽, 화면 배율 대응 (본체 6)",
  "core": {
-  "ver": 5,
+  "ver": 6,
   "shell": 4,
   "loader": 1,
-  "file": "core-5.json.gz",
-  "sha256": "3c5673d0ad5fac4a0a02a204f3337488ea443aee66d6750981d596145cb30ce2",
-  "sig": "MnZopnqYaTQjCniVPcvCurbfvJtJaoJZVLUHJxdBYBTvRzBZc4ygLUUooLO72I0ChwW2niVFMuNhd+Db6llaCQ=="
+  "file": "core-6.json.gz",
+  "sha256": "598a7676f209997e888e40c570558876ce2304ec1bdfdb89f880af349a2a663a",
+  "sig": "tCRQ0LhwKbMSXrasyiHBscH5yMAjk/BBqfXkQKYJ13I1cmbQlHKx5GafKm/TAC230I2YBcFjYn6xktKtmok6Cg=="
  }
 }
