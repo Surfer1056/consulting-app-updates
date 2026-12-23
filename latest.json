@@ -1,16 +1,16 @@
 {
- "ver": 374,
+ "ver": 375,
  "shell": 2,
- "file": "patch-374.html.gz",
- "sha256": "2cf7cfc358af4f00cb05c2d8821558c9cf9ed84929f87a41bd60c213577372f7",
- "sig": "wzEyL9PESna0zzpE6/4/KRo/aUsk92SZDjqcoFwzr6b0WfpbvIC8oKvmWiTthO+lDnlHqoWG4HMbnIW3le+lBg==",
- "notes": "카톡 친구: 전부 휴지통에 넣어도 휴지통이 보이게",
+ "file": "patch-375.html.gz",
+ "sha256": "330fd5931205ce3c6b60fad348b764d3ae53d07b8571a3e30835c98e821262e2",
+ "sig": "BhkjQI9hyKHQiB3ATS1pmpFd6LVmFNf1wS5lJpUhIHSQWvnFx+72NTiPbgF50UO4PnYMNHtp/SE+anD1lqEuAg==",
+ "notes": "매크로 멈추기: 친구 목록 읽기·자동 발송 중 화면 오른쪽 아래 멈추기 버튼과 Esc (본체 8)",
  "core": {
-  "ver": 7,
+  "ver": 8,
   "shell": 4,
   "loader": 1,
-  "file": "core-7.json.gz",
-  "sha256": "33e920b277c8995812c073a6c02f5bd5582ab960cc79ba208f4c1df38da68fc1",
-  "sig": "oIyhUOb1Ism3i5hEj2lk9LELIZVJ51sss+QFhIBufzi+kZp04BaVYh7YiHRNgjmIlyBayMGuuMGUi0zY6UbzBg=="
+  "file": "core-8.json.gz",
+  "sha256": "8577afe21c177fc97d6c5244746024a1c3ffc3ba2f3f3820932c182aa8dde90c",
+  "sig": "tfik+lkya1LNRlm6nyQbxhwRr1xypWPBcagq/PreigAGlOk58xOD2v6yz2iUWn5r6ILWq2YYttGeocj/AgPUAA=="
  }
 }
