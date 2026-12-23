@@ -1,10 +1,10 @@
 {
- "ver": 384,
+ "ver": 385,
  "shell": 2,
- "file": "patch-384.html.gz",
- "sha256": "391a3e28ed48bf040e5b8d6d62a6811a99f3ea5f2925e5bd95ce9724b35404ec",
- "sig": "8J6jKJJT/cxuZ9ujElI9kVeGq95SvcvDuUbBQx2Pq6Oh1si6KWZNsRDTGsF5A/AOsshLTerUkYUN3MbYqTfKAA==",
- "notes": "카톡 친구: 자동 고침은 '고침 제안'으로 모아 보여 주고 버튼을 눌러야 바뀜",
+ "file": "patch-385.html.gz",
+ "sha256": "3a8820d9f1e23226871e184d55ca6838a3b8975b9f7bee1ef0d5588342abad5e",
+ "sig": "B/kPcmEvr8AQTnRoGGv5UbEE0tlBIEyzu/GDj5KOls+GF2V0Z45PqNBGIkU28xLHkaytC2BZfu6Ka1bLzfQqAQ==",
+ "notes": "카톡 친구 고침 제안: 부&→부천, 서。→서울 00, 규害→규흠",
  "core": {
   "ver": 12,
   "shell": 4,
