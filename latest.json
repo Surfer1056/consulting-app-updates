@@ -1,10 +1,10 @@
 {
- "ver": 372,
+ "ver": 373,
  "shell": 2,
- "file": "patch-372.html.gz",
- "sha256": "5a186e24d8edb3c58d4a9bfe7f367b850d6c3951bbe06f6be023ece91b43eb39",
- "sig": "Ntw4/PMr3Pv96WewOCCsWnKv9x61NVpQlVsaUs10866gElQtaQTTUqf/UKjDHyVP9R+LG9ftJ6OEdUDiAWf/Dg==",
- "notes": "첫 연락 카톡: 프로그램 안 CRM 창 기능 제거 (크롬에서 복사해 붙이기만)",
+ "file": "patch-373.html.gz",
+ "sha256": "ecb5fded0e83ff5f0f8b6c329b656bf9b18347ca5714632de9c9b0dcebb11622",
+ "sig": "AVROWLRxolNLNGBqVyxL+egrDgpdkwRXtRGLNbxnmEwlOi+/k017BomDMNFIao7bG7z/fHrowsl2WrmQR3KUCw==",
+ "notes": "카톡 친구: 카톡 순서 그대로 보기(번호·읽힌 글자 그대로), 휴지통 비우기, 자주 틀리는 글자 자동 고침",
  "core": {
   "ver": 7,
   "shell": 4,
