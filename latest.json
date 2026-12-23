@@ -1,16 +1,16 @@
 {
- "ver": 365,
+ "ver": 366,
  "shell": 2,
- "file": "patch-365.html.gz",
- "sha256": "9886b0b40e95ddac8b9165b2327146606f4d9c9e4fa657203371229533bd90d2",
- "sig": "fThsIR/XTrmfDhSMyuypRliye/xIMeEfNnHMne7cYQE/wfZI9c/Eup5RIReHfQeNJQaQ6a13uQYFvWoscfErCQ==",
- "notes": "카톡 친구 목록: 화면 글자 인식으로 1,600명 끝까지 읽기, 문구에는 한글 이름만 (본체 3)",
+ "file": "patch-366.html.gz",
+ "sha256": "89f5f7e5b5c02adf55057c7def175230d2786ed815d33878c4d8c69c50b91ad8",
+ "sig": "aesun3wy0rWtf3NgByQs9lujBsfix0EbXGp4nuuxc1/4UfI0TvElrDcECd4n6uwAoFriiZTailnR31RH0MSnCQ==",
+ "notes": "카톡 친구 폴더 분류·이름 고치기·지우기, 발송 명단 비우기, 이름 인식 정확도 개선 (본체 4)",
  "core": {
-  "ver": 3,
+  "ver": 4,
   "shell": 4,
   "loader": 1,
-  "file": "core-3.json.gz",
-  "sha256": "0a39d6747751c37c01ad74a2e6a82671c154da226ceb16bea85f38984abfd129",
-  "sig": "/4hZ8ef4F0iSg4aCmZbTPOmuCHkmvlgURYAf8NmHvvjK7Az1HCrfYWtaixwoL0qV9JisMymuCyDCVOAdJ95YCw=="
+  "file": "core-4.json.gz",
+  "sha256": "a92b32915e7a4358e876ee5cf3bb078c83ae45e573118972dba70955794ea90c",
+  "sig": "16YXI6NHySEqXCx72wKuZ0dCIzCvThoDlkqJyCkPpSMhRvnNKlS2Exaxnd0IUf8B+ELBLDbwm2b5yzTLv6+ADg=="
  }
 }
