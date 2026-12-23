@@ -1,8 +1,8 @@
 {
- "ver": 352,
+ "ver": 353,
  "shell": 2,
- "file": "patch-352.html.gz",
- "sha256": "8c0b6b81d9e7fbd03480842b56654133a85d8d1122de46cc643084c4f3581d40",
- "sig": "yNYWgcNAJnBKqzP14fd+5wszF/TsCD/DzUGfdPRht/Sd84Ts8NyGspXSvdDVTclcLbfR0vOiKMkiHftOOkw5AQ==",
- "notes": "왼쪽 메뉴에 보장분석 '만들 자료' 바로가기(접기·펴기)"
+ "file": "patch-353.html.gz",
+ "sha256": "cf902b7e85d13d755839c980dc59d47644f0c121701864f8c9326b3db31f389f",
+ "sig": "FrU+n81DUuet3UMdIiEN4qWUZC4mkA7gG+tGYkklW9M8ZGAhE9TIRJchfvtOQBIgE8TNxIABuoqgPl+dUwJmCg==",
+ "notes": "왼쪽 메뉴: 만들 자료 분류(기존 보험 점검·설계 제안·가입 후), 병력 확인 심사 기준 바로가기(지금 고른 5.N.5·3.N.5 표시)"
 }
