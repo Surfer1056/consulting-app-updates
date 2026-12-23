@@ -1,8 +1,8 @@
 {
- "ver": 358,
+ "ver": 359,
  "shell": 2,
- "file": "patch-358.html.gz",
- "sha256": "738cd96820c71f95e36c398f90270f25e1982b982e2c3bb81dc1bf4217942fe5",
- "sig": "ioLDkTQEh15Qbtx0VAoUKlxz0u2yn1cEPbtUoGjr8mu66yGU0fa66gscehcRbIPRfjS3c8HquxZuTv7si1owBQ==",
- "notes": "첫 연락 카톡: 새 본체용 CRM 열기·화면 가져오기·카톡 단축키 붙여 넣기 화면"
+ "file": "patch-359.html.gz",
+ "sha256": "54706a1c81d94d68889099992954cab8cea93299ab0f851847b181ac7fd8a592",
+ "sig": "gFyenNFCGWt1o3SrWUgHy0577/Q+Yu/hbsRLrXO+KQ1nWkrfMOI1PP56Z8em3U6lOOYTOPbZdmNUAHTvVByLBw==",
+ "notes": "첫 연락 카톡: CRM 주소 넣는 칸 (평소 들어가는 주소로 열기)"
 }
