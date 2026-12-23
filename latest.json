@@ -1,16 +1,16 @@
 {
- "ver": 393,
+ "ver": 394,
  "shell": 2,
- "file": "patch-393.html.gz",
- "sha256": "5201a1fe88880e9b53570761fe1ac30ff991f8835f232f5793307d0b4db89e0a",
- "sig": "6l7B3xSIz6qv46H+AuhvhAE4qQPBEKndeyZMKwl7C/8TcFP3lDlRs3OvqPZld7Z9MWWQUfLhfzIJNftEsm3aBw==",
- "notes": "카톡 자동 발송: 대화방 창 이름 비교를 너그럽게, 못 찾을 때 대신 열린 방 이름 보여 주기",
+ "file": "patch-394.html.gz",
+ "sha256": "9fde8077c4737e6d9ac5884054a2132323b522ba739ddec5032dd0c378b5c35b",
+ "sig": "DY6XhLKzIXlC7Tw6F2ca0J0nqVTlci14JDijd/tk446+pMUh03tVSr1XVGB+FdzfcbpnRuIXos3xU8KA67L2CA==",
+ "notes": "카톡 자동 발송: 입력칸 클릭→붙여 넣기→Enter로 실제 전송 확인, 머리말→보장분석지→인사말 순서",
  "core": {
-  "ver": 16,
+  "ver": 17,
   "shell": 4,
   "loader": 1,
-  "file": "core-16.json.gz",
-  "sha256": "5874ec1d756b13eedc5f02e63ab9d29636ddde944a2610d6a78ac458803aac9b",
-  "sig": "MxtdBVmy7qc99DQgBuuH9OGGFjUQZ1LHrd5nQptVJyBh9zJeDiO3UEgeSkE4seWK2nc9p/sAq872CvImWVZgDQ=="
+  "file": "core-17.json.gz",
+  "sha256": "2c78d288a09b7c5be3b51d725d5d560b56ed2f7d765dc186ec1d8b6dbf676a95",
+  "sig": "pwo40Kiu71by1cIgv9FqyGhEhzYkuQo8zDAAuRHqkA/PNe91J9RJywn2/G8XKaHdk7BXatpirgkhVqGSVE0bCg=="
  }
 }
