@@ -1,10 +1,10 @@
 {
- "ver": 368,
+ "ver": 369,
  "shell": 2,
- "file": "patch-368.html.gz",
- "sha256": "93f6c885fe29257304818913799b7e1cda1ca329caa81ec037a23387d563b6fe",
- "sig": "tPDjAcqaGSAMp3MPqXsOv+/jE4La+xs5qlEp3fEmTChvCGrOBeLLCxuK4u7qzN+lhRcQIQEiC/fmwUyszf1NCw==",
- "notes": "카톡 친구 읽기: 프로그램 창을 내려 두고 카톡 창만 읽기, 마우스는 프로필 왼쪽, 화면 배율 대응 (본체 6)",
+ "file": "patch-369.html.gz",
+ "sha256": "5ba150603d9d260a734ef80b5dae5cfee48b3f8fa765fd3d282ea142b47a0e7a",
+ "sig": "84RK8fiizGTbJTUD3gzhjkQCZs7049+YXejphw/1IVBD4L1/qu9Teikd0uGeoE041PE91FlrxmNqifWRgFkQAA==",
+ "notes": "카톡 친구 목록: 다른 곳을 눌러도 체크 유지, 선택 인원 표시·선택 해제",
  "core": {
   "ver": 6,
   "shell": 4,
