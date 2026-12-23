@@ -1,10 +1,10 @@
 {
- "ver": 378,
+ "ver": 379,
  "shell": 2,
- "file": "patch-378.html.gz",
- "sha256": "9224cd86bbf2c5815f76e4e4606becef3e1cb53ca9749a314f5ac139f2beecbc",
- "sig": "rZQrRl1PnhynsYBxyv0quYYnAeg/rqIoqSeMfC1I2chSuYXcPYnx2b7mmzAm6qou3zPRXdTxDom3Ll/SstzSCQ==",
- "notes": "카톡 순서 칸: 휴지통으로 이동 표시, 선택한 줄 다시 넣기, 휴지통 비우면 완전히 지움",
+ "file": "patch-379.html.gz",
+ "sha256": "27e1c4825dc00290b705a0e7b5ccdf2b9d5d41e56ddf3f122ac6bc443d65c2fe",
+ "sig": "Qq7svG87ke4emt4TqIuobdiSHQULtm17XaompiV4LP+fXqE41LMt2ZwRSpZUEiITdzTdtDl7w7G7ZcJMay2oDQ==",
+ "notes": "카톡 순서 칸: (없음) 줄도 휴지통으로, (없음)·(이름 아님) 줄 한 번에 비우기",
  "core": {
   "ver": 10,
   "shell": 4,
