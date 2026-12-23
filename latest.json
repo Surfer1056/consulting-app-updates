@@ -1,10 +1,10 @@
 {
- "ver": 381,
+ "ver": 382,
  "shell": 2,
- "file": "patch-381.html.gz",
- "sha256": "2076b2f91335ddf0ef6fcb0f067459881a4a445021335da193c43b341da6b083",
- "sig": "z+sgjQQDGAsSiAGz+qXmrnUTB0Qw3WOYq9BZZMbnsGVB2xFH6xkwgv8uNFokxJxV1fqqLpQR2QFLxzkZrIKoBQ==",
- "notes": "카톡 친구 읽기: 67명만 읽히던 문제(상태메시지는 글자색으로 구분), 미래에셋·DB 띄어쓰기 자동 고침 (본체 12)",
+ "file": "patch-382.html.gz",
+ "sha256": "0d5492c42f3c94f25bca0900ba041545745ad368d9564ae4373616634aa911e5",
+ "sig": "jI/uKzoERGy/Z1ygPKQ5a45arfUkEirCorli/N0Zzxp4Fa7tF0qV3trVEoodKlYNyje4Zjv98D0BNPAuz9wsCA==",
+ "notes": "카톡 친구: '(없음) 줄 비우기'가 친구 전체를 막아 11명만 들어오던 문제 고침, 완전히 지운 기록 풀기",
  "core": {
   "ver": 12,
   "shell": 4,
