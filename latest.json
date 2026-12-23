@@ -1,10 +1,10 @@
 {
- "ver": 390,
+ "ver": 391,
  "shell": 2,
- "file": "patch-390.html.gz",
- "sha256": "0e39b029edac134600dde3cdd6002056ecbaca2b303ce552f2232e85633c5398",
- "sig": "nzSzpWAKbvwMkDoWl7bHxiXjW+aFs6wlZp4jpKWjkBnB0L3Zpiu4oOtgBKZjL23j5262PvAw/qKNgu4MUpzaDg==",
- "notes": "크롬에서 CRM 열기: 기본 브라우저가 엣지여도 크롬으로 열기",
+ "file": "patch-391.html.gz",
+ "sha256": "5201a1fe88880e9b53570761fe1ac30ff991f8835f232f5793307d0b4db89e0a",
+ "sig": "8C083IoHwBTmFOMjgAWpw0C9WaYUNSOEeRfpCd65/Ud/hpNeyYt7+fw4/Rs9WlFCejrLZo9WXknzappia1G4Aw==",
+ "notes": "보장분석지: CRM 화면 복사 → Ctrl+V로 붙여 넣기, 다음 고객으로 자동 이동",
  "core": {
   "ver": 14,
   "shell": 4,
