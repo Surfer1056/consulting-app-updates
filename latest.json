@@ -1,10 +1,10 @@
 {
- "ver": 404,
+ "ver": 405,
  "shell": 2,
- "file": "patch-404.html.gz",
- "sha256": "3d91d68e49e6de52b928a2761314283201cae03602a59b65d65ce68d191601d2",
- "sig": "JFrE4d2Fd8TBt6t0+Ex2epZ+B3VX/Z1W5jMNZNjdbbHIinIO3h/ZQ9Pivwd8ergyCbFXgOyZFeSm6ZIHKPfGAA==",
- "notes": "친구 이름 두 번 클릭 고치기 수정, 기가입자 관리: 저장한 고객 보장내용 가져오기",
+ "file": "patch-405.html.gz",
+ "sha256": "c6cf95e644f5bbee62390cf79e5312ec26ba94ca65b6b245b4e6ea09e3e8ddf1",
+ "sig": "yZ2L9UioisBr7/8yx0yRWgJTBhn1CZLjAnLcEi7+wyOPWOsiRm0yY8nRbX3QZyM1vKpQrrEOMGJ7KfZC2RRiBA==",
+ "notes": "저장한 고객: 관리 고객(가입 안 했지만 관리) 표시·탭",
  "core": {
   "ver": 20,
   "shell": 4,
