@@ -1,10 +1,10 @@
 {
- "ver": 415,
+ "ver": 416,
  "shell": 2,
- "file": "patch-415.html.gz",
- "sha256": "a030c51410d408385faf21f29cdb97cecc9ee58e06b0f7f2823adf56f56bdb1c",
- "sig": "CXUgrRW6DqHHlx1ygMzsfdoMZG7ac2mUHFcFhw5nuGxr/YlFZfkrsJF5MJ3rRtT3jJSlBwa8Fh/HZwweWevWCw==",
- "notes": "관리 고객은 기존 보험 점검 이미지로, 이름 앞 '관리' 등 분류 글자 무시",
+ "file": "patch-416.html.gz",
+ "sha256": "f480f4ca5733cac0b8804c7778ed2220dc757c37cb5511d93f900401a11f1801",
+ "sig": "oNuvCxjImrAInnCb9nLFv4V8dvEw2F+aJkmiX+Y9aI58BvCBEH0AST7gV3Xqpcq1MqMGGGO6g1dBGWqQjANSBg==",
+ "notes": "기가입자 관리: 관리 고객용 멘트 따로",
  "core": {
   "ver": 20,
   "shell": 4,
