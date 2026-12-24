@@ -1,10 +1,10 @@
 {
- "ver": 400,
+ "ver": 401,
  "shell": 2,
- "file": "patch-400.html.gz",
- "sha256": "11840625a114df546fc1750e7db74490963cee2ae5b5c1e6f0ad5f6056fd5920",
- "sig": "pB7mhaq0J18rQZ4aAlf6cyWM2ZJyNz45oKNZVD5nLiYWm812IhbxXuxxIInPb2usncWn0MSUcl4c68q8GOgHDQ==",
- "notes": "카톡 친구: '이번에 안 읽힌' 칸 뺌",
+ "file": "patch-401.html.gz",
+ "sha256": "955e6bdd90510fe8c06e09cc8003348619fd35d47c8e68b68d53e2dfee5b3b94",
+ "sig": "//1DoGoXCLKGsrFLBnPAxX3/eTUibs4VK8ub+dYT2k38/KgzXJXQDB9B1SImLYx8+Ext/baq+DCrlLbJg5xSAg==",
+ "notes": "카톡 자동 발송으로 이름 바꿈, 카톡 친구·첫 연락·기가입자 관리·보험 소식 탭으로 정리",
  "core": {
   "ver": 20,
   "shell": 4,
