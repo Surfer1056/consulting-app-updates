@@ -1,10 +1,10 @@
 {
- "ver": 410,
+ "ver": 411,
  "shell": 2,
- "file": "patch-410.html.gz",
- "sha256": "2fd4f91638bf91a4f8f919a945a2541b2746551ea76974f51468763d38871a37",
- "sig": "zz59vHHP7WKMV9j/Wq0ddZquYfKE6S4Wyx0H6ksN4XADeA1/ZVo8/u5CcCoj3hrwSJyX2MQoZo6xUdKyQBYDCw==",
- "notes": "보장내용 가져오기는 아직 없는 사람만",
+ "file": "patch-411.html.gz",
+ "sha256": "1e1dbd5ccfb0c93333a8567e6ac6c318b2ecabba3331986fec587aa73b8f5d42",
+ "sig": "E4E73a7ujRF3TCPy/UMd00NVOh1b+Clra/GV9vO1B6Td5Hqnb9dvLA20fTqb6CgEWeF9hmjQYaLjw11TrmBrCQ==",
+ "notes": "보장내용 가져오기: 이름 비교 개선(글자 모양·띄어쓰기), 저장한 고객 직접 연결",
  "core": {
   "ver": 20,
   "shell": 4,
