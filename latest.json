@@ -1,10 +1,10 @@
 {
- "ver": 402,
+ "ver": 403,
  "shell": 2,
- "file": "patch-402.html.gz",
- "sha256": "1c4942550f4b8e678cfb07fd30fe62514a43de0b8a0be4ee2a2225b56d6b0d2b",
- "sig": "CuIp4QDfhCArf8AY+4ad9a3DcLmJHkVYdOW1J3hnbBO1E3qTKjI7t8x5uBaAVYAor5ytlHEmr/YBMjX//imbCg==",
- "notes": "기가입자 관리: 글1 → 고객별 이미지(저장, 이름 확인) → 글2, 크리스마스 문구",
+ "file": "patch-403.html.gz",
+ "sha256": "e22ba8880d67a3bbdf80fc456041dfda71910a1ddd1f10603e2201dbc9a1fa26",
+ "sig": "Mg2xSWxdE08U1jO+4+wP5j8ABoW4iEYQsPRq3JMP1FjAYX5NjQd+OxGlyjBhLLYZDCz3WMT52UfAi0z+QfRcAA==",
+ "notes": "가입 후 보장내역 → 기가입자 관리 카톡에 넣기 (전체 보장·현재 보장 2장)",
  "core": {
   "ver": 20,
   "shell": 4,
