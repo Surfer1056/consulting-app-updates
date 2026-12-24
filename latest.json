@@ -1,10 +1,10 @@
 {
- "ver": 416,
+ "ver": 417,
  "shell": 2,
- "file": "patch-416.html.gz",
- "sha256": "f480f4ca5733cac0b8804c7778ed2220dc757c37cb5511d93f900401a11f1801",
- "sig": "oNuvCxjImrAInnCb9nLFv4V8dvEw2F+aJkmiX+Y9aI58BvCBEH0AST7gV3Xqpcq1MqMGGGO6g1dBGWqQjANSBg==",
- "notes": "기가입자 관리: 관리 고객용 멘트 따로",
+ "file": "patch-417.html.gz",
+ "sha256": "cf82e246bbdd2b037e0910834984c3d0910a0fddaf18b9e4dcb31be7e86fdd33",
+ "sig": "AIxO0hf8NdNi9TwdBOrbq1Z091635oKkw3kkEGIMDqMlgUBn5ePr0JYn6oks4m7L6F4GszrHHWCgmR4KATFBBQ==",
+ "notes": "관리 고객용 기본 멘트 다듬음",
  "core": {
   "ver": 20,
   "shell": 4,
