@@ -1,10 +1,10 @@
 {
- "ver": 417,
+ "ver": 418,
  "shell": 2,
- "file": "patch-417.html.gz",
- "sha256": "cf82e246bbdd2b037e0910834984c3d0910a0fddaf18b9e4dcb31be7e86fdd33",
- "sig": "AIxO0hf8NdNi9TwdBOrbq1Z091635oKkw3kkEGIMDqMlgUBn5ePr0JYn6oks4m7L6F4GszrHHWCgmR4KATFBBQ==",
- "notes": "관리 고객용 기본 멘트 다듬음",
+ "file": "patch-418.html.gz",
+ "sha256": "120583b058fcc988655a1a9a157d7c731a5670315fa514220b9dba82dcced6bd",
+ "sig": "Sj7L7jZMzDpnDzykK9CI9l5uiLMS4nqrG5mAUNZQmqgg/FdTcrzJ25G6s/B0xUMrNnLJ1f0uaRAIiF2oyxaGCA==",
+ "notes": "기가입자 관리 멘트: 주변 지인 추가, 관리 고객 마무리 문구",
  "core": {
   "ver": 20,
   "shell": 4,
