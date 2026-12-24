@@ -1,10 +1,10 @@
 {
- "ver": 407,
+ "ver": 408,
  "shell": 2,
- "file": "patch-407.html.gz",
- "sha256": "ff5576b31a453c7b07f26833eda33463a63280216d5d88fd5582407142f99afe",
- "sig": "quA/1wpY9M+9l9N0GHqg3833qtIRtTkZ2vZoAafUqUVtldCiv2SnUc88ZuOsFdDPvYNdjs98EyfO4yIrVFXwCw==",
- "notes": "기가입자 관리: 명단에서 사람별 포함·빼기",
+ "file": "patch-408.html.gz",
+ "sha256": "450986961758e29a9675287686178899645a47b8d75253c253c7b67035a5592c",
+ "sig": "iePpkFGP6W9IK9Xdz+lmjlZCG9ibm2SAVaHCI3QXnspHKQMW+zmIWoY8e9FrDj0KHPZDoffDrSqo1gybn+uxCA==",
+ "notes": "기가입자 관리: 전체 다시 동기화 버튼",
  "core": {
   "ver": 20,
   "shell": 4,
