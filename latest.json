@@ -1,10 +1,10 @@
 {
- "ver": 398,
+ "ver": 399,
  "shell": 2,
- "file": "patch-398.html.gz",
- "sha256": "31e01ae632db3613b9f6d92a37aff2d53401b4330198b8e356cfd8a1aadc906f",
- "sig": "27XanZ1JyVgu6vTPwbeIbIN8oPPB3hKGta5U5wjb20FiLW3RdhQZOuHTUbsWcUKkzR8f2z8RySvjv+x5FRLVDA==",
- "notes": "보장분석지: 붙여 넣은 화면 작은 미리보기 (누르면 크게)",
+ "file": "patch-399.html.gz",
+ "sha256": "b15e6a3d9d86ebad1836f3105b32d442640765c32aefc82d4119a5a7d85ba390",
+ "sig": "iQIj9CDdspLZwe+tXPA8TEJuzwZneUcVvjAVZC4Qynxz/n9MptUsBOzc0+NN1aFFmZtDh+3rSx9QvGlUkRbGCg==",
+ "notes": "관리·소식 카톡 보내기: 기가입자 관리·매달 보험 소식, 폴더별·하루 최대·이어서 보내기·수신 거부",
  "core": {
   "ver": 20,
   "shell": 4,
