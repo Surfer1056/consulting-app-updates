@@ -1,10 +1,10 @@
 {
- "ver": 412,
+ "ver": 413,
  "shell": 2,
- "file": "patch-412.html.gz",
- "sha256": "f4d5c3a2de8c65688ae52a9ba47ee1c566af53e45f69e720add885d1617f709a",
- "sig": "+oHf5JvQSbs5cvpEvna6IdF0fviBUQd8rLU/YsbG3lxV6uq5GlY2SYxtF8pZ65V6f25izZ/kJEzDT3kyKi7yDA==",
- "notes": "보장내용 가져오기: 저장 폴더 최신으로 다시 읽기, 끝난 뒤 오류에도 결과 표시",
+ "file": "patch-413.html.gz",
+ "sha256": "4bdf7d1c8705ee729af8a9b205416edfa9e5d4790f19247728abd9a455ed6bdd",
+ "sig": "CcIZWTNkudwX5kLSuX/L5o6FmB01LKC63lsebezPhrbPAGFynwMtPpUX59SRhh1ZWDR1eeQXg1io5SJvvAn3Dg==",
+ "notes": "보장내용 가져오기 결과·이유를 버튼 바로 아래에 표시",
  "core": {
   "ver": 20,
   "shell": 4,
