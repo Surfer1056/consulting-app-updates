@@ -1,10 +1,10 @@
 {
- "ver": 401,
+ "ver": 402,
  "shell": 2,
- "file": "patch-401.html.gz",
- "sha256": "955e6bdd90510fe8c06e09cc8003348619fd35d47c8e68b68d53e2dfee5b3b94",
- "sig": "//1DoGoXCLKGsrFLBnPAxX3/eTUibs4VK8ub+dYT2k38/KgzXJXQDB9B1SImLYx8+Ext/baq+DCrlLbJg5xSAg==",
- "notes": "카톡 자동 발송으로 이름 바꿈, 카톡 친구·첫 연락·기가입자 관리·보험 소식 탭으로 정리",
+ "file": "patch-402.html.gz",
+ "sha256": "1c4942550f4b8e678cfb07fd30fe62514a43de0b8a0be4ee2a2225b56d6b0d2b",
+ "sig": "CuIp4QDfhCArf8AY+4ad9a3DcLmJHkVYdOW1J3hnbBO1E3qTKjI7t8x5uBaAVYAor5ytlHEmr/YBMjX//imbCg==",
+ "notes": "기가입자 관리: 글1 → 고객별 이미지(저장, 이름 확인) → 글2, 크리스마스 문구",
  "core": {
   "ver": 20,
   "shell": 4,
