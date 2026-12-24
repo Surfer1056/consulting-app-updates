@@ -1,16 +1,16 @@
 {
- "ver": 396,
+ "ver": 397,
  "shell": 2,
- "file": "patch-396.html.gz",
- "sha256": "bea8d0b6b1787dac3a59d2f0aab186bfd16adf11dde152f67029a34d9705adfe",
- "sig": "MHAryM6gwthLy8EyZfYjwXTib26K074+fMdRfs89QM9hP+jPQb5k1AhY8tjL1oUvyN1709HnhhzX4TfrMFyLCQ==",
- "notes": "카톡 자동 발송: 글 전송 확인을 '붙인 글이 남았는지'로 (빈 칸 안내 글자 때문에 오판하던 문제)",
+ "file": "patch-397.html.gz",
+ "sha256": "cc321cd2089420cba8f37c5f0efe30081999c4d9def8a580d7e4a055101f2908",
+ "sig": "XFeJ3l9dLR12/YhXrbX0PH9vx1WJD4O157AHqlU7oxZx/BsnqUZ3KCWML1syIjHY1vQaB+abWJ+Xo4VXSKeZAA==",
+ "notes": "카톡: DB 이름으로 부르기, 보장분석표 이름 자동 확인(다른 사람이면 안 보냄)",
  "core": {
-  "ver": 19,
+  "ver": 20,
   "shell": 4,
   "loader": 1,
-  "file": "core-19.json.gz",
-  "sha256": "515222729e9a02c8bcfc8ce918cf7e68d134336299ff4884137bc2c947cbbfec",
-  "sig": "DZnAH9a7Br7Uu8BG47CKEvVn5LT1Gn0ajv6cVHnk7Dqlq9x82Yfv7NBSFD2FuhwLEBCK5cxsp/PJboRJyGMLAw=="
+  "file": "core-20.json.gz",
+  "sha256": "bee460d6d255727ca8e3d518d011d0548d1bf57a8375a87882789a5a67f81614",
+  "sig": "1RW0XBnNCO1ZC2QYnaMjyRYPrWifcnbhVHJlURvJqOvwSROxQH5i+CdkTMhEvkNbT5iqOTeUWX7Yul7PyoqOAg=="
  }
 }
