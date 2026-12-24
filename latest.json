@@ -1,10 +1,10 @@
 {
- "ver": 408,
+ "ver": 409,
  "shell": 2,
- "file": "patch-408.html.gz",
- "sha256": "450986961758e29a9675287686178899645a47b8d75253c253c7b67035a5592c",
- "sig": "iePpkFGP6W9IK9Xdz+lmjlZCG9ibm2SAVaHCI3QXnspHKQMW+zmIWoY8e9FrDj0KHPZDoffDrSqo1gybn+uxCA==",
- "notes": "기가입자 관리: 전체 다시 동기화 버튼",
+ "file": "patch-409.html.gz",
+ "sha256": "15cc577be23fe2b082a023e177d4ac1608118e33a549af61dbef76ca4951a829",
+ "sig": "O49peQKCr5JjNv9Qp7osi0iVQhSq8Xu3zGn4hLwjLzw1iNyjX4KTlRdxgiXbtwRjE2lQ6RhM9dQC9vvQuhXODg==",
+ "notes": "보장내용 가져오기: 못 가져온 이유 표시, 큰 표는 작게 다시 시도",
  "core": {
   "ver": 20,
   "shell": 4,
