@@ -1,10 +1,10 @@
 {
- "ver": 405,
+ "ver": 406,
  "shell": 2,
- "file": "patch-405.html.gz",
- "sha256": "c6cf95e644f5bbee62390cf79e5312ec26ba94ca65b6b245b4e6ea09e3e8ddf1",
- "sig": "yZ2L9UioisBr7/8yx0yRWgJTBhn1CZLjAnLcEi7+wyOPWOsiRm0yY8nRbX3QZyM1vKpQrrEOMGJ7KfZC2RRiBA==",
- "notes": "저장한 고객: 관리 고객(가입 안 했지만 관리) 표시·탭",
+ "file": "patch-406.html.gz",
+ "sha256": "73a13074ba390f23eb81f5d012eaa6146c6439e90ead0df46db189dc37d2b902",
+ "sig": "P80aMaAhtDBegjzJKq0Td6grYST70gAfUeWP+e0HPYDwX/exF1HzP3eykZVAn2hDJn21wwguH0xBBcSM5da8AQ==",
+ "notes": "저장한 고객 보장내용 가져오기: 최신 내용으로 다시 만들기",
  "core": {
   "ver": 20,
   "shell": 4,
