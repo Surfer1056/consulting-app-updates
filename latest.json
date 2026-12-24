@@ -1,10 +1,10 @@
 {
- "ver": 403,
+ "ver": 404,
  "shell": 2,
- "file": "patch-403.html.gz",
- "sha256": "e22ba8880d67a3bbdf80fc456041dfda71910a1ddd1f10603e2201dbc9a1fa26",
- "sig": "Mg2xSWxdE08U1jO+4+wP5j8ABoW4iEYQsPRq3JMP1FjAYX5NjQd+OxGlyjBhLLYZDCz3WMT52UfAi0z+QfRcAA==",
- "notes": "가입 후 보장내역 → 기가입자 관리 카톡에 넣기 (전체 보장·현재 보장 2장)",
+ "file": "patch-404.html.gz",
+ "sha256": "3d91d68e49e6de52b928a2761314283201cae03602a59b65d65ce68d191601d2",
+ "sig": "JFrE4d2Fd8TBt6t0+Ex2epZ+B3VX/Z1W5jMNZNjdbbHIinIO3h/ZQ9Pivwd8ergyCbFXgOyZFeSm6ZIHKPfGAA==",
+ "notes": "친구 이름 두 번 클릭 고치기 수정, 기가입자 관리: 저장한 고객 보장내용 가져오기",
  "core": {
   "ver": 20,
   "shell": 4,
