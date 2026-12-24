@@ -1,10 +1,10 @@
 {
- "ver": 399,
+ "ver": 400,
  "shell": 2,
- "file": "patch-399.html.gz",
- "sha256": "b15e6a3d9d86ebad1836f3105b32d442640765c32aefc82d4119a5a7d85ba390",
- "sig": "iQIj9CDdspLZwe+tXPA8TEJuzwZneUcVvjAVZC4Qynxz/n9MptUsBOzc0+NN1aFFmZtDh+3rSx9QvGlUkRbGCg==",
- "notes": "관리·소식 카톡 보내기: 기가입자 관리·매달 보험 소식, 폴더별·하루 최대·이어서 보내기·수신 거부",
+ "file": "patch-400.html.gz",
+ "sha256": "11840625a114df546fc1750e7db74490963cee2ae5b5c1e6f0ad5f6056fd5920",
+ "sig": "pB7mhaq0J18rQZ4aAlf6cyWM2ZJyNz45oKNZVD5nLiYWm812IhbxXuxxIInPb2usncWn0MSUcl4c68q8GOgHDQ==",
+ "notes": "카톡 친구: '이번에 안 읽힌' 칸 뺌",
  "core": {
   "ver": 20,
   "shell": 4,
