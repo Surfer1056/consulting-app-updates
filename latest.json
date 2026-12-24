@@ -1,10 +1,10 @@
 {
- "ver": 409,
+ "ver": 410,
  "shell": 2,
- "file": "patch-409.html.gz",
- "sha256": "15cc577be23fe2b082a023e177d4ac1608118e33a549af61dbef76ca4951a829",
- "sig": "O49peQKCr5JjNv9Qp7osi0iVQhSq8Xu3zGn4hLwjLzw1iNyjX4KTlRdxgiXbtwRjE2lQ6RhM9dQC9vvQuhXODg==",
- "notes": "보장내용 가져오기: 못 가져온 이유 표시, 큰 표는 작게 다시 시도",
+ "file": "patch-410.html.gz",
+ "sha256": "2fd4f91638bf91a4f8f919a945a2541b2746551ea76974f51468763d38871a37",
+ "sig": "zz59vHHP7WKMV9j/Wq0ddZquYfKE6S4Wyx0H6ksN4XADeA1/ZVo8/u5CcCoj3hrwSJyX2MQoZo6xUdKyQBYDCw==",
+ "notes": "보장내용 가져오기는 아직 없는 사람만",
  "core": {
   "ver": 20,
   "shell": 4,
