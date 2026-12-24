@@ -1,10 +1,10 @@
 {
- "ver": 406,
+ "ver": 407,
  "shell": 2,
- "file": "patch-406.html.gz",
- "sha256": "73a13074ba390f23eb81f5d012eaa6146c6439e90ead0df46db189dc37d2b902",
- "sig": "P80aMaAhtDBegjzJKq0Td6grYST70gAfUeWP+e0HPYDwX/exF1HzP3eykZVAn2hDJn21wwguH0xBBcSM5da8AQ==",
- "notes": "저장한 고객 보장내용 가져오기: 최신 내용으로 다시 만들기",
+ "file": "patch-407.html.gz",
+ "sha256": "ff5576b31a453c7b07f26833eda33463a63280216d5d88fd5582407142f99afe",
+ "sig": "quA/1wpY9M+9l9N0GHqg3833qtIRtTkZ2vZoAafUqUVtldCiv2SnUc88ZuOsFdDPvYNdjs98EyfO4yIrVFXwCw==",
+ "notes": "기가입자 관리: 명단에서 사람별 포함·빼기",
  "core": {
   "ver": 20,
   "shell": 4,
