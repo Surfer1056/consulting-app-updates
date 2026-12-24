@@ -1,16 +1,16 @@
 {
- "ver": 418,
+ "ver": 419,
  "shell": 2,
- "file": "patch-418.html.gz",
- "sha256": "120583b058fcc988655a1a9a157d7c731a5670315fa514220b9dba82dcced6bd",
- "sig": "Sj7L7jZMzDpnDzykK9CI9l5uiLMS4nqrG5mAUNZQmqgg/FdTcrzJ25G6s/B0xUMrNnLJ1f0uaRAIiF2oyxaGCA==",
- "notes": "기가입자 관리 멘트: 주변 지인 추가, 관리 고객 마무리 문구",
+ "file": "patch-419.html.gz",
+ "sha256": "1b87b8ce1226f6ac7ec97b4914cf3fb57fd8a9eeb325cb649ef8a8dffce842e4",
+ "sig": "Lxp4Xr+ep70Qyu5BwpQpepHTUIsX6w+XW0YIcBRfAEbU7p3RtjGKcbqPTgjIN7Vw2BMCIfbetEk5xWJPaoJYCA==",
+ "notes": "카톡 자동 발송: 멘트·보낸 기록·뺀 사람·연결 원드라이브 공유",
  "core": {
-  "ver": 20,
+  "ver": 21,
   "shell": 4,
   "loader": 1,
-  "file": "core-20.json.gz",
-  "sha256": "bee460d6d255727ca8e3d518d011d0548d1bf57a8375a87882789a5a67f81614",
-  "sig": "1RW0XBnNCO1ZC2QYnaMjyRYPrWifcnbhVHJlURvJqOvwSROxQH5i+CdkTMhEvkNbT5iqOTeUWX7Yul7PyoqOAg=="
+  "file": "core-21.json.gz",
+  "sha256": "9dbfebbd050ce121c9caa3d2722fd90c86991e2914e7597026d17f3f246a442e",
+  "sig": "xSmxgrNq6cpkKIjj74Irbuw92Sxgj0bN+/vYAkrlouuyTRgX/vxtTvNk2mvXNbrRpN0FLiaew6nRNZJ9QeJgDw=="
  }
 }
