@@ -1,16 +1,16 @@
 {
- "ver": 442,
+ "ver": 443,
  "shell": 2,
- "file": "patch-442.html.gz",
+ "file": "patch-443.html.gz",
  "sha256": "dc8be4770131e93e3ba63f0d8e8ddf7ab12193263aaa6b1ec14ff7d9ee7be828",
- "sig": "n9jBQFYOSBgehbtxr5hjVf5B8QT5AiH5iOBQTZvHLqI9l7kc4iGYqcuPRpfPT83qm1UVFikFzS9UXA9p17e7Bw==",
- "notes": "대화방 못 찾은 사람은 따로 모아 두고 다음 사람으로 계속 보내기",
+ "sig": "SjMt59H255VYiPOWna1BD6XmR+nER5rfzAtF1NuQN37Mhn7KtfkcMjkFwdWhyMjvKbhztRUnxQ+TRE+7Y2m5AQ==",
+ "notes": "검색해서 없는 이름은 바로 다음 사람으로 (친구 추가 창 안 뜨게)",
  "core": {
-  "ver": 24,
+  "ver": 25,
   "shell": 4,
   "loader": 1,
-  "file": "core-24.json.gz",
-  "sha256": "77aaf4b7e79ab0b63e0558092cc81761ee1ad642e51b7b5ee4075f8505f8af1e",
-  "sig": "UK0Qou6jw8ZirY8HnWdh+viP94vve0GrQ1n8UTE4wAO8u42vlsZujVpV8usTLKU1Vh/b1TqjdtgSQ6G5AQn+AQ=="
+  "file": "core-25.json.gz",
+  "sha256": "18e27c4c20be6d4837a6a78db20460684eb844be7c70b651614c6e9266b11da3",
+  "sig": "c1iCKgCAeQx1iFKoWPDc3zhFloP5hzLqN+eiENzmOEwNLlcp61bagfRni6z92jF0bFJHnDVc1CvaxQLrRZlHCA=="
  }
 }
