@@ -1,10 +1,10 @@
 {
- "ver": 446,
+ "ver": 447,
  "shell": 2,
- "file": "patch-446.html.gz",
- "sha256": "1ef7923722182631964b40745185bb79a2bce52228dd3fef944e6cb11a902c16",
- "sig": "98x2GqR2qEIOaTg7duYcL86vr4o77UfM7JgkRFxKDMkz6RAvSp46bXbUG+E+7BLrU0AJeLoSU/IkqQ456uiHCQ==",
- "notes": "사진 보낸 뒤 조금 더 기다려 순서 뒤집힘 방지",
+ "file": "patch-447.html.gz",
+ "sha256": "1f5fb799e652249ea83e39012bcec000aafb58190e25b35f2e62ce0fcbc3575c",
+ "sig": "3qBp7F3df9bZwZ+XCyBQ6cTmw70YDvhkB3G0dmAPhPXR5XDmWsIgzjARzQdsXpOf68sIdeb1Gsma/EKkA1bSAg==",
+ "notes": "못 찾은 사람·못 보낸 명단 글자가 안 보이던 문제 수정",
  "core": {
   "ver": 28,
   "shell": 4,
