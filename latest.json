@@ -1,10 +1,10 @@
 {
- "ver": 427,
+ "ver": 428,
  "shell": 2,
- "file": "patch-427.html.gz",
- "sha256": "c5bf2091d43190dfe96ccc70d3f8b9ed528cc75f91319e09ac6df6ba4efa9e64",
- "sig": "5jyJKrHMkzTJj6zUbhxf5Tn51fEwwcLP2lKhFkC8X+mqhZm0skqM4Y2Z8EnK2rKdzMPd3KY7AhM1WEvUqq1nBQ==",
- "notes": "명단 줄마다 개별 동기화·개별 보내기",
+ "file": "patch-428.html.gz",
+ "sha256": "fd59edebe0078ab1ce2bdfd5d0ed0de63781cd12c8427244cb2c162bf4d3e990",
+ "sig": "LLaqL/tGbptgOAEYcLkkx9bnd9kcuphBMZl0efdWvshPsoc7PyxTgV0Orc/mGd112jmoDp/gIqdzsNNvgEtyAg==",
+ "notes": "비급여 암주요치료비를 다빈치 칸에 적지 않음",
  "core": {
   "ver": 21,
   "shell": 4,
