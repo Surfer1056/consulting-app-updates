@@ -1,10 +1,10 @@
 {
- "ver": 440,
+ "ver": 441,
  "shell": 2,
- "file": "patch-440.html.gz",
- "sha256": "61f04c81b7c324f48e4a1c3befd924dd4137db6edf9899a8f84f8ddd31860f86",
- "sig": "mjkSu4LAE7VcevrnRFY989vk9CKKqMYDBJ0MCKp+jMuOi3CwlOmZS9weVXlm5Q/9udEDzBeyGr4havJaraS1Ag==",
- "notes": "카톡 '클립보드 이미지 전송' 창을 바로 알아보고 전송 (기다림 없앰)",
+ "file": "patch-441.html.gz",
+ "sha256": "ead67590d1adfc1799f59e1f113ce764bc83ec48c444816fe5d0097295c963f1",
+ "sig": "3+5rDnunWgViV4oHGquqHGrmDx8E1ApuhrzKFWbH4WhRH7iaOkQD04MMZzGF4RD1Uo66aUsglN99YBGFKLMSAQ==",
+ "notes": "보험 점검 멘트에 '상담 전이신 분들께도 차례로 인사' 한 줄 추가",
  "core": {
   "ver": 24,
   "shell": 4,
