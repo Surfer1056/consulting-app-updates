@@ -1,16 +1,16 @@
 {
- "ver": 438,
+ "ver": 439,
  "shell": 2,
- "file": "patch-438.html.gz",
+ "file": "patch-439.html.gz",
  "sha256": "61f04c81b7c324f48e4a1c3befd924dd4137db6edf9899a8f84f8ddd31860f86",
- "sig": "3G0q/m44m09yujXC1212X7SVOVDbSbpThxKuUjMF4aPZc7yr0qGC0JdF6OQH5NiKKDqrvOFMnqf9OgEp2HtYDw==",
- "notes": "수신 거부 문구: 'X 표시로 답장해 주세요.'",
+ "sig": "viKiTeWClJJaptEMuJxrMRWcp3BN0sFG6YaXWXxss/qNnKnPRnxP+XlD89n0RPiVxwiY0+qblYSc1HMmKQSjDA==",
+ "notes": "카톡 사진 보내기 더 빠르게 (사진 미리 읽어 두기, 확인 간격 줄임, 단계별 시간 표시)",
  "core": {
-  "ver": 22,
+  "ver": 23,
   "shell": 4,
   "loader": 1,
-  "file": "core-22.json.gz",
-  "sha256": "ae6101f1a814a1a7368cffe90b4d768b166fa5560e35d2fb58494a0db0738133",
-  "sig": "Uu2vNYcl2NFNVnhywPNMaoAHRni+7biH3irvA9H3sBKg7OjewBmjSgZSr7B6fgGBmC8dkfiCpHSw8BEv5tb7Dw=="
+  "file": "core-23.json.gz",
+  "sha256": "930723947e0a58ca4c781bdb64ae5006de0b1f22fa3a8bdf2f968af9480bef88",
+  "sig": "TtTUVEqDGpGI+tmrvFQC/URNYE40eODrVKoDZlRbpp8Z/yYuGIuuEndRElr45zEvqNP1BmG4tVvzKIsGpHfMBQ=="
  }
 }
