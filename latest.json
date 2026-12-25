@@ -1,10 +1,10 @@
 {
- "ver": 421,
+ "ver": 422,
  "shell": 2,
- "file": "patch-421.html.gz",
- "sha256": "3bfef34d98dc94d3b1c91ffea47a17a36ab1263a99c61b9e5533165d28d7fb23",
- "sig": "KYWnQ6BSuNoYNkMOk/qUfU6RmkZjm7rX78Wmp0ygpvoNTXJWiSsJnoXpjwV5o9wV+mMaG7CoISo87xss/baNAA==",
- "notes": "카톡 동명인 구분(이름 끝 숫자), 나를 통해 가입 없는 기가입 고객 경고",
+ "file": "patch-422.html.gz",
+ "sha256": "f0a5d5ed4e100033051a332d256901e791e3b9d15b9c7a7e587ff9dcbbae335e",
+ "sig": "asfkA1n1mWuwy/6O66ZGTTagcInZjeEg4982zKkIfqkfww+/vwtCKZtVZBHJnB8dZ9MotxwT9sKHGN9ckAMsBg==",
+ "notes": "저장한 고객에 '나를 통해 가입 없음' 탭 추가",
  "core": {
   "ver": 21,
   "shell": 4,
