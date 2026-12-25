@@ -1,10 +1,10 @@
 {
- "ver": 436,
+ "ver": 437,
  "shell": 2,
- "file": "patch-436.html.gz",
- "sha256": "12d862f5ccf11b06b26a86dd30d6674328e12f6ac841f60e3e31dfbc0b03adcc",
- "sig": "lvOZyJSLFhe+oWqR91YJhgyZ/eYsnSI3CYtgn/+M1HguoGjPvwfvpYQmPYnUYtDsLYNkt96BgpCiulfFbX8dCQ==",
- "notes": "보험 점검 멘트 짧게, 시험 보내기 이름을 시험 대화방 이름으로",
+ "file": "patch-437.html.gz",
+ "sha256": "38f6da39dece668e4c7406b046556bb14430cf979782f5c78ebdad180f74a166",
+ "sig": "Exxzu4HdAKMCsHCBPJHoSA1hsyD8SXTb5SxRBF6lK2WA6D5zhldER2uj03JN5Ylbt+zPUcKv6u789tt0Or6iCw==",
+ "notes": "수신 거부 안내를 'X 표시만 답장' 한 줄로, '(광고)' 표시는 따로 선택",
  "core": {
   "ver": 22,
   "shell": 4,
