@@ -1,10 +1,10 @@
 {
- "ver": 431,
+ "ver": 432,
  "shell": 2,
- "file": "patch-431.html.gz",
- "sha256": "385e2607c65cbaa975abc716837b76cd3ef989a977959a8802ec2ec86d14b493",
- "sig": "FVhrAYVybzd9JGoi3/NegCkNoeGzAghl7gKPWkrzptdqGvMi1G2Pe+vG/Hap9nmfc4WM1B4+ERzWkhgxESzzCg==",
- "notes": "순환계 치료비(+금액) 칸 안에 맞게 줄임",
+ "file": "patch-432.html.gz",
+ "sha256": "8cced26d5a97fdb7029f572449d432527094c5ba4bdc2141e761edbfc689e050",
+ "sig": "rWg9LzCOFyHZoB0yaye86x8QoOxb+/Db6wBIwvszFU6pD9noJNGYvIDTHHTsH++5kRbbF2zUqrwQeOWSK4QaAQ==",
+ "notes": "카톡 내용을 글·이미지 블록으로 자유롭게 추가·순서 변경",
  "core": {
   "ver": 21,
   "shell": 4,
