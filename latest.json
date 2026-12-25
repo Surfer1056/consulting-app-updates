@@ -1,10 +1,10 @@
 {
- "ver": 428,
+ "ver": 429,
  "shell": 2,
- "file": "patch-428.html.gz",
- "sha256": "fd59edebe0078ab1ce2bdfd5d0ed0de63781cd12c8427244cb2c162bf4d3e990",
- "sig": "LLaqL/tGbptgOAEYcLkkx9bnd9kcuphBMZl0efdWvshPsoc7PyxTgV0Orc/mGd112jmoDp/gIqdzsNNvgEtyAg==",
- "notes": "비급여 암주요치료비를 다빈치 칸에 적지 않음",
+ "file": "patch-429.html.gz",
+ "sha256": "c311cb66b8b3d8d6e7a8d6cc3aaaac9e3f2e39ecb499fdd6e7a2006b435761f6",
+ "sig": "frEJdc45YZIlD5QCJsZ729ghn5zdINIUQ8RFjbX6G8eF/JLRCitHpTf+Gn9w7sm5G1D3OeikQXd1mknKBiCXAw==",
+ "notes": "순환계 치료비가 있으면 뇌혈관·허혈심장 수술비 충분",
  "core": {
   "ver": 21,
   "shell": 4,
