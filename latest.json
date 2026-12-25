@@ -1,10 +1,10 @@
 {
- "ver": 429,
+ "ver": 430,
  "shell": 2,
- "file": "patch-429.html.gz",
- "sha256": "c311cb66b8b3d8d6e7a8d6cc3aaaac9e3f2e39ecb499fdd6e7a2006b435761f6",
- "sig": "frEJdc45YZIlD5QCJsZ729ghn5zdINIUQ8RFjbX6G8eF/JLRCitHpTf+Gn9w7sm5G1D3OeikQXd1mknKBiCXAw==",
- "notes": "순환계 치료비가 있으면 뇌혈관·허혈심장 수술비 충분",
+ "file": "patch-430.html.gz",
+ "sha256": "b22baa7f3ff65d24b30047ba1084dd3a36df8d62d755a3215a04c7233b9c3c41",
+ "sig": "2cEpN7FbPUmPIAqbnQ3IRli7aKtlRrjqqwZa8/1YcHAggLLeIXWUeUlpPtxLVqVVPcsc9zuLnn6ioNu5gZ4wDg==",
+ "notes": "순환계 치료비 가입(+수술비) 표시",
  "core": {
   "ver": 21,
   "shell": 4,
