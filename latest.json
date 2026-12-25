@@ -1,10 +1,10 @@
 {
- "ver": 432,
+ "ver": 433,
  "shell": 2,
- "file": "patch-432.html.gz",
- "sha256": "8cced26d5a97fdb7029f572449d432527094c5ba4bdc2141e761edbfc689e050",
- "sig": "rWg9LzCOFyHZoB0yaye86x8QoOxb+/Db6wBIwvszFU6pD9noJNGYvIDTHHTsH++5kRbbF2zUqrwQeOWSK4QaAQ==",
- "notes": "카톡 내용을 글·이미지 블록으로 자유롭게 추가·순서 변경",
+ "file": "patch-433.html.gz",
+ "sha256": "bb045a6a84098e094bf1f7b34375b1f5476fbcb3a8cb9a226410be6b82d9e1ed",
+ "sig": "ti9vdmzxcGvoqBQLugl1aunCai+jOUHMnE+O8sSncpDq377QpCLbfRUqN9VB/EZYi3CFM74C3pyaIgJ9jDLTDg==",
+ "notes": "보험 소식 탭에 '보험 점검' 템플릿(글·안내 이미지·글)",
  "core": {
   "ver": 21,
   "shell": 4,
