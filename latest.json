@@ -1,16 +1,16 @@
 {
- "ver": 445,
+ "ver": 446,
  "shell": 2,
- "file": "patch-445.html.gz",
+ "file": "patch-446.html.gz",
  "sha256": "1ef7923722182631964b40745185bb79a2bce52228dd3fef944e6cb11a902c16",
- "sig": "g+S9gf9EpqT6bPncgMtIbdPHRnqpGpAanoT0HHKIMjEJDsSkA3KxkS8r8HIeHneWsTCB9kblMAkaUrDsq9LzBw==",
- "notes": "이름 틀린 뒤 발송이 멈추던 문제 수정(Esc), 못 보낸 명단 정리·복사",
+ "sig": "98x2GqR2qEIOaTg7duYcL86vr4o77UfM7JgkRFxKDMkz6RAvSp46bXbUG+E+7BLrU0AJeLoSU/IkqQ456uiHCQ==",
+ "notes": "사진 보낸 뒤 조금 더 기다려 순서 뒤집힘 방지",
  "core": {
-  "ver": 27,
+  "ver": 28,
   "shell": 4,
   "loader": 1,
-  "file": "core-27.json.gz",
-  "sha256": "3603fd627beb0f63a71eab7ed6a0f98afd4ad520c52012a397fe3fea7f67c34a",
-  "sig": "cO+RDXo96gVY24oY4FTwr+p2TxnoSHlLqP2fFfTfO85pN4Yuhw1dAOaSDOxw46EMjDuVlJ5CM2KQ/EVoDdBbAw=="
+  "file": "core-28.json.gz",
+  "sha256": "47761a74159fb9628c7f62cf5aabe6e39713d740c5dde9fa2e6b30aa18baa7bf",
+  "sig": "IziSH/HztsDRpDIRvT3VAZ6GVSUeWjscUSXN4fr2xGpSwNAQcgaMv6Mgb0iNwBMAPL0YrhLrF78bvd3OniVRBQ=="
  }
 }
