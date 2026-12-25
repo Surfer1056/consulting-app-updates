@@ -1,10 +1,10 @@
 {
- "ver": 447,
+ "ver": 448,
  "shell": 2,
- "file": "patch-447.html.gz",
- "sha256": "1f5fb799e652249ea83e39012bcec000aafb58190e25b35f2e62ce0fcbc3575c",
- "sig": "3qBp7F3df9bZwZ+XCyBQ6cTmw70YDvhkB3G0dmAPhPXR5XDmWsIgzjARzQdsXpOf68sIdeb1Gsma/EKkA1bSAg==",
- "notes": "못 찾은 사람·못 보낸 명단 글자가 안 보이던 문제 수정",
+ "file": "patch-448.html.gz",
+ "sha256": "5cf29d549e9281b9f4bd3e3f69ba60c8d56bb7749600f972e279851b78c642e6",
+ "sig": "Sd01iBvtkN3oUlGkS/dICXNwJ35fhVmLGzo/o2ozygss1echJB0lFqIFBfIsb5vqBuSG6Uv0MYgA2OpwNt9wCA==",
+ "notes": "보험 점검 안내 이미지: 보장분석표 똑바로",
  "core": {
   "ver": 28,
   "shell": 4,
