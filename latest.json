@@ -1,10 +1,10 @@
 {
- "ver": 435,
+ "ver": 436,
  "shell": 2,
- "file": "patch-435.html.gz",
- "sha256": "c12807a8744e85bdfa0de6af65aa3b62039e649ee7066bb294daaf0272de38e6",
- "sig": "l3saE/nuSKcmp6Qjww1A1Wk/k0ruOGaFj0pdT3EumXXz9RkmvO4ZC6Bf3bKVB6zJ3oBkYf7G1FeDIHatjUhuAA==",
- "notes": "보험 점검 템플릿 문구: 전화 예고를 부담 없는 표현으로",
+ "file": "patch-436.html.gz",
+ "sha256": "12d862f5ccf11b06b26a86dd30d6674328e12f6ac841f60e3e31dfbc0b03adcc",
+ "sig": "lvOZyJSLFhe+oWqR91YJhgyZ/eYsnSI3CYtgn/+M1HguoGjPvwfvpYQmPYnUYtDsLYNkt96BgpCiulfFbX8dCQ==",
+ "notes": "보험 점검 멘트 짧게, 시험 보내기 이름을 시험 대화방 이름으로",
  "core": {
   "ver": 22,
   "shell": 4,
