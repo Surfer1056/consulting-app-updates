@@ -1,10 +1,10 @@
 {
- "ver": 437,
+ "ver": 438,
  "shell": 2,
- "file": "patch-437.html.gz",
- "sha256": "38f6da39dece668e4c7406b046556bb14430cf979782f5c78ebdad180f74a166",
- "sig": "Exxzu4HdAKMCsHCBPJHoSA1hsyD8SXTb5SxRBF6lK2WA6D5zhldER2uj03JN5Ylbt+zPUcKv6u789tt0Or6iCw==",
- "notes": "수신 거부 안내를 'X 표시만 답장' 한 줄로, '(광고)' 표시는 따로 선택",
+ "file": "patch-438.html.gz",
+ "sha256": "61f04c81b7c324f48e4a1c3befd924dd4137db6edf9899a8f84f8ddd31860f86",
+ "sig": "3G0q/m44m09yujXC1212X7SVOVDbSbpThxKuUjMF4aPZc7yr0qGC0JdF6OQH5NiKKDqrvOFMnqf9OgEp2HtYDw==",
+ "notes": "수신 거부 문구: 'X 표시로 답장해 주세요.'",
  "core": {
   "ver": 22,
   "shell": 4,
