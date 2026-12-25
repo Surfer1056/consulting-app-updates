@@ -1,10 +1,10 @@
 {
- "ver": 424,
+ "ver": 425,
  "shell": 2,
- "file": "patch-424.html.gz",
- "sha256": "7628e03efb7bd81b8fcb7f9037ed4e827d0b9749e57f49cfa4f0aadb06f8c1b2",
- "sig": "fbYhniOYYf9RDDAfEmHAUGWU70lYiV8g0MeJz8/pZ3Shn9ep7eUmGH8X4l6Ee5Hg76R3jh9QgkbGB+0XxLbfCQ==",
- "notes": "동명인 구분: 보험나이 1년 차이 허용",
+ "file": "patch-425.html.gz",
+ "sha256": "a6fa1df85797ba1ad422118235fa79dd9dcd779f00582f3ea1e55965b4ef5a74",
+ "sig": "Dz6RSLGJEage8m2Y6mxnfm6MBPqcQgZM0bEDrRxmD0HGQqATMhVrrb9eJ9isjAuntn+ZC8aQvlbJcaE59mh/Cg==",
+ "notes": "KB표에 없는 상품 가입 고객 표시(경고 제외)",
  "core": {
   "ver": 21,
   "shell": 4,
