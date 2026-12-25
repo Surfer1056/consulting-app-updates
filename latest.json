@@ -1,10 +1,10 @@
 {
- "ver": 422,
+ "ver": 423,
  "shell": 2,
- "file": "patch-422.html.gz",
- "sha256": "f0a5d5ed4e100033051a332d256901e791e3b9d15b9c7a7e587ff9dcbbae335e",
- "sig": "asfkA1n1mWuwy/6O66ZGTTagcInZjeEg4982zKkIfqkfww+/vwtCKZtVZBHJnB8dZ9MotxwT9sKHGN9ckAMsBg==",
- "notes": "저장한 고객에 '나를 통해 가입 없음' 탭 추가",
+ "file": "patch-423.html.gz",
+ "sha256": "8544818b6b1108514565d3e1c49b355d42ec951de43c2e24baafe2df24090153",
+ "sig": "0BomW00p49JywAHXOC/ul/9sXyO0qy0Dgg0UIyZ7RGFKdQhNYHn5X01JC7a1zE5nAmaAAhrd9SXsBb9B4xrMCQ==",
+ "notes": "전체 다시 동기화: 명단 전체를 다시 받음",
  "core": {
   "ver": 21,
   "shell": 4,
