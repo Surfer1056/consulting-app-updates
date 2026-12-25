@@ -1,16 +1,16 @@
 {
- "ver": 433,
+ "ver": 434,
  "shell": 2,
- "file": "patch-433.html.gz",
+ "file": "patch-434.html.gz",
  "sha256": "bb045a6a84098e094bf1f7b34375b1f5476fbcb3a8cb9a226410be6b82d9e1ed",
- "sig": "ti9vdmzxcGvoqBQLugl1aunCai+jOUHMnE+O8sSncpDq377QpCLbfRUqN9VB/EZYi3CFM74C3pyaIgJ9jDLTDg==",
- "notes": "보험 소식 탭에 '보험 점검' 템플릿(글·안내 이미지·글)",
+ "sig": "7IOEgPvCUEvA8kIOlBZd5xJiCtnvWQAWZhwjiLyokoOsxFG5/GK5MJVpssdU4rJKm0CwvUMva6ejDiCIXSDtDQ==",
+ "notes": "카톡 자동 발송 속도 개선 (사진·글 전송 대기 시간 줄임)",
  "core": {
-  "ver": 21,
+  "ver": 22,
   "shell": 4,
   "loader": 1,
-  "file": "core-21.json.gz",
-  "sha256": "9dbfebbd050ce121c9caa3d2722fd90c86991e2914e7597026d17f3f246a442e",
-  "sig": "xSmxgrNq6cpkKIjj74Irbuw92Sxgj0bN+/vYAkrlouuyTRgX/vxtTvNk2mvXNbrRpN0FLiaew6nRNZJ9QeJgDw=="
+  "file": "core-22.json.gz",
+  "sha256": "ae6101f1a814a1a7368cffe90b4d768b166fa5560e35d2fb58494a0db0738133",
+  "sig": "Uu2vNYcl2NFNVnhywPNMaoAHRni+7biH3irvA9H3sBKg7OjewBmjSgZSr7B6fgGBmC8dkfiCpHSw8BEv5tb7Dw=="
  }
 }
