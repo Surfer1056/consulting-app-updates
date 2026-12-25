@@ -1,10 +1,10 @@
 {
- "ver": 420,
+ "ver": 421,
  "shell": 2,
- "file": "patch-420.html.gz",
- "sha256": "2c88d921680cf3e1e5129332fcf31e8b44a7da4a3a5fb9a998e48b1fc90d3bc9",
- "sig": "wtOGWKVT/YTA1YzHod+RwOfUb4RLXRxcjPBqgGCiA9Rf6IZ9jJcmSNFPA8d77PMPP+pGnDTv5NlQFCw2CfQ9Bw==",
- "notes": "1-7종 수술비는 1-5종 수술비로 보지 않음(1-7종만 있으면 부족)",
+ "file": "patch-421.html.gz",
+ "sha256": "3bfef34d98dc94d3b1c91ffea47a17a36ab1263a99c61b9e5533165d28d7fb23",
+ "sig": "KYWnQ6BSuNoYNkMOk/qUfU6RmkZjm7rX78Wmp0ygpvoNTXJWiSsJnoXpjwV5o9wV+mMaG7CoISo87xss/baNAA==",
+ "notes": "카톡 동명인 구분(이름 끝 숫자), 나를 통해 가입 없는 기가입 고객 경고",
  "core": {
   "ver": 21,
   "shell": 4,
