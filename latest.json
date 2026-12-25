@@ -1,10 +1,10 @@
 {
- "ver": 426,
+ "ver": 427,
  "shell": 2,
- "file": "patch-426.html.gz",
- "sha256": "87d25a48dce6e1c29be62b7786f3705d65e828a807fedcc9a4187c0fd5289b85",
- "sig": "NYDxBqH0vG2HbLnaEc1igMH29o9p48ImjvFGuGJqBtsVMs/5XfP7PWtz9OjhntjKW+N14zNj+Vl2/yRWRMI3AA==",
- "notes": "카톡 이름의 괄호 메모를 이름으로 읽지 않음",
+ "file": "patch-427.html.gz",
+ "sha256": "c5bf2091d43190dfe96ccc70d3f8b9ed528cc75f91319e09ac6df6ba4efa9e64",
+ "sig": "5jyJKrHMkzTJj6zUbhxf5Tn51fEwwcLP2lKhFkC8X+mqhZm0skqM4Y2Z8EnK2rKdzMPd3KY7AhM1WEvUqq1nBQ==",
+ "notes": "명단 줄마다 개별 동기화·개별 보내기",
  "core": {
   "ver": 21,
   "shell": 4,
