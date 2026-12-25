@@ -1,10 +1,10 @@
 {
- "ver": 425,
+ "ver": 426,
  "shell": 2,
- "file": "patch-425.html.gz",
- "sha256": "a6fa1df85797ba1ad422118235fa79dd9dcd779f00582f3ea1e55965b4ef5a74",
- "sig": "Dz6RSLGJEage8m2Y6mxnfm6MBPqcQgZM0bEDrRxmD0HGQqATMhVrrb9eJ9isjAuntn+ZC8aQvlbJcaE59mh/Cg==",
- "notes": "KB표에 없는 상품 가입 고객 표시(경고 제외)",
+ "file": "patch-426.html.gz",
+ "sha256": "87d25a48dce6e1c29be62b7786f3705d65e828a807fedcc9a4187c0fd5289b85",
+ "sig": "NYDxBqH0vG2HbLnaEc1igMH29o9p48ImjvFGuGJqBtsVMs/5XfP7PWtz9OjhntjKW+N14zNj+Vl2/yRWRMI3AA==",
+ "notes": "카톡 이름의 괄호 메모를 이름으로 읽지 않음",
  "core": {
   "ver": 21,
   "shell": 4,
