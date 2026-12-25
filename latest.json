@@ -1,10 +1,10 @@
 {
- "ver": 441,
+ "ver": 442,
  "shell": 2,
- "file": "patch-441.html.gz",
- "sha256": "ead67590d1adfc1799f59e1f113ce764bc83ec48c444816fe5d0097295c963f1",
- "sig": "3+5rDnunWgViV4oHGquqHGrmDx8E1ApuhrzKFWbH4WhRH7iaOkQD04MMZzGF4RD1Uo66aUsglN99YBGFKLMSAQ==",
- "notes": "보험 점검 멘트에 '상담 전이신 분들께도 차례로 인사' 한 줄 추가",
+ "file": "patch-442.html.gz",
+ "sha256": "dc8be4770131e93e3ba63f0d8e8ddf7ab12193263aaa6b1ec14ff7d9ee7be828",
+ "sig": "n9jBQFYOSBgehbtxr5hjVf5B8QT5AiH5iOBQTZvHLqI9l7kc4iGYqcuPRpfPT83qm1UVFikFzS9UXA9p17e7Bw==",
+ "notes": "대화방 못 찾은 사람은 따로 모아 두고 다음 사람으로 계속 보내기",
  "core": {
   "ver": 24,
   "shell": 4,
