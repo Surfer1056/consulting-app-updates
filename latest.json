@@ -1,10 +1,10 @@
 {
- "ver": 423,
+ "ver": 424,
  "shell": 2,
- "file": "patch-423.html.gz",
- "sha256": "8544818b6b1108514565d3e1c49b355d42ec951de43c2e24baafe2df24090153",
- "sig": "0BomW00p49JywAHXOC/ul/9sXyO0qy0Dgg0UIyZ7RGFKdQhNYHn5X01JC7a1zE5nAmaAAhrd9SXsBb9B4xrMCQ==",
- "notes": "전체 다시 동기화: 명단 전체를 다시 받음",
+ "file": "patch-424.html.gz",
+ "sha256": "7628e03efb7bd81b8fcb7f9037ed4e827d0b9749e57f49cfa4f0aadb06f8c1b2",
+ "sig": "fbYhniOYYf9RDDAfEmHAUGWU70lYiV8g0MeJz8/pZ3Shn9ep7eUmGH8X4l6Ee5Hg76R3jh9QgkbGB+0XxLbfCQ==",
+ "notes": "동명인 구분: 보험나이 1년 차이 허용",
  "core": {
   "ver": 21,
   "shell": 4,
