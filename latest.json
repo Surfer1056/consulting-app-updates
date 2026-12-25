@@ -1,16 +1,16 @@
 {
- "ver": 443,
+ "ver": 444,
  "shell": 2,
- "file": "patch-443.html.gz",
- "sha256": "dc8be4770131e93e3ba63f0d8e8ddf7ab12193263aaa6b1ec14ff7d9ee7be828",
- "sig": "SjMt59H255VYiPOWna1BD6XmR+nER5rfzAtF1NuQN37Mhn7KtfkcMjkFwdWhyMjvKbhztRUnxQ+TRE+7Y2m5AQ==",
- "notes": "검색해서 없는 이름은 바로 다음 사람으로 (친구 추가 창 안 뜨게)",
+ "file": "patch-444.html.gz",
+ "sha256": "691fa85c1569ecf7ac59c3dd562af710898f2f74011ea98b18d85e304641f41e",
+ "sig": "cEgI+Lm3B3NVDbeBAM7lmoWL9iADkpSqEWuDf8bBuB4EdAXK5HPw68UjibuWKLZ3hELCwX12tt2BN1sNHVIuBw==",
+ "notes": "이름 틀린 사람은 빨리 넘어가고 계속 진행, 몇 번째 보내는 중인지 표시",
  "core": {
-  "ver": 25,
+  "ver": 26,
   "shell": 4,
   "loader": 1,
-  "file": "core-25.json.gz",
-  "sha256": "18e27c4c20be6d4837a6a78db20460684eb844be7c70b651614c6e9266b11da3",
-  "sig": "c1iCKgCAeQx1iFKoWPDc3zhFloP5hzLqN+eiENzmOEwNLlcp61bagfRni6z92jF0bFJHnDVc1CvaxQLrRZlHCA=="
+  "file": "core-26.json.gz",
+  "sha256": "43261409ced989fe347ae4c5fd1ad90f481fe32610df773785967ec9f96ace05",
+  "sig": "OWU4vbsc+jbj5Wqt9NpqcQ1l0apCUR5x00qAY5cqw4jh4lUASPwRDDFiNQxLTOIUL9gXN3zwtG7mrCoGRrrYBQ=="
  }
 }
