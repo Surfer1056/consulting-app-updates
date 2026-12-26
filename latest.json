@@ -1,10 +1,10 @@
 {
- "ver": 454,
+ "ver": 455,
  "shell": 2,
- "file": "patch-454.html.gz",
- "sha256": "8269f8ede197bfef0c5621741a4992b11761b1039efc76aca714b1c1802bf3f5",
- "sig": "+p5p7biyJ2m+5B1HErjw8tVQkSEAfNU8Bf7SVHuAlPGZQjyqeIDmPMKaaO639o3C9IosIjXSn/iydXmcPCYWCQ==",
- "notes": "병력 확인: 심사 기준 고르는 칸을 한 줄로 간단하게",
+ "file": "patch-455.html.gz",
+ "sha256": "17e4037e919d7ac1a89839f1b6067cd7c26df5bbbfeb00be83a2899a1e63c2d9",
+ "sig": "vTjXtZ6pDaoFRkpjoH0Xw+SaushtGgHRELejFr/pMLg5nyTlHIL2mrWyzQhSV8xAoaRHDqRLzBrmGc3hRxGIAg==",
+ "notes": "병력 확인표: 마취 기록 접기, 같은 날 수술 이름 먼저 표시",
  "core": {
   "ver": 29,
   "shell": 4,
