@@ -1,10 +1,10 @@
 {
- "ver": 450,
+ "ver": 451,
  "shell": 2,
- "file": "patch-450.html.gz",
- "sha256": "a462e306f66a4c226ec9aad30b94da5322061ba9f5ed1570ef762f14317cda8c",
- "sig": "9G7tNCbHhJU3Zwu9kze6XLicgvP+tMg/pkpJ2AOeWXhBago5dN5AtdsyZQwCE+mE4uXHsH5U0eeCXaDVKkp7CQ==",
- "notes": "칸·고객 카드·버튼 테두리를 또렷하게",
+ "file": "patch-451.html.gz",
+ "sha256": "781ecf0f64ea0d8024c8f6a9d0816d4db5d94c4de0af227bc3085eebf035a85f",
+ "sig": "/66cuD6yk3G1YAj8a6hH56hdN/M6K5uYTlZ3ufdFTRuVGk8HU6SHEE5DEUIBFelcs0WLcjCkjxwbHgdLZqChAg==",
+ "notes": "병력 확인: 진료내역 넣기·자료 확인 현황 접기",
  "core": {
   "ver": 28,
   "shell": 4,
