@@ -1,10 +1,10 @@
 {
- "ver": 455,
+ "ver": 456,
  "shell": 2,
- "file": "patch-455.html.gz",
- "sha256": "17e4037e919d7ac1a89839f1b6067cd7c26df5bbbfeb00be83a2899a1e63c2d9",
- "sig": "vTjXtZ6pDaoFRkpjoH0Xw+SaushtGgHRELejFr/pMLg5nyTlHIL2mrWyzQhSV8xAoaRHDqRLzBrmGc3hRxGIAg==",
- "notes": "병력 확인표: 마취 기록 접기, 같은 날 수술 이름 먼저 표시",
+ "file": "patch-456.html.gz",
+ "sha256": "605c73c49a51c373a2bb76a68b84a39d4e4c83b2af7a38b7a7fb6a145a5b81e2",
+ "sig": "ecMDC76sO0dqP44Ec0B/tVkozQF61EQRutxljmMS992bmopluRci5klLDd5FXGrw5VXW8U95vTct749MxSaEDA==",
+ "notes": "카톡 이름 고침: 김6H → 김해 추가",
  "core": {
   "ver": 29,
   "shell": 4,
