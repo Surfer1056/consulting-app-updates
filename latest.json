@@ -1,16 +1,16 @@
 {
- "ver": 452,
+ "ver": 453,
  "shell": 2,
- "file": "patch-452.html.gz",
- "sha256": "946ae1a769a4c13217c6e3c036cfb2dcca65888b3119ec279854655dd252604a",
- "sig": "L9cRNpYhRcPuAdTGv7bgcX6vle9s05BaJNKwY1bs61j0gfa2R6hJFUS/fidBg4/EGkkvvcno1NP3tNxuT+6ABw==",
- "notes": "병력 확인표: 화면 너비에 맞춤, 입원·수술 내역 위주로 정리",
+ "file": "patch-453.html.gz",
+ "sha256": "233f84b1e25f5a455e143c9e64ef2ace357b869e403c466446744efc1e3cd9b7",
+ "sig": "0J7Z54S5lCkwVyCzbEk9L8R0HZ9oLIpmfdSiR3vOY/7m44XnNqHG1kZSWIf5wJHIFu2N7hbzb5rEECPaoFBlAg==",
+ "notes": "Ctrl + 마우스 휠로 화면 확대·축소",
  "core": {
-  "ver": 28,
+  "ver": 29,
   "shell": 4,
   "loader": 1,
-  "file": "core-28.json.gz",
-  "sha256": "47761a74159fb9628c7f62cf5aabe6e39713d740c5dde9fa2e6b30aa18baa7bf",
-  "sig": "IziSH/HztsDRpDIRvT3VAZ6GVSUeWjscUSXN4fr2xGpSwNAQcgaMv6Mgb0iNwBMAPL0YrhLrF78bvd3OniVRBQ=="
+  "file": "core-29.json.gz",
+  "sha256": "f2252e750237e8151d2ddad65211785d21f3e1bf25f4c74fd4f30bf485fb9239",
+  "sig": "F63MkH7wlZKfZPT0zRtoLSdLmk+iIS1UOEcdZkcpc5ryewg2/BvoMyCJD+5vJdiojHdBAPPMIONG6HhFm1B8BA=="
  }
 }
