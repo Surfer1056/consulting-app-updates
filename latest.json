@@ -1,10 +1,10 @@
 {
- "ver": 457,
+ "ver": 458,
  "shell": 2,
- "file": "patch-457.html.gz",
- "sha256": "5b21461a6c8a55369664db450f001698db8047e04ecfcbc7715d201b7748d791",
- "sig": "9o/P+ZcFR6kuu4rgJHhf0hmjm5VjDbdQH0j+3UvGXmOwmdEgkpkGQ9xDX4irg/la5RfzAcpSkM9wajC0guE1AQ==",
- "notes": "카톡 이름 고침: 부천 70 바로잡음",
+ "file": "patch-458.html.gz",
+ "sha256": "d53c4a56c49c8c9644a8f5bc9a17fc17fdbf98cf4fc492272901a880b2af41c4",
+ "sig": "wFqVxaWcOEhnfodO0X+nvjgHvEePvIOlpoa56LkvTrCWFOmngnFfR0hYXw5Tve85siky6Y5VOqYQb2VWicNhCA==",
+ "notes": "대화방 못 찾은 사람 이름 바로 고치기, 고친 내용은 고침 규칙에 기록",
  "core": {
   "ver": 29,
   "shell": 4,
