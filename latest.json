@@ -1,10 +1,10 @@
 {
- "ver": 451,
+ "ver": 452,
  "shell": 2,
- "file": "patch-451.html.gz",
- "sha256": "781ecf0f64ea0d8024c8f6a9d0816d4db5d94c4de0af227bc3085eebf035a85f",
- "sig": "/66cuD6yk3G1YAj8a6hH56hdN/M6K5uYTlZ3ufdFTRuVGk8HU6SHEE5DEUIBFelcs0WLcjCkjxwbHgdLZqChAg==",
- "notes": "병력 확인: 진료내역 넣기·자료 확인 현황 접기",
+ "file": "patch-452.html.gz",
+ "sha256": "946ae1a769a4c13217c6e3c036cfb2dcca65888b3119ec279854655dd252604a",
+ "sig": "L9cRNpYhRcPuAdTGv7bgcX6vle9s05BaJNKwY1bs61j0gfa2R6hJFUS/fidBg4/EGkkvvcno1NP3tNxuT+6ABw==",
+ "notes": "병력 확인표: 화면 너비에 맞춤, 입원·수술 내역 위주로 정리",
  "core": {
   "ver": 28,
   "shell": 4,
