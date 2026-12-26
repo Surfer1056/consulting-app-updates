@@ -1,10 +1,10 @@
 {
- "ver": 453,
+ "ver": 454,
  "shell": 2,
- "file": "patch-453.html.gz",
- "sha256": "233f84b1e25f5a455e143c9e64ef2ace357b869e403c466446744efc1e3cd9b7",
- "sig": "0J7Z54S5lCkwVyCzbEk9L8R0HZ9oLIpmfdSiR3vOY/7m44XnNqHG1kZSWIf5wJHIFu2N7hbzb5rEECPaoFBlAg==",
- "notes": "Ctrl + 마우스 휠로 화면 확대·축소",
+ "file": "patch-454.html.gz",
+ "sha256": "8269f8ede197bfef0c5621741a4992b11761b1039efc76aca714b1c1802bf3f5",
+ "sig": "+p5p7biyJ2m+5B1HErjw8tVQkSEAfNU8Bf7SVHuAlPGZQjyqeIDmPMKaaO639o3C9IosIjXSn/iydXmcPCYWCQ==",
+ "notes": "병력 확인: 심사 기준 고르는 칸을 한 줄로 간단하게",
  "core": {
   "ver": 29,
   "shell": 4,
