@@ -1,10 +1,10 @@
 {
- "ver": 448,
+ "ver": 449,
  "shell": 2,
- "file": "patch-448.html.gz",
- "sha256": "5cf29d549e9281b9f4bd3e3f69ba60c8d56bb7749600f972e279851b78c642e6",
- "sig": "Sd01iBvtkN3oUlGkS/dICXNwJ35fhVmLGzo/o2ozygss1echJB0lFqIFBfIsb5vqBuSG6Uv0MYgA2OpwNt9wCA==",
- "notes": "보험 점검 안내 이미지: 보장분석표 똑바로",
+ "file": "patch-449.html.gz",
+ "sha256": "6b900236d39321ed1e16d7110d019879cb3419a78d92dbee12dd416c510e318d",
+ "sig": "UTuWy03O+mt1Sbzv0pSv34v1+nwIFYDpIxDudp4wN0KnWAMeWVnSALfffN4cof9CDgsXahRTu6soLhgPMUo4Bw==",
+ "notes": "화면을 밝고 읽기 쉽게, 오른쪽 위에서 다크모드 켜기·끄기",
  "core": {
   "ver": 28,
   "shell": 4,
