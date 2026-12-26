@@ -1,10 +1,10 @@
 {
- "ver": 449,
+ "ver": 450,
  "shell": 2,
- "file": "patch-449.html.gz",
- "sha256": "6b900236d39321ed1e16d7110d019879cb3419a78d92dbee12dd416c510e318d",
- "sig": "UTuWy03O+mt1Sbzv0pSv34v1+nwIFYDpIxDudp4wN0KnWAMeWVnSALfffN4cof9CDgsXahRTu6soLhgPMUo4Bw==",
- "notes": "화면을 밝고 읽기 쉽게, 오른쪽 위에서 다크모드 켜기·끄기",
+ "file": "patch-450.html.gz",
+ "sha256": "a462e306f66a4c226ec9aad30b94da5322061ba9f5ed1570ef762f14317cda8c",
+ "sig": "9G7tNCbHhJU3Zwu9kze6XLicgvP+tMg/pkpJ2AOeWXhBago5dN5AtdsyZQwCE+mE4uXHsH5U0eeCXaDVKkp7CQ==",
+ "notes": "칸·고객 카드·버튼 테두리를 또렷하게",
  "core": {
   "ver": 28,
   "shell": 4,
