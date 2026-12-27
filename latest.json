@@ -1,10 +1,10 @@
 {
- "ver": 458,
+ "ver": 459,
  "shell": 2,
- "file": "patch-458.html.gz",
- "sha256": "d53c4a56c49c8c9644a8f5bc9a17fc17fdbf98cf4fc492272901a880b2af41c4",
- "sig": "wFqVxaWcOEhnfodO0X+nvjgHvEePvIOlpoa56LkvTrCWFOmngnFfR0hYXw5Tve85siky6Y5VOqYQb2VWicNhCA==",
- "notes": "대화방 못 찾은 사람 이름 바로 고치기, 고친 내용은 고침 규칙에 기록",
+ "file": "patch-459.html.gz",
+ "sha256": "2b93eb271c4fbf657000b5bbcd204d816a6332f25dc5bb0730c7c36f33687e03",
+ "sig": "r90OVp4+bnEffkzZ33eyiCSID5FIXNZPttM4325ikpDizPnVWT/bs9it5F/9zYpCX7mvwdO5RKKZt7EXaqcnBQ==",
+ "notes": "이름 고친 뒤 명단에서 사라지던 문제 수정",
  "core": {
   "ver": 29,
   "shell": 4,
