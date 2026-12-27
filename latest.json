@@ -1,10 +1,10 @@
 {
- "ver": 480,
+ "ver": 481,
  "shell": 2,
- "file": "patch-480.html.gz",
- "sha256": "2433140f7853c998fe98b38502ce6e97ffa4921054e796affd2908c92639f9b6",
- "sig": "Lm3idTFUze4bIagQhAahV4e2LbtLxUrVXnbeEea81+FAqnbLZ0wy/prDtVDMp0P1Mo9HDxzI0x67eaALMyOLDg==",
- "notes": "카톡: '이미 보냈음'을 눌러도 명단에 흐리게 남고 안내 글 보여 주기",
+ "file": "patch-481.html.gz",
+ "sha256": "f9beddbd27eebae2f94c93e1469b457a67a869921d39683cced4efa89d645e1b",
+ "sig": "kG+xl+ar08Fg8Bjosrvq3caRMqigfFWzQtJZSbRaS+IozvXYlId89erz68OrY6UYqZCVgCrvOwkoeHcvTEPHDA==",
+ "notes": "카톡: 두 줄로 저장된 같은 분께 두 번 보내지 않기",
  "core": {
   "ver": 33,
   "shell": 4,
