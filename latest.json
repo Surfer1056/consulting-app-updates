@@ -1,10 +1,10 @@
 {
- "ver": 470,
+ "ver": 471,
  "shell": 2,
- "file": "patch-470.html.gz",
- "sha256": "5ee1cace6cf3dfdaf63500593b346c022063659103c92f5cebc7558969a960d2",
- "sig": "AJE8VyHj66eqq7vou8Y5B7iNhBFjt0qNY+Efsi7sB8O0pKjpZh5vHoQYFYXhGdAcWMMdobUVUnIDyB3h7xAuCA==",
- "notes": "카톡 멈출 시각: 오전/오후·시·분 골라서 바꾸기",
+ "file": "patch-471.html.gz",
+ "sha256": "4341b40a09c82437802fe86ba428a7de949771eb1eaa4fa15512322ac1aeade3",
+ "sig": "iFBsXAThkRwE0nGF/2GKVbRx9kIcSnAkvP+vI35gvezCLecctzb7iX3NbmbFEBpXGQIzFYfJUTq8jf7NBxCZAg==",
+ "notes": "카톡: 시험 보내기 칸과 고객에게 보내기 나눔",
  "core": {
   "ver": 31,
   "shell": 4,
