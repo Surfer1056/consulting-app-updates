@@ -1,10 +1,10 @@
 {
- "ver": 481,
+ "ver": 482,
  "shell": 2,
- "file": "patch-481.html.gz",
- "sha256": "f9beddbd27eebae2f94c93e1469b457a67a869921d39683cced4efa89d645e1b",
- "sig": "kG+xl+ar08Fg8Bjosrvq3caRMqigfFWzQtJZSbRaS+IozvXYlId89erz68OrY6UYqZCVgCrvOwkoeHcvTEPHDA==",
- "notes": "카톡: 두 줄로 저장된 같은 분께 두 번 보내지 않기",
+ "file": "patch-482.html.gz",
+ "sha256": "cfb16388cf2deb0d3b46d7b02ac5ddbb9653d6e452159a052d9f0487a35ff3de",
+ "sig": "ykZlm3+CecG8DGr7LtX0Ft9jGmqvOD2xm0ZQbF8ssoiGqtMyIEICOOSN8TGE9uRtUBnWAgR+asRrtCl6shatBQ==",
+ "notes": "보험 소식: 고객별 이미지 칸 삭제",
  "core": {
   "ver": 33,
   "shell": 4,
