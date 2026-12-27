@@ -1,10 +1,10 @@
 {
- "ver": 475,
+ "ver": 476,
  "shell": 2,
- "file": "patch-475.html.gz",
- "sha256": "d08589b92763a6a92fd5fbb76dba4c5b8514e179aa5271153be0a1fcaa13c3bb",
- "sig": "UEoILQtIO3WT8PviTBSjOBsCWls2dvdmYWied4ZrNjBRb2ZMj+QVR12hXw/9TR7awMy2l7CHfarf0nHg2JCABA==",
- "notes": "발송 명단: 이름을 다 치면 목록이 사라지던 것 고침",
+ "file": "patch-476.html.gz",
+ "sha256": "d57f2815a75b3821d0a76df2dcd858320d74e1463945cb1fa05e50f393956ab9",
+ "sig": "aL8J5DDNehVZ/ayYxzoTam9K2+EnqWbQONuyTuCYXspJJGbFheU0j4SYXQgfJrn5yYfmretCSbwwcAkkMPhiDQ==",
+ "notes": "발송 명단: 검색창에서 골라 명단에 쌓기 + 카톡 목록 확인 표시",
  "core": {
   "ver": 31,
   "shell": 4,
