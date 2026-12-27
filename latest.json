@@ -1,10 +1,10 @@
 {
- "ver": 471,
+ "ver": 472,
  "shell": 2,
- "file": "patch-471.html.gz",
- "sha256": "4341b40a09c82437802fe86ba428a7de949771eb1eaa4fa15512322ac1aeade3",
- "sig": "iFBsXAThkRwE0nGF/2GKVbRx9kIcSnAkvP+vI35gvezCLecctzb7iX3NbmbFEBpXGQIzFYfJUTq8jf7NBxCZAg==",
- "notes": "카톡: 시험 보내기 칸과 고객에게 보내기 나눔",
+ "file": "patch-472.html.gz",
+ "sha256": "94ecb9c251efcb043dbe4aa5652964361259cf4bde509806f69613a5fd7a15d9",
+ "sig": "9KkybP6Kjspe+BXnAfsZ3Pg48iDOVhCJRmOBxqZpgH2oNn3lFk34Sr4EWg+xx1mIJ9XSVteidtIyZmTKPFRxAQ==",
+ "notes": "보험 점검 템플릿 새로 바꿈 (크리스마스 뺌, 간결하게)",
  "core": {
   "ver": 31,
   "shell": 4,
