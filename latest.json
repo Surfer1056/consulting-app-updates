@@ -1,10 +1,10 @@
 {
- "ver": 476,
+ "ver": 477,
  "shell": 2,
- "file": "patch-476.html.gz",
- "sha256": "d57f2815a75b3821d0a76df2dcd858320d74e1463945cb1fa05e50f393956ab9",
- "sig": "aL8J5DDNehVZ/ayYxzoTam9K2+EnqWbQONuyTuCYXspJJGbFheU0j4SYXQgfJrn5yYfmretCSbwwcAkkMPhiDQ==",
- "notes": "발송 명단: 검색창에서 골라 명단에 쌓기 + 카톡 목록 확인 표시",
+ "file": "patch-477.html.gz",
+ "sha256": "203bef354d98e1860bda92a75ee4d714d0c3c784e6c945d537b7295f71bb9eb9",
+ "sig": "9gAwFbUgjHqrwD8/ZNNV/6Imh9J4GzlPpPyfD0mk6toXffCgyp9Sh3GmRasU411ui2eohO4MG34EqAm+ZFcTBw==",
+ "notes": "보험 소식: 첫 연락 보낸 사람은 한 달 동안 자동으로 빼기",
  "core": {
   "ver": 31,
   "shell": 4,
