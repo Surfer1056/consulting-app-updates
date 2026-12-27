@@ -1,10 +1,10 @@
 {
- "ver": 462,
+ "ver": 463,
  "shell": 2,
- "file": "patch-462.html.gz",
- "sha256": "14d7c5acf4adcc51694c24f78e60e73dc372b56f330fc2935cc34355f38e656f",
- "sig": "e5ruviXBKFEXhIfJ5VhXu9FYGOHMW1ua+x2fV+YS8+Nvn8MiyBUbWZsi13RukCfL4OACJ1GQo3hSFupNnaEqDA==",
- "notes": "왼쪽 위에 toss insurance 로고",
+ "file": "patch-463.html.gz",
+ "sha256": "774118b6e13e27cdb1488c02353db0951d2031f563e7583347ad7e6677fc02b1",
+ "sig": "F0z3OKMlMF5Pg2zx0esIFl+Bqs8FZBtzcgMU4SknDgcXr26m9ng6uWUu8rcAkRUsdN/B9QcJBpm67doVJeKdDQ==",
+ "notes": "카톡 월별 발송 명단: 이번 달 보낸 사람·안 보낸 사람 나누기",
  "core": {
   "ver": 30,
   "shell": 4,
