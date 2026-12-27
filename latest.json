@@ -1,10 +1,10 @@
 {
- "ver": 464,
+ "ver": 465,
  "shell": 2,
- "file": "patch-464.html.gz",
- "sha256": "d2acb78552391fa5f29f6741a57c3355a0d2ce260ebb98b0b9ae58a39f1be237",
- "sig": "ECXm4kcqe9Y0GbSrunIqe3Royh0kYDYbZ03qvbTnxtldS9m3K2OkYuquT9YB/k+PWSAzg3xZhuYdx1qcyJWVCw==",
- "notes": "카톡 템플릿 6개 추가: 보험료 줄이기·비교·귀찮은 건 제가 다 등",
+ "file": "patch-465.html.gz",
+ "sha256": "2c4e4da77d34c2715b511d596edb6273dd7d071ee088b58838d87fe8f4253151",
+ "sig": "QFFZdMR8EFOApxS6iYuDGI4cjuwzNwL82pDuySKYOtgHgBXcawqjErkrX2Fzhlr6Do2jh71pzzUON4INNSHqBw==",
+ "notes": "카톡 템플릿: 이미지·글 미리 보고 고르기",
  "core": {
   "ver": 30,
   "shell": 4,
