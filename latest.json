@@ -1,10 +1,10 @@
 {
- "ver": 473,
+ "ver": 474,
  "shell": 2,
- "file": "patch-473.html.gz",
- "sha256": "81cdac60102956c00fbe9a9a6c811d276b849a55346585c2192e01db4af9395a",
- "sig": "FlXDqX1oJkqXrf3kXAovHagIvHHIhW4MGu+HM8L+oWPSWa6Dt0mUc7fPPua4Qk+XBdEL4XT6y8TlImL7Z4AKAQ==",
- "notes": "발송 명단: 이름만 치면 카톡 목록에서 찾아 주기",
+ "file": "patch-474.html.gz",
+ "sha256": "c3430130a61b1dc991180ef357f79f277b3561455f37dddce98bfecae4c12ff3",
+ "sig": "aMoLlXRyajtTi/4Ye6q/Jypk4FyuvrJF4MWT3dvyfAqON9Jk4AXoFL+9dMVsmtNcztDH+Q3v3rc4TgpTeWfQCA==",
+ "notes": "첫 연락: 보내는 순서대로 칸 정리 (보장분석지를 머리말과 인사말 사이로)",
  "core": {
   "ver": 31,
   "shell": 4,
