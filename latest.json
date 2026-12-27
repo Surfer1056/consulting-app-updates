@@ -1,10 +1,10 @@
 {
- "ver": 479,
+ "ver": 480,
  "shell": 2,
- "file": "patch-479.html.gz",
- "sha256": "00bfd7239788b2afc2126990a194217279cc3cba94828cba37d4da97a4d03750",
- "sig": "aTkMRgknVieXickFqtBAegumsO+zVP0yaK+prk6WNJHUFHVFgR0MpxErtzqhEQGovzsfx5kgeB3UdMUSfpXSBQ==",
- "notes": "카톡: '이미 보냈음' 표시 + 멈춘 이유 보여 주기 (앱이 한 번 다시 켜져요)",
+ "file": "patch-480.html.gz",
+ "sha256": "2433140f7853c998fe98b38502ce6e97ffa4921054e796affd2908c92639f9b6",
+ "sig": "Lm3idTFUze4bIagQhAahV4e2LbtLxUrVXnbeEea81+FAqnbLZ0wy/prDtVDMp0P1Mo9HDxzI0x67eaALMyOLDg==",
+ "notes": "카톡: '이미 보냈음'을 눌러도 명단에 흐리게 남고 안내 글 보여 주기",
  "core": {
   "ver": 33,
   "shell": 4,
