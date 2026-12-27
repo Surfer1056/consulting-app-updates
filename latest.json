@@ -1,10 +1,10 @@
 {
- "ver": 460,
+ "ver": 461,
  "shell": 2,
- "file": "patch-460.html.gz",
- "sha256": "564a6a87ac0eeb65a565b862ed301384c42415bda68d646146aac955f0304ce0",
- "sig": "aI9j+MGKrsW3QK+njOp7BFSyxUS1bHbUKAt9gGL2bo0txd15sDPKUCVcnG3bBd/YsFPeCi1A40buZQESF96xBw==",
- "notes": "잘못 읽힌 카톡 이름 자동 보정, 못 찾으면 비슷한 이름으로 찾기",
+ "file": "patch-461.html.gz",
+ "sha256": "bcbfe9b25dc0e28691330e62b92758def7b54e31b30f86ef52b7db53a8594b06",
+ "sig": "3exvAfHFw8AmHWrZHpw/6cKwn16XIyYm+qwtVKAv8X1y7M3oTITk4pmQwGXb1ezBE0Xe2dR7sIUIXaUstPUDAQ==",
+ "notes": "카톡 친구: 고침 제안·카톡 순서 칸 없앰, 이름 옆에서 바로 고치기",
  "core": {
   "ver": 30,
   "shell": 4,
