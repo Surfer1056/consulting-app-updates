@@ -1,10 +1,10 @@
 {
- "ver": 482,
+ "ver": 483,
  "shell": 2,
- "file": "patch-482.html.gz",
- "sha256": "cfb16388cf2deb0d3b46d7b02ac5ddbb9653d6e452159a052d9f0487a35ff3de",
- "sig": "ykZlm3+CecG8DGr7LtX0Ft9jGmqvOD2xm0ZQbF8ssoiGqtMyIEICOOSN8TGE9uRtUBnWAgR+asRrtCl6shatBQ==",
- "notes": "보험 소식: 고객별 이미지 칸 삭제",
+ "file": "patch-483.html.gz",
+ "sha256": "3e8a1f5dafcff0e9b0d4ff91ea43e7a343e49b86e38b2bdf5b9f40af4410ab51",
+ "sig": "XptN0MAOb42YnYunfw8xHMLUsBq4DmnZp+E2Zzk/Ifwwt9FyEPO4gH9ioBxjiWW2va39D9VVXQFyDbHBgyHrDQ==",
+ "notes": "카톡: X 답장 온 분 따로 모으기",
  "core": {
   "ver": 33,
   "shell": 4,
