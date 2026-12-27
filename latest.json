@@ -1,10 +1,10 @@
 {
- "ver": 461,
+ "ver": 462,
  "shell": 2,
- "file": "patch-461.html.gz",
- "sha256": "bcbfe9b25dc0e28691330e62b92758def7b54e31b30f86ef52b7db53a8594b06",
- "sig": "3exvAfHFw8AmHWrZHpw/6cKwn16XIyYm+qwtVKAv8X1y7M3oTITk4pmQwGXb1ezBE0Xe2dR7sIUIXaUstPUDAQ==",
- "notes": "카톡 친구: 고침 제안·카톡 순서 칸 없앰, 이름 옆에서 바로 고치기",
+ "file": "patch-462.html.gz",
+ "sha256": "14d7c5acf4adcc51694c24f78e60e73dc372b56f330fc2935cc34355f38e656f",
+ "sig": "e5ruviXBKFEXhIfJ5VhXu9FYGOHMW1ua+x2fV+YS8+Nvn8MiyBUbWZsi13RukCfL4OACJ1GQo3hSFupNnaEqDA==",
+ "notes": "왼쪽 위에 toss insurance 로고",
  "core": {
   "ver": 30,
   "shell": 4,
