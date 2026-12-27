@@ -1,16 +1,16 @@
 {
- "ver": 478,
+ "ver": 479,
  "shell": 2,
- "file": "patch-478.html.gz",
- "sha256": "203bef354d98e1860bda92a75ee4d714d0c3c784e6c945d537b7295f71bb9eb9",
- "sig": "2ii/Q5PgVyfN1EgnPhN3fznq873ejAxIn3VoVfx7HaPxvAltTVUnFpTWyihIfbXE45309Sal4cIyu4cgqVM6Cw==",
- "notes": "카톡: 보내는 중 답장이 와도 멈추지 않게 고침 (앱이 한 번 다시 켜져요)",
+ "file": "patch-479.html.gz",
+ "sha256": "00bfd7239788b2afc2126990a194217279cc3cba94828cba37d4da97a4d03750",
+ "sig": "aTkMRgknVieXickFqtBAegumsO+zVP0yaK+prk6WNJHUFHVFgR0MpxErtzqhEQGovzsfx5kgeB3UdMUSfpXSBQ==",
+ "notes": "카톡: '이미 보냈음' 표시 + 멈춘 이유 보여 주기 (앱이 한 번 다시 켜져요)",
  "core": {
-  "ver": 32,
+  "ver": 33,
   "shell": 4,
   "loader": 1,
-  "file": "core-32.json.gz",
-  "sha256": "777e621185b2f907f17c190e09c8aef6c26dda5583a522eef6901364fdf44142",
-  "sig": "Ot4BrzYn/2+Vr0alK6LPm62KHE9pV9K4M5nEp4RSyq8LP9+HBeuZCuZULcc7c6zz5y+RfxPPaojUJd6GxaptAg=="
+  "file": "core-33.json.gz",
+  "sha256": "08900cbc5fb2aa0a2ba17a39a1ae2ceffd3fc28f5fc9f377a6b369d42f8f539f",
+  "sig": "LXcsl09+sBPSrWY059Cv+GBVozwqXs0dP80swH+7ONR7VrxT/xjZ1fVKVwBB478KF2LvHHVAlqJrSMwyRJLKBA=="
  }
 }
