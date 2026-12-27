@@ -1,16 +1,16 @@
 {
- "ver": 465,
+ "ver": 466,
  "shell": 2,
- "file": "patch-465.html.gz",
- "sha256": "2c4e4da77d34c2715b511d596edb6273dd7d071ee088b58838d87fe8f4253151",
- "sig": "QFFZdMR8EFOApxS6iYuDGI4cjuwzNwL82pDuySKYOtgHgBXcawqjErkrX2Fzhlr6Do2jh71pzzUON4INNSHqBw==",
- "notes": "카톡 템플릿: 이미지·글 미리 보고 고르기",
+ "file": "patch-466.html.gz",
+ "sha256": "dba9d931f5ba5bc5eff0274a0208a32b70a6c2e1ecb2b49e8d922c404628f12c",
+ "sig": "JT+2gg0CMCLSego6/w2SMgMWGtYJeY/9p/aA67nqPmyvGDwWf1Ih5buMqEEX87IB5DZF1R0mRly+sN2WuWLBCg==",
+ "notes": "카톡: 정한 시각까지만 보내고 자동으로 멈추기",
  "core": {
-  "ver": 30,
+  "ver": 31,
   "shell": 4,
   "loader": 1,
-  "file": "core-30.json.gz",
-  "sha256": "8c8b7209ff9d5c4a740f7fece5ce6ea3724e7438c322d2440874c4102f9e09de",
-  "sig": "VTUiVsL8la5KdeVzVobOyCAB9ZK2mU0CIK04CTaWFmCVrK52ddWCfRm4fCe4RpwAG9ifxHWDx3DjeOEMRS+oCg=="
+  "file": "core-31.json.gz",
+  "sha256": "ba0f4fc7d0fa4cc184c7f527ecb56e0dd3dae0913bf12fe208a4ed5708c30c24",
+  "sig": "TyJNDbSz1WDXCYEs6na4FB1Y1IqboEqVwEW3YM+EQ2bkBGc2xKNiPSDwrcyMqV4sIH/c0m/ejobR1RfKDJu6DQ=="
  }
 }
