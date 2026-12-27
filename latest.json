@@ -1,10 +1,10 @@
 {
- "ver": 468,
+ "ver": 469,
  "shell": 2,
- "file": "patch-468.html.gz",
- "sha256": "ded173833dc66403d9a255003867198a0c6c6d99f049febcb0d026fa2bf1f21b",
- "sig": "byhe65dWGaP730ktboG6CZnzfqPeld1BXoGqnFBWhQxwmEZVfBFTkEzmgRp5UMOhTAcsTAdOxpY06aT2FhPyDg==",
- "notes": "카톡: 명함을 맨 처음에 고정해서 같이 보내기",
+ "file": "patch-469.html.gz",
+ "sha256": "a17b5a8c08ba48cd0faaf9966100bb463875b41c71c7f45213a009709e3b7a2c",
+ "sig": "eYy9VcuzuUqOLA0PVMdUUg3DiNHzrcUIQS77VkQp03XHIqctNwB2wrss8jKhoMtXvheObPon6mWES53UC6bwCg==",
+ "notes": "카톡 시간 칸 글자 잘림 고침",
  "core": {
   "ver": 31,
   "shell": 4,
