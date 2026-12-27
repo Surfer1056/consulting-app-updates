@@ -1,10 +1,10 @@
 {
- "ver": 474,
+ "ver": 475,
  "shell": 2,
- "file": "patch-474.html.gz",
- "sha256": "c3430130a61b1dc991180ef357f79f277b3561455f37dddce98bfecae4c12ff3",
- "sig": "aMoLlXRyajtTi/4Ye6q/Jypk4FyuvrJF4MWT3dvyfAqON9Jk4AXoFL+9dMVsmtNcztDH+Q3v3rc4TgpTeWfQCA==",
- "notes": "첫 연락: 보내는 순서대로 칸 정리 (보장분석지를 머리말과 인사말 사이로)",
+ "file": "patch-475.html.gz",
+ "sha256": "d08589b92763a6a92fd5fbb76dba4c5b8514e179aa5271153be0a1fcaa13c3bb",
+ "sig": "UEoILQtIO3WT8PviTBSjOBsCWls2dvdmYWied4ZrNjBRb2ZMj+QVR12hXw/9TR7awMy2l7CHfarf0nHg2JCABA==",
+ "notes": "발송 명단: 이름을 다 치면 목록이 사라지던 것 고침",
  "core": {
   "ver": 31,
   "shell": 4,
