@@ -1,10 +1,10 @@
 {
- "ver": 472,
+ "ver": 473,
  "shell": 2,
- "file": "patch-472.html.gz",
- "sha256": "94ecb9c251efcb043dbe4aa5652964361259cf4bde509806f69613a5fd7a15d9",
- "sig": "9KkybP6Kjspe+BXnAfsZ3Pg48iDOVhCJRmOBxqZpgH2oNn3lFk34Sr4EWg+xx1mIJ9XSVteidtIyZmTKPFRxAQ==",
- "notes": "보험 점검 템플릿 새로 바꿈 (크리스마스 뺌, 간결하게)",
+ "file": "patch-473.html.gz",
+ "sha256": "81cdac60102956c00fbe9a9a6c811d276b849a55346585c2192e01db4af9395a",
+ "sig": "FlXDqX1oJkqXrf3kXAovHagIvHHIhW4MGu+HM8L+oWPSWa6Dt0mUc7fPPua4Qk+XBdEL4XT6y8TlImL7Z4AKAQ==",
+ "notes": "발송 명단: 이름만 치면 카톡 목록에서 찾아 주기",
  "core": {
   "ver": 31,
   "shell": 4,
