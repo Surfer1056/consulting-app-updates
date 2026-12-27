@@ -1,10 +1,10 @@
 {
- "ver": 467,
+ "ver": 468,
  "shell": 2,
- "file": "patch-467.html.gz",
- "sha256": "b85bee790a575a88444df57aa2a174ed2601dcf40eedf53d266bca122e8f045b",
- "sig": "yK+P4Q11wHrxDq4/unlLKpdJn6OX5/Qembkqfhv263E85mW+bsBTclTuY4GMh/fViDIiRYD14ufNU3KZF97BDg==",
- "notes": "카톡 템플릿을 맨 위로: 그림 보고 바로 고르기",
+ "file": "patch-468.html.gz",
+ "sha256": "ded173833dc66403d9a255003867198a0c6c6d99f049febcb0d026fa2bf1f21b",
+ "sig": "byhe65dWGaP730ktboG6CZnzfqPeld1BXoGqnFBWhQxwmEZVfBFTkEzmgRp5UMOhTAcsTAdOxpY06aT2FhPyDg==",
+ "notes": "카톡: 명함을 맨 처음에 고정해서 같이 보내기",
  "core": {
   "ver": 31,
   "shell": 4,
