@@ -1,10 +1,10 @@
 {
- "ver": 466,
+ "ver": 467,
  "shell": 2,
- "file": "patch-466.html.gz",
- "sha256": "dba9d931f5ba5bc5eff0274a0208a32b70a6c2e1ecb2b49e8d922c404628f12c",
- "sig": "JT+2gg0CMCLSego6/w2SMgMWGtYJeY/9p/aA67nqPmyvGDwWf1Ih5buMqEEX87IB5DZF1R0mRly+sN2WuWLBCg==",
- "notes": "카톡: 정한 시각까지만 보내고 자동으로 멈추기",
+ "file": "patch-467.html.gz",
+ "sha256": "b85bee790a575a88444df57aa2a174ed2601dcf40eedf53d266bca122e8f045b",
+ "sig": "yK+P4Q11wHrxDq4/unlLKpdJn6OX5/Qembkqfhv263E85mW+bsBTclTuY4GMh/fViDIiRYD14ufNU3KZF97BDg==",
+ "notes": "카톡 템플릿을 맨 위로: 그림 보고 바로 고르기",
  "core": {
   "ver": 31,
   "shell": 4,
