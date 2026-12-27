@@ -1,10 +1,10 @@
 {
- "ver": 463,
+ "ver": 464,
  "shell": 2,
- "file": "patch-463.html.gz",
- "sha256": "774118b6e13e27cdb1488c02353db0951d2031f563e7583347ad7e6677fc02b1",
- "sig": "F0z3OKMlMF5Pg2zx0esIFl+Bqs8FZBtzcgMU4SknDgcXr26m9ng6uWUu8rcAkRUsdN/B9QcJBpm67doVJeKdDQ==",
- "notes": "카톡 월별 발송 명단: 이번 달 보낸 사람·안 보낸 사람 나누기",
+ "file": "patch-464.html.gz",
+ "sha256": "d2acb78552391fa5f29f6741a57c3355a0d2ce260ebb98b0b9ae58a39f1be237",
+ "sig": "ECXm4kcqe9Y0GbSrunIqe3Royh0kYDYbZ03qvbTnxtldS9m3K2OkYuquT9YB/k+PWSAzg3xZhuYdx1qcyJWVCw==",
+ "notes": "카톡 템플릿 6개 추가: 보험료 줄이기·비교·귀찮은 건 제가 다 등",
  "core": {
   "ver": 30,
   "shell": 4,
