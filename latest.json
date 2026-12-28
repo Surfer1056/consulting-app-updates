@@ -1,10 +1,10 @@
 {
- "ver": 497,
+ "ver": 498,
  "shell": 2,
- "file": "patch-497.html.gz",
- "sha256": "0431d7a990b1b3baf23627b9a52ec7c6b6d48b6a6a9d80041807441b7d4295b5",
- "sig": "L2kbUKZRfRFAG3yBYLb5NWKneHoG/Qmah4JzTEj3f94G2XcZBB07ApR1qPUWqM5ubpzyFbEMPqMovdqqU1zVDw==",
- "notes": "보장분석: 나눈 이미지 비교표에서 기존·변경 후 적정 여부가 나란히",
+ "file": "patch-498.html.gz",
+ "sha256": "d2b5dd379202da6269d4a984ba76a5e223c92334a255eac17ad441a03fcd2e32",
+ "sig": "jL0FgPdazjVOGRkgZV5EPcEX6bLxm+lY16epLfqNCOwFpFMXK3nfu0xKyHdOiEyb/TaEti6eFbz1ZIaPuDGHCw==",
+ "notes": "보장분석: 나눈 이미지 '변경 후 보장' 제목 칸 파란 바탕 뺌",
  "core": {
   "ver": 34,
   "shell": 4,
