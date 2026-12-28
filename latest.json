@@ -1,10 +1,10 @@
 {
- "ver": 501,
+ "ver": 502,
  "shell": 2,
- "file": "patch-501.html.gz",
- "sha256": "ffd19369ea84b4414142d2f3eb02cff6c839ad0c2e3bcf4c7c813dc7f8a7d884",
- "sig": "/9Zdu3OG4RMnMUotSqw6DdvuV46pOxZ0UDSFC5vNvJ9BUBLtRld/vFCYWXPRidIE0fLU/+v6joUT6fILizkVCw==",
- "notes": "보장분석: 나눈 이미지 뇌·심장 보장범위 설명 뺌",
+ "file": "patch-502.html.gz",
+ "sha256": "559dc62c3f801b76f42703738292ec2d64f727921566172e40673eb10afd4a8a",
+ "sig": "Q5qbgjU/lKy5frRvBK0yRrwubW7zaE364h6XrbNPwNX2q+ypmPhkXIPAysYxbimLxrllhlrNyoWSjcR1wA+GCw==",
+ "notes": "보장분석: 기존 보험 점검의 계약 목록에도 '해지' 버튼",
  "core": {
   "ver": 34,
   "shell": 4,
