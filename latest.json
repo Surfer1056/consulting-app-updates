@@ -1,10 +1,10 @@
 {
- "ver": 502,
+ "ver": 503,
  "shell": 2,
- "file": "patch-502.html.gz",
- "sha256": "559dc62c3f801b76f42703738292ec2d64f727921566172e40673eb10afd4a8a",
- "sig": "Q5qbgjU/lKy5frRvBK0yRrwubW7zaE364h6XrbNPwNX2q+ypmPhkXIPAysYxbimLxrllhlrNyoWSjcR1wA+GCw==",
- "notes": "보장분석: 기존 보험 점검의 계약 목록에도 '해지' 버튼",
+ "file": "patch-503.html.gz",
+ "sha256": "28d31e03e484bb24930c046127d0384c756cdcba2b756a37afbc8d73e194c151",
+ "sig": "K8oeVBSTbm2RTEWFJY3KNlphWCOdlTunEPqOs9IiOPeufgTB3TDq2WegvDN031uWbZ/RU8UQTMGhnEFMK5j7DQ==",
+ "notes": "보장분석: 점검표에서 '해지'를 켜면 줄어드는 보험료와 달라지는 보장이 오른쪽에 나옴",
  "core": {
   "ver": 34,
   "shell": 4,
