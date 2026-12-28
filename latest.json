@@ -1,10 +1,10 @@
 {
- "ver": 489,
+ "ver": 490,
  "shell": 2,
- "file": "patch-489.html.gz",
- "sha256": "2deb2ae3f1f72ef81c97c1cb140f6b398fd4a721b04f43eb447462884b27cdc0",
- "sig": "YHMa70DLGw665yaT8pSmQTXboE4aUvny8LSNanR273CwQbwMwGSgztkxhqb0XXOir7nTq4yOyxcRqp6nu9kBAw==",
- "notes": "보장분석: 나눈 이미지 요약 칸 삭제 + 색을 차분하게",
+ "file": "patch-490.html.gz",
+ "sha256": "aa28f37a75ac1ec9f32647b09ff43456c6d4006d839bf338fbf7403248d900b5",
+ "sig": "RFGqzndrSsxYsWLJEoNfij09ezQaGw8mxSRRWoHvUH3Acx+i5m3vpeYk2dhvFWEDQ1ntTh3QmKKrB/x1TsMZDw==",
+ "notes": "보장분석: 나눈 이미지에 진단비·수술비·항암약물 분류 칸 추가 + 색 보강",
  "core": {
   "ver": 34,
   "shell": 4,
