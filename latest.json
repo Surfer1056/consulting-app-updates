@@ -1,10 +1,10 @@
 {
- "ver": 492,
+ "ver": 493,
  "shell": 2,
- "file": "patch-492.html.gz",
- "sha256": "c94c7c76e50e9840d77e6c39a1cb4c478ec13eba5aee0298b682df83880fc8de",
- "sig": "qSqgLSrKJT/QR1RyfvloBVu7fDh01ZrR8ep4Z5okgFMvF+dzWnghp2jzOgRnew1vZ2LQwU/mxvz24l1qziVeBg==",
- "notes": "보장분석: 나눈 이미지에서 실손·암 등 분류마다 표를 따로 떼고 큰 이름 띠 추가",
+ "file": "patch-493.html.gz",
+ "sha256": "7ee6f6dfb2319456b45b8e195abdf189f1df9826f10c2446b5f2792adddd483a",
+ "sig": "3ozlPQgb78m2WLqNtrO3+pZPqxuaPeQRpDVRC7pEFjX5GyQWdXh6JsXM4QdD4sPcz691dtJmWKMgqMe78o4kAA==",
+ "notes": "보장분석: 나눈 이미지 적정 여부는 바탕색, 변경 후 금액·증감은 흰 바탕",
  "core": {
   "ver": 34,
   "shell": 4,
