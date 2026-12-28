@@ -1,10 +1,10 @@
 {
- "ver": 495,
+ "ver": 496,
  "shell": 2,
- "file": "patch-495.html.gz",
- "sha256": "89b9ae8bf6befc1dc38485332e98b9f11239a9b22fcf82360ac1cee6a2c3d4e7",
- "sig": "PuR0fKUKcFR2ME3ejx4zNKYh1XbDV4eJI22qxriQVEcQgUTRSipSvul8ZVIqPCmMt1VURPMxcWYqfkBFZGM5CQ==",
- "notes": "보장분석: 나눈 이미지 이름 띠와 분류 칸 색 되돌림",
+ "file": "patch-496.html.gz",
+ "sha256": "ffd19369ea84b4414142d2f3eb02cff6c839ad0c2e3bcf4c7c813dc7f8a7d884",
+ "sig": "sdEEjkcvAsz3WjHtRVECTM7Z4ulVXXY6ZqgSphO8pkNGLUaLQ4rYrYDQEWnhM6dpCd2v86Aonf8DDw0yoyTkAQ==",
+ "notes": "보장분석: 나눈 이미지 증감 글씨 크기 줄임",
  "core": {
   "ver": 34,
   "shell": 4,
