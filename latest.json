@@ -1,10 +1,10 @@
 {
- "ver": 486,
+ "ver": 487,
  "shell": 2,
- "file": "patch-486.html.gz",
- "sha256": "4f7765bb1b530ecb9e2f2acfef300d6fbf7f4dc9ed907458d8cfecf25db1babb",
- "sig": "e+tNICHwZhLaOe5DmkdC1eO81sIaS7w7l/aA7Y3jn36f7ts7GLxhIHdNuHYHh+TsLOH2HwUIbexbDAKtYquQCQ==",
- "notes": "카톡: 못 찾은 사람 줄에 '카톡에서 고쳤어요' 단추",
+ "file": "patch-487.html.gz",
+ "sha256": "95788515e28499573b1d2ea24939d5ca17fb294f1032a0a6c0dc1db3919cec82",
+ "sig": "h2Wn9CvDhQnqOTISq/d4c5JpbkwRAq9NVpfMnj/F9X4wiEhJGJ6ZvxxdVDk2wxBzwjaxMcWdPBWqzdi6hBlrBw==",
+ "notes": "보장분석: 표 순서 변경 + 나눈 이미지 묶기·취소·접기",
  "core": {
   "ver": 34,
   "shell": 4,
