@@ -1,16 +1,16 @@
 {
- "ver": 483,
+ "ver": 484,
  "shell": 2,
- "file": "patch-483.html.gz",
- "sha256": "3e8a1f5dafcff0e9b0d4ff91ea43e7a343e49b86e38b2bdf5b9f40af4410ab51",
- "sig": "XptN0MAOb42YnYunfw8xHMLUsBq4DmnZp+E2Zzk/Ifwwt9FyEPO4gH9ioBxjiWW2va39D9VVXQFyDbHBgyHrDQ==",
- "notes": "카톡: X 답장 온 분 따로 모으기",
+ "file": "patch-484.html.gz",
+ "sha256": "fb19bfb182bdb7c663eef6024fa23800887b81d13fdadd79bf4451772f07f3f2",
+ "sig": "g7EtT/QOblM0RN+z4bB+L1HQ62tH5Mq7av/xdwCP4lcgeZ8O4Al53t0bTulg8DV21/+HZYGoQGZeZaXOdOD3Bw==",
+ "notes": "보장분석: 분류별(실손·암·뇌…)로 나눈 이미지 저장 (앱이 한 번 다시 켜져요)",
  "core": {
-  "ver": 33,
+  "ver": 34,
   "shell": 4,
   "loader": 1,
-  "file": "core-33.json.gz",
-  "sha256": "08900cbc5fb2aa0a2ba17a39a1ae2ceffd3fc28f5fc9f377a6b369d42f8f539f",
-  "sig": "LXcsl09+sBPSrWY059Cv+GBVozwqXs0dP80swH+7ONR7VrxT/xjZ1fVKVwBB478KF2LvHHVAlqJrSMwyRJLKBA=="
+  "file": "core-34.json.gz",
+  "sha256": "17967a08a19ced267f8e3839020f80a87e35b55434792797cd4e2a52c69f489c",
+  "sig": "P+QzEPOBW7HJmYzAB+Z20ZScGMNzOJ0AmXBE+SLqbH/ZAdJyQBXLwobN15V/eYpkj4nn4rPyc+oIwvouwk5DDQ=="
  }
 }
