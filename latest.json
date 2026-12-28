@@ -1,10 +1,10 @@
 {
- "ver": 491,
+ "ver": 492,
  "shell": 2,
- "file": "patch-491.html.gz",
- "sha256": "80dbbb30536f7ff11f98dc142ff0adc5eeb238d184431c84d9d79b4b1ab9a37c",
- "sig": "uA1KGaHFa1Pyiujl3v10WN0HFWpb0+39HXs4Si98QsD8rrk03qwjG0HfrrZPe72hBZ1T6Ug7g0HKjmiSwnI4Dw==",
- "notes": "보장분석: 나눈 이미지 아이콘을 분류 칸으로 옮김 + 분류 색 조화롭게",
+ "file": "patch-492.html.gz",
+ "sha256": "c94c7c76e50e9840d77e6c39a1cb4c478ec13eba5aee0298b682df83880fc8de",
+ "sig": "qSqgLSrKJT/QR1RyfvloBVu7fDh01ZrR8ep4Z5okgFMvF+dzWnghp2jzOgRnew1vZ2LQwU/mxvz24l1qziVeBg==",
+ "notes": "보장분석: 나눈 이미지에서 실손·암 등 분류마다 표를 따로 떼고 큰 이름 띠 추가",
  "core": {
   "ver": 34,
   "shell": 4,
