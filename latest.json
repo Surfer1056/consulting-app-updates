@@ -1,10 +1,10 @@
 {
- "ver": 500,
+ "ver": 501,
  "shell": 2,
- "file": "patch-500.html.gz",
- "sha256": "8391a7973183f0b77e8b0d7c366137cbc34e830830f2bbf74e8050a67a99f6a7",
- "sig": "itS5QGtbvWz6rzljGP/JRKrh3rczbjSrNGfQlvCBHr4+tURjIrsIiMiR8eX2UcBTPdExtl+Kt/aW1h+J4Q5vDA==",
- "notes": "보장분석: 나눈 이미지 뇌·심장 표 밑에 진단비 보장범위 설명 추가",
+ "file": "patch-501.html.gz",
+ "sha256": "ffd19369ea84b4414142d2f3eb02cff6c839ad0c2e3bcf4c7c813dc7f8a7d884",
+ "sig": "/9Zdu3OG4RMnMUotSqw6DdvuV46pOxZ0UDSFC5vNvJ9BUBLtRld/vFCYWXPRidIE0fLU/+v6joUT6fILizkVCw==",
+ "notes": "보장분석: 나눈 이미지 뇌·심장 보장범위 설명 뺌",
  "core": {
   "ver": 34,
   "shell": 4,
