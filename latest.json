@@ -1,10 +1,10 @@
 {
- "ver": 488,
+ "ver": 489,
  "shell": 2,
- "file": "patch-488.html.gz",
- "sha256": "9f51bb29045f076829a81ff0762ff9ab9027a3d22b039f7ba1c72b95f8c6c9de",
- "sig": "GfdM/VyoSA7Eh/CJ0H0pPnosI08J7z4w5kp7fXvNPJkCYVpif+sYKH8BO/H+QEhZZ3xbvVNGJY2Jy27OizGFCA==",
- "notes": "보장분석: 나눈 이미지가 한눈에 들어오게 (큰 제목·요약·색 정리)",
+ "file": "patch-489.html.gz",
+ "sha256": "2deb2ae3f1f72ef81c97c1cb140f6b398fd4a721b04f43eb447462884b27cdc0",
+ "sig": "YHMa70DLGw665yaT8pSmQTXboE4aUvny8LSNanR273CwQbwMwGSgztkxhqb0XXOir7nTq4yOyxcRqp6nu9kBAw==",
+ "notes": "보장분석: 나눈 이미지 요약 칸 삭제 + 색을 차분하게",
  "core": {
   "ver": 34,
   "shell": 4,
