@@ -1,10 +1,10 @@
 {
- "ver": 499,
+ "ver": 500,
  "shell": 2,
- "file": "patch-499.html.gz",
- "sha256": "ffd19369ea84b4414142d2f3eb02cff6c839ad0c2e3bcf4c7c813dc7f8a7d884",
- "sig": "iTEeO/ulPFiV2WqLk0jvXeqa8WsiOCdOekh3R2mFp9CUezLIQZKhQvUbmkZBYqWYuVXBO6n6Xil4NgtbBi2wDQ==",
- "notes": "보장분석: 나눈 이미지 비교표 칸 순서를 전으로 되돌림",
+ "file": "patch-500.html.gz",
+ "sha256": "8391a7973183f0b77e8b0d7c366137cbc34e830830f2bbf74e8050a67a99f6a7",
+ "sig": "itS5QGtbvWz6rzljGP/JRKrh3rczbjSrNGfQlvCBHr4+tURjIrsIiMiR8eX2UcBTPdExtl+Kt/aW1h+J4Q5vDA==",
+ "notes": "보장분석: 나눈 이미지 뇌·심장 표 밑에 진단비 보장범위 설명 추가",
  "core": {
   "ver": 34,
   "shell": 4,
