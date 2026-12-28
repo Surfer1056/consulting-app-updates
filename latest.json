@@ -1,10 +1,10 @@
 {
- "ver": 484,
+ "ver": 485,
  "shell": 2,
- "file": "patch-484.html.gz",
- "sha256": "fb19bfb182bdb7c663eef6024fa23800887b81d13fdadd79bf4451772f07f3f2",
- "sig": "g7EtT/QOblM0RN+z4bB+L1HQ62tH5Mq7av/xdwCP4lcgeZ8O4Al53t0bTulg8DV21/+HZYGoQGZeZaXOdOD3Bw==",
- "notes": "보장분석: 분류별(실손·암·뇌…)로 나눈 이미지 저장 (앱이 한 번 다시 켜져요)",
+ "file": "patch-485.html.gz",
+ "sha256": "576c80da4722d69cc120dbeef1748f5946bd329409e4eaaf5ddf0f4309f3c1b2",
+ "sig": "jGXkL2Nk2/yjSIF9o44H9GYBJ7B/giRgY9QC1d2hIcCpOtbn34RSQ9ILwfXtPXUw4wTdYvuNmc7Y1LymR9ZJCw==",
+ "notes": "보장분석지 이름 확인: 비슷한 글자로 잘못 읽는 문제 고침 + 이름 맞아요 단추",
  "core": {
   "ver": 34,
   "shell": 4,
