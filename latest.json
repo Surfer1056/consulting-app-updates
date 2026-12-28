@@ -1,10 +1,10 @@
 {
- "ver": 487,
+ "ver": 488,
  "shell": 2,
- "file": "patch-487.html.gz",
- "sha256": "95788515e28499573b1d2ea24939d5ca17fb294f1032a0a6c0dc1db3919cec82",
- "sig": "h2Wn9CvDhQnqOTISq/d4c5JpbkwRAq9NVpfMnj/F9X4wiEhJGJ6ZvxxdVDk2wxBzwjaxMcWdPBWqzdi6hBlrBw==",
- "notes": "보장분석: 표 순서 변경 + 나눈 이미지 묶기·취소·접기",
+ "file": "patch-488.html.gz",
+ "sha256": "9f51bb29045f076829a81ff0762ff9ab9027a3d22b039f7ba1c72b95f8c6c9de",
+ "sig": "GfdM/VyoSA7Eh/CJ0H0pPnosI08J7z4w5kp7fXvNPJkCYVpif+sYKH8BO/H+QEhZZ3xbvVNGJY2Jy27OizGFCA==",
+ "notes": "보장분석: 나눈 이미지가 한눈에 들어오게 (큰 제목·요약·색 정리)",
  "core": {
   "ver": 34,
   "shell": 4,
