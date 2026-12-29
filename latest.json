@@ -1,10 +1,10 @@
 {
- "ver": 517,
+ "ver": 518,
  "shell": 2,
- "file": "patch-517.html.gz",
- "sha256": "c5221568ea94f6f7d3763d18ae117bcfc03964ab1e7b3a2523c7d6e98be7b8a2",
- "sig": "8pDbPhYf3j3h9/Qr1GbDNp/8+FwTKUldhAAgUSiXfO+2td6vuI3ASkFKsFDrheSyxNT+nb9jW5UwX983B6bmDQ==",
- "notes": "보장분석: 보장 점수 그래프에 운전자 포함",
+ "file": "patch-518.html.gz",
+ "sha256": "c325bc78fbaa764173c98327661541f14c8fa584cb704a12a6dd1795123dff6e",
+ "sig": "Phlk8IMBlEqpG5rDHnatgvc8fgmhaGr8M3sGi4nlUZg1o4q5AIPLavYVAXDuZNJ/nlfrrqy8AB3pvWMpHFVRAQ==",
+ "notes": "보장분석: KB손해보험 상품제안서 읽기",
  "core": {
   "ver": 34,
   "shell": 4,
