@@ -1,10 +1,10 @@
 {
- "ver": 518,
+ "ver": 519,
  "shell": 2,
- "file": "patch-518.html.gz",
- "sha256": "c325bc78fbaa764173c98327661541f14c8fa584cb704a12a6dd1795123dff6e",
- "sig": "Phlk8IMBlEqpG5rDHnatgvc8fgmhaGr8M3sGi4nlUZg1o4q5AIPLavYVAXDuZNJ/nlfrrqy8AB3pvWMpHFVRAQ==",
- "notes": "보장분석: KB손해보험 상품제안서 읽기",
+ "file": "patch-519.html.gz",
+ "sha256": "fe17151d0e060badb304686e536954e575408304a99a0856bfcb160cc966c2e0",
+ "sig": "rglJ2fJdkxNihbn8YdAGs+l5jGOX8xM645YS+TMcob/V5GKRG/u2wd4XB104JYM8bzBkcVboFXk1d8uNt9khDQ==",
+ "notes": "보장분석: 자동차부상치료비를 14급 금액만 넣기, 같은 가입제안서를 다시 넣으면 새로 읽은 값으로 바꾸기",
  "core": {
   "ver": 34,
   "shell": 4,
