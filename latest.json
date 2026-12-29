@@ -1,10 +1,10 @@
 {
- "ver": 508,
+ "ver": 509,
  "shell": 2,
- "file": "patch-508.html.gz",
- "sha256": "5155461c2ef23ff8819a5325bd2983cf6288af02c6177a8ab3c22ddcfd268915",
- "sig": "auwtoJ2c+yZDsucOhsY11WScK6KV6Un1a9TPL94sJSVcXDBJT58kKMJoA/rV2yWRvxsX7dCeFWoBL9JnFCy+Bw==",
- "notes": "보장분석: 수술 점수에 N대 수술비 포함",
+ "file": "patch-509.html.gz",
+ "sha256": "34a17528a558267c6a244536e83c012c4e117609832c11659b8336c4ff3d551d",
+ "sig": "CrTzd2X37D2G1qToy07lyw40mszzYfvAVAD0WjJ7D9FyloTwZ1ZcJ46EVqIJnoD+vBRjTV4+cdLRJ6DALzzkCw==",
+ "notes": "보장분석: 비교표에 보험료 증액 금액을 작게 표시, 수술 점수에 N대 수술비 포함",
  "core": {
   "ver": 34,
   "shell": 4,
