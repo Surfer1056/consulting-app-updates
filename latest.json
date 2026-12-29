@@ -1,10 +1,10 @@
 {
- "ver": 513,
+ "ver": 514,
  "shell": 2,
- "file": "patch-513.html.gz",
- "sha256": "7e2057e300e190d3fe2785ac54e1eeef010edc25040fe2b981377c8f085b21ca",
- "sig": "+/73ioPXpIbeI6MzJcNw7/pju32EeA2N+ndv4BaXH/ghhYCv2ToEbGt1hujHLAMW84OvMbEmcSx1ECYEHn7BAQ==",
- "notes": "보장분석: 설계안 비교 그래프 점수에 유지하는 기존 보험 포함",
+ "file": "patch-514.html.gz",
+ "sha256": "f7cbf67267f6e8c741cf356cf801fb47ab9f1484f12941f50c769f8a153ec135",
+ "sig": "2OjHuRRFFA+zHeoocilQ2LOogLWN5Np5xrDZsVF19IjrPWOEpBBueXWOG5e26ULmXTs5m8xzt9C67MLZlm7KDQ==",
+ "notes": "보장분석: 똑같은 가입제안서가 두 번 들어가 플랜이 겹쳐 나오던 것 고침",
  "core": {
   "ver": 34,
   "shell": 4,
