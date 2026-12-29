@@ -1,10 +1,10 @@
 {
- "ver": 511,
+ "ver": 512,
  "shell": 2,
- "file": "patch-511.html.gz",
- "sha256": "0775e03d7022220eefa271fe354be38003184d9710452f679de3682bcb7afc60",
- "sig": "s98OIxGvAXnOm8OMhOWNLatCjBwC3CYdKaZC1JXERe0w6BGWHHMuaiNEn2S78BunYrrt4sFmkoMBSwHNWviyAw==",
- "notes": "보장분석: 설계안 비교 추가 (플랜별 표 + 점수 그래프)",
+ "file": "patch-512.html.gz",
+ "sha256": "9a3a23685f970d2b69d06d45c8a5d600357476f672fa5ea1b6f95e8230151d8f",
+ "sig": "2Po1SlWTFb93sg9ObmMYDG1jbeSew8L4IaaJ6u3JHRcTgzAbyxiLdRoI7eveQSbs9GeE+QsRDLSud6G8vsvxDw==",
+ "notes": "보장분석: 설계안 비교에서 설계안 여러 개를 한 플랜으로 합치기 쉽게",
  "core": {
   "ver": 34,
   "shell": 4,
