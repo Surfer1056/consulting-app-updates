@@ -1,10 +1,10 @@
 {
- "ver": 507,
+ "ver": 508,
  "shell": 2,
- "file": "patch-507.html.gz",
- "sha256": "35c60a32bb8edc0de78aec1cbd9e2a32a8ec594a5dfd09516488b92f95bc7ce3",
- "sig": "78QvACrFWifr9GJciWd/wYUnR7cB5ckldFCeQjrgwQ/xmpSRTUhTIKtnXS17iOLbqY3Daezl3hnlV71Sl7m5Ag==",
- "notes": "보장분석: 흥국생명 가입제안서 읽기, 1~5종 질병·재해 수술 담보 인식",
+ "file": "patch-508.html.gz",
+ "sha256": "5155461c2ef23ff8819a5325bd2983cf6288af02c6177a8ab3c22ddcfd268915",
+ "sig": "auwtoJ2c+yZDsucOhsY11WScK6KV6Un1a9TPL94sJSVcXDBJT58kKMJoA/rV2yWRvxsX7dCeFWoBL9JnFCy+Bw==",
+ "notes": "보장분석: 수술 점수에 N대 수술비 포함",
  "core": {
   "ver": 34,
   "shell": 4,
