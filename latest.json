@@ -1,10 +1,10 @@
 {
- "ver": 503,
+ "ver": 504,
  "shell": 2,
- "file": "patch-503.html.gz",
- "sha256": "28d31e03e484bb24930c046127d0384c756cdcba2b756a37afbc8d73e194c151",
- "sig": "K8oeVBSTbm2RTEWFJY3KNlphWCOdlTunEPqOs9IiOPeufgTB3TDq2WegvDN031uWbZ/RU8UQTMGhnEFMK5j7DQ==",
- "notes": "보장분석: 점검표에서 '해지'를 켜면 줄어드는 보험료와 달라지는 보장이 오른쪽에 나옴",
+ "file": "patch-504.html.gz",
+ "sha256": "ccbc2a3a0294064be1aeb79efdad1d2cfe09ff1a180eedcc73a46e407a786219",
+ "sig": "9b5r6uNTLqTGoat28KRe3HLT6iGBzuBZg++xuR3neB9p73381KFdFN7gKMfrNtDLSUs774ActIR3UHt7nZHrDQ==",
+ "notes": "보장분석: 점검표 '해지 후' 칸을 비교표처럼 한눈에 보이게",
  "core": {
   "ver": 34,
   "shell": 4,
