@@ -1,10 +1,10 @@
 {
- "ver": 514,
+ "ver": 515,
  "shell": 2,
- "file": "patch-514.html.gz",
- "sha256": "f7cbf67267f6e8c741cf356cf801fb47ab9f1484f12941f50c769f8a153ec135",
- "sig": "2OjHuRRFFA+zHeoocilQ2LOogLWN5Np5xrDZsVF19IjrPWOEpBBueXWOG5e26ULmXTs5m8xzt9C67MLZlm7KDQ==",
- "notes": "보장분석: 똑같은 가입제안서가 두 번 들어가 플랜이 겹쳐 나오던 것 고침",
+ "file": "patch-515.html.gz",
+ "sha256": "de0113c5b3211440837eb9836baad512e4164208c65d58c8d1cb3a38f9bbbf0f",
+ "sig": "vx4KrmsSIyUwSNhV9Dkrfv64lBTg6IEnlnv/UArFD8ugaGwayZNglGkAy7f9FOCHPSSoGSZ72D2Ra/X+cJBHDA==",
+ "notes": "보장분석: 점검표의 해지 후 보장을 변경된 것만 · 전체 · 끄기로 고르기",
  "core": {
   "ver": 34,
   "shell": 4,
