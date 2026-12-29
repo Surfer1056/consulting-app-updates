@@ -1,10 +1,10 @@
 {
- "ver": 505,
+ "ver": 506,
  "shell": 2,
- "file": "patch-505.html.gz",
- "sha256": "235a4a2852ac5bb010d4e2a48854755539dc84a52ab7c6404f3f86e55d5461ae",
- "sig": "7+HXq8Z60QiBJDCgjnVCgikaQj9cEzkHqXyTdOSZJvuEodcCje8QloM2foXBaJ655c4fIDyap/c2S0zH3r56Bg==",
- "notes": "보장분석: 점검표 '해지 후' 칸을 간단하게",
+ "file": "patch-506.html.gz",
+ "sha256": "b5e2222907d8c24a3dfebfbeb5110b8e87c73d1600a4d5f4685dcc4623a3694b",
+ "sig": "Fv8d8GRtdCLvXEh6K9MGuVBeVwPiPMVY7to4qYBcmDJ2Is3BxH9VQFRAhanSAVHm9JK3PducdU+IaO2uB89lBQ==",
+ "notes": "보장분석: 점검표에 해지 후 바뀌는 보장만 옆에 적고 해지 후 보험료를 크게",
  "core": {
   "ver": 34,
   "shell": 4,
