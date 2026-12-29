@@ -1,10 +1,10 @@
 {
- "ver": 515,
+ "ver": 516,
  "shell": 2,
- "file": "patch-515.html.gz",
- "sha256": "de0113c5b3211440837eb9836baad512e4164208c65d58c8d1cb3a38f9bbbf0f",
- "sig": "vx4KrmsSIyUwSNhV9Dkrfv64lBTg6IEnlnv/UArFD8ugaGwayZNglGkAy7f9FOCHPSSoGSZ72D2Ra/X+cJBHDA==",
- "notes": "보장분석: 점검표의 해지 후 보장을 변경된 것만 · 전체 · 끄기로 고르기",
+ "file": "patch-516.html.gz",
+ "sha256": "6bbe02345bdbf5e70990b99b7a7ca242b17d1742eca64a827ab3f5502d10565a",
+ "sig": "EmyPfkTo4rE+Xj2EhcoYsr+FTTD/qCButnMoWAKI1po4V1lPxTBei6+CYQpVng3+6+oTbIblC+CRfQyXJrXDDQ==",
+ "notes": "보장분석: 점검표의 '해지 후'를 파란 칸 위에 빨간 글씨로",
  "core": {
   "ver": 34,
   "shell": 4,
