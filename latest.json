@@ -1,10 +1,10 @@
 {
- "ver": 516,
+ "ver": 517,
  "shell": 2,
- "file": "patch-516.html.gz",
- "sha256": "6bbe02345bdbf5e70990b99b7a7ca242b17d1742eca64a827ab3f5502d10565a",
- "sig": "EmyPfkTo4rE+Xj2EhcoYsr+FTTD/qCButnMoWAKI1po4V1lPxTBei6+CYQpVng3+6+oTbIblC+CRfQyXJrXDDQ==",
- "notes": "보장분석: 점검표의 '해지 후'를 파란 칸 위에 빨간 글씨로",
+ "file": "patch-517.html.gz",
+ "sha256": "c5221568ea94f6f7d3763d18ae117bcfc03964ab1e7b3a2523c7d6e98be7b8a2",
+ "sig": "8pDbPhYf3j3h9/Qr1GbDNp/8+FwTKUldhAAgUSiXfO+2td6vuI3ASkFKsFDrheSyxNT+nb9jW5UwX983B6bmDQ==",
+ "notes": "보장분석: 보장 점수 그래프에 운전자 포함",
  "core": {
   "ver": 34,
   "shell": 4,
