@@ -1,10 +1,10 @@
 {
- "ver": 510,
+ "ver": 511,
  "shell": 2,
- "file": "patch-510.html.gz",
- "sha256": "4185e2d0c7ac4491bc839318a0ebeec773e0c61e40af75b5b09d52dfbeccd971",
- "sig": "53C8Qr1NDuTWVoYCaNLu2IFNSN7qpcV4AYJ2sEMmsW/FRqEtIMEZM4qBQ2GGlkPJDMuMC7KL1TXXezPg6qfrCg==",
- "notes": "보장분석: 간병 점수에 상해 간병 포함",
+ "file": "patch-511.html.gz",
+ "sha256": "0775e03d7022220eefa271fe354be38003184d9710452f679de3682bcb7afc60",
+ "sig": "s98OIxGvAXnOm8OMhOWNLatCjBwC3CYdKaZC1JXERe0w6BGWHHMuaiNEn2S78BunYrrt4sFmkoMBSwHNWviyAw==",
+ "notes": "보장분석: 설계안 비교 추가 (플랜별 표 + 점수 그래프)",
  "core": {
   "ver": 34,
   "shell": 4,
