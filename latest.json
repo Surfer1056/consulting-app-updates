@@ -1,10 +1,10 @@
 {
- "ver": 506,
+ "ver": 507,
  "shell": 2,
- "file": "patch-506.html.gz",
- "sha256": "b5e2222907d8c24a3dfebfbeb5110b8e87c73d1600a4d5f4685dcc4623a3694b",
- "sig": "Fv8d8GRtdCLvXEh6K9MGuVBeVwPiPMVY7to4qYBcmDJ2Is3BxH9VQFRAhanSAVHm9JK3PducdU+IaO2uB89lBQ==",
- "notes": "보장분석: 점검표에 해지 후 바뀌는 보장만 옆에 적고 해지 후 보험료를 크게",
+ "file": "patch-507.html.gz",
+ "sha256": "35c60a32bb8edc0de78aec1cbd9e2a32a8ec594a5dfd09516488b92f95bc7ce3",
+ "sig": "78QvACrFWifr9GJciWd/wYUnR7cB5ckldFCeQjrgwQ/xmpSRTUhTIKtnXS17iOLbqY3Daezl3hnlV71Sl7m5Ag==",
+ "notes": "보장분석: 흥국생명 가입제안서 읽기, 1~5종 질병·재해 수술 담보 인식",
  "core": {
   "ver": 34,
   "shell": 4,
