@@ -1,10 +1,10 @@
 {
- "ver": 504,
+ "ver": 505,
  "shell": 2,
- "file": "patch-504.html.gz",
- "sha256": "ccbc2a3a0294064be1aeb79efdad1d2cfe09ff1a180eedcc73a46e407a786219",
- "sig": "9b5r6uNTLqTGoat28KRe3HLT6iGBzuBZg++xuR3neB9p73381KFdFN7gKMfrNtDLSUs774ActIR3UHt7nZHrDQ==",
- "notes": "보장분석: 점검표 '해지 후' 칸을 비교표처럼 한눈에 보이게",
+ "file": "patch-505.html.gz",
+ "sha256": "235a4a2852ac5bb010d4e2a48854755539dc84a52ab7c6404f3f86e55d5461ae",
+ "sig": "7+HXq8Z60QiBJDCgjnVCgikaQj9cEzkHqXyTdOSZJvuEodcCje8QloM2foXBaJ655c4fIDyap/c2S0zH3r56Bg==",
+ "notes": "보장분석: 점검표 '해지 후' 칸을 간단하게",
  "core": {
   "ver": 34,
   "shell": 4,
