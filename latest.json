@@ -1,16 +1,16 @@
 {
- "ver": 525,
+ "ver": 526,
  "shell": 2,
- "file": "patch-525.html.gz",
- "sha256": "fc94df22c7dc093d0796dd1f22149dace9a926f16643326127582967ebf0f02f",
- "sig": "Waw59pBSjka6FxTdOKWU0B2DK4NW+4Ch3yNJla375vp6yGq7s6TjWSXMVnQxFbolkInckvsG6olxBNOHCKwNDg==",
- "notes": "카톡 친구: 틀린 이름을 붙여 넣어 한꺼번에 고치기, 이름 고침 제안이 더 많이 떠요",
+ "file": "patch-526.html.gz",
+ "sha256": "d30509595575cae3fdcbc2671dab0e9086f66d818c9b8a94c3113ef29c778672",
+ "sig": "9wI6MeCYN7XUZaqz73RNykxKOe1MVvOeLAawU9CpBylE0MeGAZvSQfidVQHlSTx5js5Q0eKEyOXbjDiuwrmZAg==",
+ "notes": "카톡 친구 목록 불러오기: 못 읽고 지나간 사람을 찾아 다시 읽기, 모자라면 꼭 알려 주기",
  "core": {
-  "ver": 38,
+  "ver": 39,
   "shell": 4,
   "loader": 1,
-  "file": "core-38.json.gz",
-  "sha256": "e20524c72e5df781b9fb0f359e0e068fd3bb605be1952049cafa99fc18307c59",
-  "sig": "/XSnH1BZ+K/aSuehOIb6XkzwGzJfOmA5rE3n4A5/UyUBCrw9DSZFJb3Iaq867Ln4adtvL4ITL3knKOPa6i/fCg=="
+  "file": "core-39.json.gz",
+  "sha256": "0f12500db25266556da039fd44c7689ea7771b6affcad83a2881da6f7264d7bb",
+  "sig": "XUR5k4H6JT3f60QghI4MZt0b6mSJS9DNqF1vaO4fsuGfsHF2+juql8HKIIVDXyJFsK4SjR4wouOZayQhZGgzCg=="
  }
 }
