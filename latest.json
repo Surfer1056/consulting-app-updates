@@ -1,10 +1,10 @@
 {
- "ver": 524,
+ "ver": 525,
  "shell": 2,
- "file": "patch-524.html.gz",
- "sha256": "9b6dfc0286140d9dbb579ef817431acf1b383bf485e734234a08e051dfb4e784",
- "sig": "no3+qpmOi431VjR8+CV9X6yF7JDYjbN4FaSE/OhV15FaM0wb8IL5KG65UgHhR4KWSTecJePDgfoyYxZw3osEDg==",
- "notes": "카톡 친구 목록 불러오기: 화면 배율이 100%인 PC에서 이름이 절반쯤 빠지던 문제",
+ "file": "patch-525.html.gz",
+ "sha256": "fc94df22c7dc093d0796dd1f22149dace9a926f16643326127582967ebf0f02f",
+ "sig": "Waw59pBSjka6FxTdOKWU0B2DK4NW+4Ch3yNJla375vp6yGq7s6TjWSXMVnQxFbolkInckvsG6olxBNOHCKwNDg==",
+ "notes": "카톡 친구: 틀린 이름을 붙여 넣어 한꺼번에 고치기, 이름 고침 제안이 더 많이 떠요",
  "core": {
   "ver": 38,
   "shell": 4,
