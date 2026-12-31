@@ -1,16 +1,16 @@
 {
- "ver": 519,
+ "ver": 520,
  "shell": 2,
- "file": "patch-519.html.gz",
- "sha256": "fe17151d0e060badb304686e536954e575408304a99a0856bfcb160cc966c2e0",
- "sig": "rglJ2fJdkxNihbn8YdAGs+l5jGOX8xM645YS+TMcob/V5GKRG/u2wd4XB104JYM8bzBkcVboFXk1d8uNt9khDQ==",
- "notes": "보장분석: 자동차부상치료비를 14급 금액만 넣기, 같은 가입제안서를 다시 넣으면 새로 읽은 값으로 바꾸기",
+ "file": "patch-520.html.gz",
+ "sha256": "b5843b1af1d59403ea9777cf19749d9ee362554ca73b08961ac390a2bccbbaf8",
+ "sig": "QVtaV6SwiCwzGuiWPGqDeTFNxyz86cOdolBzoORqrwJzzmU8hM3KwSvcnwO+qyPwrJ6nPx/oWrRM+i4VatxECA==",
+ "notes": "카톡 자동 발송: 일부 PC에서 '카톡 친구' 탭이 안 눌리던 문제, 카톡 친구 목록이 안 열려 있으면 알아서 열기, 안 될 때 이유를 크게 표시",
  "core": {
-  "ver": 34,
+  "ver": 35,
   "shell": 4,
   "loader": 1,
-  "file": "core-34.json.gz",
-  "sha256": "17967a08a19ced267f8e3839020f80a87e35b55434792797cd4e2a52c69f489c",
-  "sig": "P+QzEPOBW7HJmYzAB+Z20ZScGMNzOJ0AmXBE+SLqbH/ZAdJyQBXLwobN15V/eYpkj4nn4rPyc+oIwvouwk5DDQ=="
+  "file": "core-35.json.gz",
+  "sha256": "0be6a9a32659e5d11335e7795f73cd1a54ba16a0768d6ed74ac9ad592c163cb8",
+  "sig": "H90QbO1NyszsHtHwW7DdcVWgvd4T0iiHSb2hLUw9e6zqUzTDVa7I57FBzv7x7LwiFohOKKQfjvehZQteGORtDQ=="
  }
 }
