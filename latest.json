@@ -1,16 +1,16 @@
 {
- "ver": 523,
+ "ver": 524,
  "shell": 2,
- "file": "patch-523.html.gz",
- "sha256": "6506ae3e57bf861a9f35b5e45d3bcf2a843c4b5dae4b2d968eab1fcb60bcc8ef",
- "sig": "ingkd8WGEcRI4RvR41Ghy45tSryYjcWBc/Xpe2ciwAlDfMvIRCUotvEJDcpbih/W7T67/5IglPy8g+E5OD63Bw==",
- "notes": "카톡 친구 목록 불러오기: 친구가 많아도 끝까지 빠르게 읽기, 중간에 멈추면 이어 읽기",
+ "file": "patch-524.html.gz",
+ "sha256": "9b6dfc0286140d9dbb579ef817431acf1b383bf485e734234a08e051dfb4e784",
+ "sig": "no3+qpmOi431VjR8+CV9X6yF7JDYjbN4FaSE/OhV15FaM0wb8IL5KG65UgHhR4KWSTecJePDgfoyYxZw3osEDg==",
+ "notes": "카톡 친구 목록 불러오기: 화면 배율이 100%인 PC에서 이름이 절반쯤 빠지던 문제",
  "core": {
-  "ver": 37,
+  "ver": 38,
   "shell": 4,
   "loader": 1,
-  "file": "core-37.json.gz",
-  "sha256": "03da1e63ff9c460fe97e519bc3158648cfa5d7832ef7d5fb1ceab8281d93e6ec",
-  "sig": "r8CPPvmTtxpHDfpboWiC7cw5PR9qj07k1g3NBi7cjn3duXHbiKFAw5kft4GpAHG2JIEvSJ3LJ1SyW8Pc7Rl1Cw=="
+  "file": "core-38.json.gz",
+  "sha256": "e20524c72e5df781b9fb0f359e0e068fd3bb605be1952049cafa99fc18307c59",
+  "sig": "/XSnH1BZ+K/aSuehOIb6XkzwGzJfOmA5rE3n4A5/UyUBCrw9DSZFJb3Iaq867Ln4adtvL4ITL3knKOPa6i/fCg=="
  }
 }
