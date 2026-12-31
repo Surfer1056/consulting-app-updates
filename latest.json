@@ -1,10 +1,10 @@
 {
- "ver": 528,
+ "ver": 529,
  "shell": 2,
- "file": "patch-528.html.gz",
- "sha256": "ae776f91ad54c8b9395b3588bdc7d8d2dbd775f2d23b1a2a08ad9290f00b55c5",
- "sig": "IHI4eZqlWEy5zyf8Cywr3a0r3v5VeVGy04X3k4yVgpTmFDek0mgFiwpnkdNkVbNZw5kaTNISmWb05j7ttPv1AA==",
- "notes": "병력 확인: 3개월 이내 질문은 처방받은 날 기준으로 판단 · 드시는 약은 언제까지 드실 양인지 표시 · 치핵 등 입원인데 수술 기록이 없으면 '수술 확인' 표시와 '수술했음' 버튼",
+ "file": "patch-529.html.gz",
+ "sha256": "46d622ac8498156e9d0d97881e819144ce0707d38f31f1c79f18e4c213ec213d",
+ "sig": "cJN/tkTRKoIZTaBzKDTzrM/Vj9h7bS1813Ori6xgagYuJ8+F0C6nuwaPof+u53C24gvwGm4ihgQRxn5dqHhdAg==",
+ "notes": "예전에 저장한 고객의 자동차부상치료비가 1·2·3급까지 더해져 크게 나오던 것을, 고객을 열 때 14급 금액으로 바로잡음",
  "core": {
   "ver": 39,
   "shell": 4,
