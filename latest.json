@@ -1,10 +1,10 @@
 {
- "ver": 527,
+ "ver": 528,
  "shell": 2,
- "file": "patch-527.html.gz",
- "sha256": "b7864377bed80c3c2ca01d74ee147f68042756c67f69afc6c8bf7299c9a88fb4",
- "sig": "Lj9g/lD70fDEKamH1ZRvWZ0o0+oL6O+QqZsJRI53+Z25vliSD/nZJU4tJntZNvh5dYW29OlAOsOEHEI/iAwgBw==",
- "notes": "카톡 자동 발송: '내 이름' 칸 — 인사말과 안내 이미지에 각자 이름이 들어가요",
+ "file": "patch-528.html.gz",
+ "sha256": "ae776f91ad54c8b9395b3588bdc7d8d2dbd775f2d23b1a2a08ad9290f00b55c5",
+ "sig": "IHI4eZqlWEy5zyf8Cywr3a0r3v5VeVGy04X3k4yVgpTmFDek0mgFiwpnkdNkVbNZw5kaTNISmWb05j7ttPv1AA==",
+ "notes": "병력 확인: 3개월 이내 질문은 처방받은 날 기준으로 판단 · 드시는 약은 언제까지 드실 양인지 표시 · 치핵 등 입원인데 수술 기록이 없으면 '수술 확인' 표시와 '수술했음' 버튼",
  "core": {
   "ver": 39,
   "shell": 4,
