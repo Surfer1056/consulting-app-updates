@@ -1,10 +1,10 @@
 {
- "ver": 534,
+ "ver": 535,
  "shell": 2,
- "file": "patch-534.html.gz",
- "sha256": "fd59d9217d2ca9bfa3e43f80f07d9aa7d79af8f6b95fb71922c0e9833726f5d2",
- "sig": "GlQNS2bfA7IVWk5nuFrGC8ClAXXshiEoG5x5A61MtQ1lDP9qQM/b2ZoDin/WC3iMBUfX+IedVcsDMA7q08dQDw==",
- "notes": "새해 멘트를 편지와 함께 보내기, 2~12월 인사 글을 새 말투로",
+ "file": "patch-535.html.gz",
+ "sha256": "1618e37e7808e57aa565d7baee3df94ead0b92f5c01f7ff9741d4f53468e0642",
+ "sig": "X+oLzMVZ5h/zxutAGf2dmrOmN44GwwQJrg0ctyM4bx9+u5lAqOeSIU9iI8/Su56R6DMU5hUmw+XXeL4RPGqqDg==",
+ "notes": "매달 1일 인사에 내가 찍은 사진 넣기(작은 워터마크), 편지·사진·멘트 순서로 보내기",
  "core": {
   "ver": 39,
   "shell": 4,
