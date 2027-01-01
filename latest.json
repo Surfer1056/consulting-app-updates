@@ -1,16 +1,16 @@
 {
- "ver": 540,
+ "ver": 541,
  "shell": 2,
- "file": "patch-540.html.gz",
- "sha256": "0c843ce8c562a7c14bbe24f62459716364ca1b0add7905d75e6e2e7d60f5d5a4",
- "sig": "w5IFBC6VskBmSUbRgB/7jMLLAT/iJLWRD4pxPsXnAWFxb0k+7hxZFGUK1KEHS5+D4drU3QQTHyQYD40PUfpMDQ==",
- "notes": "이미지 여러 장을 한 번에 함께 보내기 / 따로 보내기 선택",
+ "file": "patch-541.html.gz",
+ "sha256": "492304e470a9e7d21e7988a075e9da605bc4c5aa018724c24b4bc22af587008a",
+ "sig": "1SIAvoh+WqVjn7W1bFb8StzO/peZKgYKBzUXu0jW4IF62EFPQk8uKA4lVe0NgQB28xCZ1QXCk25DmvHWx77ICg==",
+ "notes": "이미지 여러 장을 대화방에 끌어 놓아 한 번에 보내기",
  "core": {
-  "ver": 42,
+  "ver": 43,
   "shell": 4,
   "loader": 1,
-  "file": "core-42.json.gz",
-  "sha256": "17524cb10304d6704b1498fe35239cba286a69a91a0f94d02ea85cb0d5912b29",
-  "sig": "knWLGCkBR+tbPT+GRJ92i+dqrQIOQWsKlOj+Ab9N47/lfDKb0D3unnrji4a4zTqjdrurFlCPva/QMmyJWe0QDA=="
+  "file": "core-43.json.gz",
+  "sha256": "3688fd56de7935910a463f1c88428c17ec8086ee44475520dd7e9d9526ba9cff",
+  "sig": "4TXDbisEc9PSfZUBWAG1y4+c8wDT/ycwPj801wzNYmkhSiRykKkQ/EsEMRH6O72Zat/7SRrqJnyrksUnTlIqBA=="
  }
 }
