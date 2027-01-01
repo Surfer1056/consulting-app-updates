@@ -1,16 +1,16 @@
 {
- "ver": 539,
+ "ver": 540,
  "shell": 2,
- "file": "patch-539.html.gz",
- "sha256": "247e9332f97c2c96db717ec76b258877f5154129f79f72b34f1dee7d8c2e8a79",
- "sig": "mhJ88gxoHEjLYjuqxRNGd7WsdwcCPUh+LqAmwL2Lg3dp10QcNRP4rIFPrbsDI7vCEyYFcYbiFgJ5U6w56Ef/Bg==",
- "notes": "편지를 모두 같은 이미지로, 사진과 함께 보내기, 멘트 첫 줄에 이름",
+ "file": "patch-540.html.gz",
+ "sha256": "0c843ce8c562a7c14bbe24f62459716364ca1b0add7905d75e6e2e7d60f5d5a4",
+ "sig": "w5IFBC6VskBmSUbRgB/7jMLLAT/iJLWRD4pxPsXnAWFxb0k+7hxZFGUK1KEHS5+D4drU3QQTHyQYD40PUfpMDQ==",
+ "notes": "이미지 여러 장을 한 번에 함께 보내기 / 따로 보내기 선택",
  "core": {
-  "ver": 41,
+  "ver": 42,
   "shell": 4,
   "loader": 1,
-  "file": "core-41.json.gz",
-  "sha256": "0a5a79d8629c376e065c3c1a2ea19984dc0d0238d72c6972616d2039d5e9ff6f",
-  "sig": "5IEZeQccHKDpBQPrcHnQvsTnYP860Alj0ygtFRrqoCld5dDECwJE2yd0fBR3mvw3TFbny2kBpY1UjhUzk7PABQ=="
+  "file": "core-42.json.gz",
+  "sha256": "17524cb10304d6704b1498fe35239cba286a69a91a0f94d02ea85cb0d5912b29",
+  "sig": "knWLGCkBR+tbPT+GRJ92i+dqrQIOQWsKlOj+Ab9N47/lfDKb0D3unnrji4a4zTqjdrurFlCPva/QMmyJWe0QDA=="
  }
 }
