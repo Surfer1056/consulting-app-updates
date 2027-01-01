@@ -1,10 +1,10 @@
 {
- "ver": 536,
+ "ver": 537,
  "shell": 2,
- "file": "patch-536.html.gz",
- "sha256": "e95ac4634000668a5eb10fb1c415b7e27b28a4bfe46ec6a9c12893beade58560",
- "sig": "5UfMaeLj79os1qMuqGrO01SjRGwK1MgmUR4JL9rRO2D8KPZGCLRIku4Cg9VGg3++JoQkV2te4iu8D0vuu+8QCw==",
- "notes": "새해 멘트 수정, 편지와 사진을 한 번에 묶어 보내기",
+ "file": "patch-537.html.gz",
+ "sha256": "56fd5a28ea6e9c7671778f471f490359415debf829dc96892f82b362de312755",
+ "sig": "lO0HloD2P731eSarJ91JEk2kPSxXRkEi3KwX+qeA62RZto5oQ4Dzh+ydZmZebe+Shhu/pz4Odk8CIXwTacs4AQ==",
+ "notes": "새해 멘트를 더 자연스럽게",
  "core": {
   "ver": 40,
   "shell": 4,
