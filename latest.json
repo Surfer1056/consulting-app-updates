@@ -1,10 +1,10 @@
 {
- "ver": 531,
+ "ver": 532,
  "shell": 2,
- "file": "patch-531.html.gz",
- "sha256": "ded724c54aaf9a6aa33fabe563d18727de8ca455a108f42581dabbcb641888c5",
- "sig": "T9BsGqIDzETmjCjaS1pShw7dK2j+oCnyU5CP1JgkyOuZVkcdCOlM46BXiwP37++ihT9VzZY/BMYavMJM5MqfCg==",
- "notes": "병력 확인: 외래 진료비 100만원 이상(수술 가능성 높음)을 바로 보여 주고 '수술했음 / 수술 아님'으로 고객 확인 표시",
+ "file": "patch-532.html.gz",
+ "sha256": "dc045bb9b7f81b4f1e3b9b9d840fc738e15cdcdcf89529ca6470f7d537384e1b",
+ "sig": "0w2cGsdvCtAKBkRXy8tOPE8IsdBr+2jqF5Np8OL79wsA3OQGnqsxPTne0qq4UR+9D1Wpw/zbFlI/eRXU7kylAg==",
+ "notes": "카톡 자동 발송에 '매달 1일 인사' 추가: 새해 편지와 달마다 다른 인사 글, 매달 1일 알림",
  "core": {
   "ver": 39,
   "shell": 4,
