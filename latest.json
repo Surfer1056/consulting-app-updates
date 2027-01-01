@@ -1,10 +1,10 @@
 {
- "ver": 533,
+ "ver": 534,
  "shell": 2,
- "file": "patch-533.html.gz",
- "sha256": "1a951a46749478a54bbe476c95f1252afe9eea9b7b2133a2e5a7d691b9831955",
- "sig": "Noia27HhUh9heorFwkpnDd/cd242BtHnvhcnPpaSIJmoG+YRaksn7MZvFQnh2szmuiSmE6xRshmULseAAwc4Aw==",
- "notes": "매달 1일 인사를 편지 이미지로 보내기 (받는 분 이름이 들어간 편지지)",
+ "file": "patch-534.html.gz",
+ "sha256": "fd59d9217d2ca9bfa3e43f80f07d9aa7d79af8f6b95fb71922c0e9833726f5d2",
+ "sig": "GlQNS2bfA7IVWk5nuFrGC8ClAXXshiEoG5x5A61MtQ1lDP9qQM/b2ZoDin/WC3iMBUfX+IedVcsDMA7q08dQDw==",
+ "notes": "새해 멘트를 편지와 함께 보내기, 2~12월 인사 글을 새 말투로",
  "core": {
   "ver": 39,
   "shell": 4,
