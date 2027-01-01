@@ -1,10 +1,10 @@
 {
- "ver": 537,
+ "ver": 538,
  "shell": 2,
- "file": "patch-537.html.gz",
- "sha256": "56fd5a28ea6e9c7671778f471f490359415debf829dc96892f82b362de312755",
- "sig": "lO0HloD2P731eSarJ91JEk2kPSxXRkEi3KwX+qeA62RZto5oQ4Dzh+ydZmZebe+Shhu/pz4Odk8CIXwTacs4AQ==",
- "notes": "새해 멘트를 더 자연스럽게",
+ "file": "patch-538.html.gz",
+ "sha256": "532bddb80349935e30340a47522041ae0b482879dc2d8be905919ecbf92767ff",
+ "sig": "kcymeGeoiv0QgiM9zXT38Yhs/CTZzWoM0yVKoWqTKfwvYRlgvqg9AqHfySlOkmJgUgGlBAxfkX8mEooeiI7BAQ==",
+ "notes": "새해 멘트를 점잖게, 묶어 보내기 제외",
  "core": {
   "ver": 40,
   "shell": 4,
