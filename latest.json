@@ -1,16 +1,16 @@
 {
- "ver": 541,
+ "ver": 542,
  "shell": 2,
- "file": "patch-541.html.gz",
- "sha256": "492304e470a9e7d21e7988a075e9da605bc4c5aa018724c24b4bc22af587008a",
- "sig": "1SIAvoh+WqVjn7W1bFb8StzO/peZKgYKBzUXu0jW4IF62EFPQk8uKA4lVe0NgQB28xCZ1QXCk25DmvHWx77ICg==",
- "notes": "이미지 여러 장을 대화방에 끌어 놓아 한 번에 보내기",
+ "file": "patch-542.html.gz",
+ "sha256": "aaf84c07a750557292878064f7b28a6a44396846ec4a49a34c5ee3cea2ccb47c",
+ "sig": "P+vy6khRoSHNwmkzA/iUTxrYZ5JH1ruUMmHpCIkzcayG3TjDEcrOIIWFnm0jl1knNz+X2p4ftSsIdisdXx4lCw==",
+ "notes": "1일 인사: 바탕화면 폴더 이미지를 끌어 놓아 보내고, 이름 넣은 멘트 보내기",
  "core": {
-  "ver": 43,
+  "ver": 44,
   "shell": 4,
   "loader": 1,
-  "file": "core-43.json.gz",
-  "sha256": "3688fd56de7935910a463f1c88428c17ec8086ee44475520dd7e9d9526ba9cff",
-  "sig": "4TXDbisEc9PSfZUBWAG1y4+c8wDT/ycwPj801wzNYmkhSiRykKkQ/EsEMRH6O72Zat/7SRrqJnyrksUnTlIqBA=="
+  "file": "core-44.json.gz",
+  "sha256": "bbe3b706ba0f909dbba16944aae5e7970f40f1ec94f6339d84d988b96184b179",
+  "sig": "PO4U/D8UJAK7fYpwlKX9YtEceC6sa627NmkeAolNoa5vtH+sCeNJ+FMSy8q8g0thQCeeLPH6JqW/9AKjQbPjAg=="
  }
 }
