@@ -1,16 +1,16 @@
 {
- "ver": 535,
+ "ver": 536,
  "shell": 2,
- "file": "patch-535.html.gz",
- "sha256": "1618e37e7808e57aa565d7baee3df94ead0b92f5c01f7ff9741d4f53468e0642",
- "sig": "X+oLzMVZ5h/zxutAGf2dmrOmN44GwwQJrg0ctyM4bx9+u5lAqOeSIU9iI8/Su56R6DMU5hUmw+XXeL4RPGqqDg==",
- "notes": "매달 1일 인사에 내가 찍은 사진 넣기(작은 워터마크), 편지·사진·멘트 순서로 보내기",
+ "file": "patch-536.html.gz",
+ "sha256": "e95ac4634000668a5eb10fb1c415b7e27b28a4bfe46ec6a9c12893beade58560",
+ "sig": "5UfMaeLj79os1qMuqGrO01SjRGwK1MgmUR4JL9rRO2D8KPZGCLRIku4Cg9VGg3++JoQkV2te4iu8D0vuu+8QCw==",
+ "notes": "새해 멘트 수정, 편지와 사진을 한 번에 묶어 보내기",
  "core": {
-  "ver": 39,
+  "ver": 40,
   "shell": 4,
   "loader": 1,
-  "file": "core-39.json.gz",
-  "sha256": "0f12500db25266556da039fd44c7689ea7771b6affcad83a2881da6f7264d7bb",
-  "sig": "XUR5k4H6JT3f60QghI4MZt0b6mSJS9DNqF1vaO4fsuGfsHF2+juql8HKIIVDXyJFsK4SjR4wouOZayQhZGgzCg=="
+  "file": "core-40.json.gz",
+  "sha256": "5c49b39eef64efea34e9bca5851808d47bee23a65f05a499cf263d3d0407714e",
+  "sig": "zRr1zNtY5w8l2lvrvc54lRM/2shQ0c4ecBQhI+9txvOM7XlYp6d5072CWGI/lEvVw+hRU5Kijh6jqGygKFgPAA=="
  }
 }
