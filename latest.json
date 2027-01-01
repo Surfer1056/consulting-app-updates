@@ -1,16 +1,16 @@
 {
- "ver": 538,
+ "ver": 539,
  "shell": 2,
- "file": "patch-538.html.gz",
- "sha256": "532bddb80349935e30340a47522041ae0b482879dc2d8be905919ecbf92767ff",
- "sig": "kcymeGeoiv0QgiM9zXT38Yhs/CTZzWoM0yVKoWqTKfwvYRlgvqg9AqHfySlOkmJgUgGlBAxfkX8mEooeiI7BAQ==",
- "notes": "새해 멘트를 점잖게, 묶어 보내기 제외",
+ "file": "patch-539.html.gz",
+ "sha256": "247e9332f97c2c96db717ec76b258877f5154129f79f72b34f1dee7d8c2e8a79",
+ "sig": "mhJ88gxoHEjLYjuqxRNGd7WsdwcCPUh+LqAmwL2Lg3dp10QcNRP4rIFPrbsDI7vCEyYFcYbiFgJ5U6w56Ef/Bg==",
+ "notes": "편지를 모두 같은 이미지로, 사진과 함께 보내기, 멘트 첫 줄에 이름",
  "core": {
-  "ver": 40,
+  "ver": 41,
   "shell": 4,
   "loader": 1,
-  "file": "core-40.json.gz",
-  "sha256": "5c49b39eef64efea34e9bca5851808d47bee23a65f05a499cf263d3d0407714e",
-  "sig": "zRr1zNtY5w8l2lvrvc54lRM/2shQ0c4ecBQhI+9txvOM7XlYp6d5072CWGI/lEvVw+hRU5Kijh6jqGygKFgPAA=="
+  "file": "core-41.json.gz",
+  "sha256": "0a5a79d8629c376e065c3c1a2ea19984dc0d0238d72c6972616d2039d5e9ff6f",
+  "sig": "5IEZeQccHKDpBQPrcHnQvsTnYP860Alj0ygtFRrqoCld5dDECwJE2yd0fBR3mvw3TFbny2kBpY1UjhUzk7PABQ=="
  }
 }
