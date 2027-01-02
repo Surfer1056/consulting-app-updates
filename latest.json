@@ -1,10 +1,10 @@
 {
- "ver": 550,
+ "ver": 551,
  "shell": 2,
- "file": "patch-550.html.gz",
- "sha256": "aea7ad5d96cf9fc135dd4f9d463e3870e3fe4d9e4874f5b61e297e3719b13112",
- "sig": "rOKJO4H+iLn32nZpbczF8xyWalF8rC1s6IskrFyEjqNfognngCOto6mLYpawBsxSqmB88icH5EIPpGVu0uv7Cg==",
- "notes": "비교표: 해지하는 변액·저축이 있으면 전체 월 보험료로 비교하고 내역 표시",
+ "file": "patch-551.html.gz",
+ "sha256": "8160370688538db37114d3822b26131ffa23dfc30601f50119300c1a711ef563",
+ "sig": "D5TdyKa0GPswkj/AZ5hbBYQvSc80nOyjG9ZQYb09fWIAjU5YmgJdLqvM8SN500KtmfelNs4wGHzAZsUsLGijDw==",
+ "notes": "비교표: 표 위에 보험료 변경 전 → 후와 합계 표시",
  "core": {
   "ver": 45,
   "shell": 4,
