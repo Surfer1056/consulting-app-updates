@@ -1,10 +1,10 @@
 {
- "ver": 549,
+ "ver": 550,
  "shell": 2,
- "file": "patch-549.html.gz",
- "sha256": "007209ee95dc5cc16917b5fb772796b63e5d70b4c210e30cfd9fe329144acc5c",
- "sig": "7Lc7K30ZtBZwj2GV4igIY01LDtjHz2c5uwZCO0rWpZ8pFhGQAdaLxZVaTTRdY55B9s4rNac8lA7VyMEsqw5GCA==",
- "notes": "변액·상조 보험료를 연금&저축 보험료 칸에 이름과 함께 표시",
+ "file": "patch-550.html.gz",
+ "sha256": "aea7ad5d96cf9fc135dd4f9d463e3870e3fe4d9e4874f5b61e297e3719b13112",
+ "sig": "rOKJO4H+iLn32nZpbczF8xyWalF8rC1s6IskrFyEjqNfognngCOto6mLYpawBsxSqmB88icH5EIPpGVu0uv7Cg==",
+ "notes": "비교표: 해지하는 변액·저축이 있으면 전체 월 보험료로 비교하고 내역 표시",
  "core": {
   "ver": 45,
   "shell": 4,
