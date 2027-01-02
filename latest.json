@@ -1,16 +1,16 @@
 {
- "ver": 560,
+ "ver": 561,
  "shell": 2,
- "file": "patch-560.html.gz",
- "sha256": "cd0aa28aba605e09b3348d1da1c54bebf65f8f348783b2586ba50bffb869ebf0",
- "sig": "a3qo74NSgNjhHRU2PIbJbMwzOwPmMs0OYnc45lxQ0OW2jsg9P65tbYn7PGQa9Y6r5GYdi5/n+5uN2yci+HiyAA==",
- "notes": "간병인 보장 제목에서 181일 이상 문구 제거",
+ "file": "patch-561.html.gz",
+ "sha256": "09838e1f7f6320a2690cf46f80da09faba545ccc6ae257ad41532aca43b38da8",
+ "sig": "qJP1bZaaO7Xa6DwMivcFmfF0DOOcF6LfVFNiqGuOozDcCkQ04x5N8P9X6OJtLNlSA1UX9odh6pNYK2qScwpuBQ==",
+ "notes": "관리자: 사용 막기·풀기 추가",
  "core": {
-  "ver": 45,
+  "ver": 46,
   "shell": 4,
   "loader": 1,
-  "file": "core-45.json.gz",
-  "sha256": "4c4adda28b5d02de88114df7579a12bd5c70dabb7d3e10894b07a41634be77c0",
-  "sig": "5mFlaQmL5yDpsNnrrPH1Y2bOKWlciNxQl8qC6iMJom9zGu+Vg1QhNy97RWIw2cI6kDYCMX7R9Xzmfux5cm/iBg=="
+  "file": "core-46.json.gz",
+  "sha256": "0bf86031c77040cf0f1a8cbd673fe88f8f3f4aba5c7f3583b18f3031c2e1e0a8",
+  "sig": "tBuYM79OBtWyGyB2vTnSFIO6V71qN3TXfGWbiT1l+KiQk6r4T58t9ms6S40rG4uDAYIygeou4mndW6uDKdaBCw=="
  }
 }
