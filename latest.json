@@ -1,10 +1,10 @@
 {
- "ver": 558,
+ "ver": 559,
  "shell": 2,
- "file": "patch-558.html.gz",
- "sha256": "c7f81d7dc222c6142eb634bff863aac806371aae879634ca252b39207ede59ce",
- "sig": "RgMNokctZOZ5UgFZRiphnJQ+d0W2CoR6mpLPaPmwb76gX8Xj9esLOQlb/9Hd272wUmKgkdNy0cvteySvbmXuAA==",
- "notes": "비교표 증감 문구를 알기 쉽게 (주요치료비 추가, 신규 가입 금액)",
+ "file": "patch-559.html.gz",
+ "sha256": "90bca1f5d46720c2d8043fd0726f585d7ef6e9455ce182c92a4ae91dde0fe2e3",
+ "sig": "0HTDNTqp9l+SzPEBMJ6hikn8Onahf8N/zfEecrvMi0P+a3Kp6yijbBA5boms/T5tN42xI29uJNPBOeE9YhidCw==",
+ "notes": "보장 점수 계산 수정 (급성심근경색·뇌출혈 반영, 체증형 간병인 만점)",
  "core": {
   "ver": 45,
   "shell": 4,
