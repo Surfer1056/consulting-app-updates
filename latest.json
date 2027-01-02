@@ -1,10 +1,10 @@
 {
- "ver": 547,
+ "ver": 548,
  "shell": 2,
- "file": "patch-547.html.gz",
- "sha256": "1fe95b71b4a773cfb130c78c143d1e61f256bd78fdf66fe1d94e79660a2aa78a",
- "sig": "bQVVGCDy7L+wPyleEpCQZ6/r8e4IoZvNMtvgmZYOTjh1V6kHYVvct8N+FmP6dlSRZvb9ynMb2sB6Mwfy6luUCQ==",
- "notes": "인쇄용으로 나뉠 때 제목 옆에 1페이지·2페이지 표시",
+ "file": "patch-548.html.gz",
+ "sha256": "5c0cf12b5bc9ddaf2e434f200fc2972e766a49f923baf9be1cc7ab696f65b357",
+ "sig": "ATOYA1WYKn2ClC3l19c51/dSFnO9DO0I84Irc22R4gQhM8Oj8rIqGeP5DePvAdLrVdhbaMI4JPEzvPC5v1tQBA==",
+ "notes": "페이지 표시를 빨간색으로 · 미리보기 아래에서 직접 수정",
  "core": {
   "ver": 45,
   "shell": 4,
