@@ -1,10 +1,10 @@
 {
- "ver": 545,
+ "ver": 546,
  "shell": 2,
- "file": "patch-545.html.gz",
- "sha256": "f58b431c52526801b5e353132207a2a6bda61edfa8b4e316b89b02b8c5fe122d",
- "sig": "FJIbRC7CdGAfxKRo5rL03KwWGTkHx6wM5RQ2DANbA9LF8so8pUBqEYZTZYbMuEeGPie1S1piBDW+oZm8m8mOAQ==",
- "notes": "심평원 병력 수집: 보험 종류·조회기간이 보이게 스크롤을 내린 뒤 조회",
+ "file": "patch-546.html.gz",
+ "sha256": "543d21c422d045c3cab24ba32bbb446c092b414535e62654f6e530e3a7329ea9",
+ "sig": "VEjJ5p9DSmShfDjkMkaFlg/58m9PTWPq0Ci/UfGjlvVK/7i4RURonuVcR8HL9/uAq9bMsSdrfT01EXXg4GLCCg==",
+ "notes": "변경 바로 반영: 보장이 '원래 금액 → 바뀐 금액'으로 한 줄에 보임",
  "core": {
   "ver": 45,
   "shell": 4,
