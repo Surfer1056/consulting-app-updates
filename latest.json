@@ -1,10 +1,10 @@
 {
- "ver": 551,
+ "ver": 552,
  "shell": 2,
- "file": "patch-551.html.gz",
- "sha256": "8160370688538db37114d3822b26131ffa23dfc30601f50119300c1a711ef563",
- "sig": "D5TdyKa0GPswkj/AZ5hbBYQvSc80nOyjG9ZQYb09fWIAjU5YmgJdLqvM8SN500KtmfelNs4wGHzAZsUsLGijDw==",
- "notes": "비교표: 표 위에 보험료 변경 전 → 후와 합계 표시",
+ "file": "patch-552.html.gz",
+ "sha256": "f5e6a1870005d0004c86efe157be97d38c5318b4794a27380ac34def8cbe2c95",
+ "sig": "/LB/eMvDVQyuD9TulAI8NjIubYR0jtmCJZu2AN2nZAyBIzWPtI4tM1MTX1hW9NxGP+wFpTv/LYG/klN8PhrLDg==",
+ "notes": "날짜 문구가 이번 달로 자동 변경",
  "core": {
   "ver": 45,
   "shell": 4,
