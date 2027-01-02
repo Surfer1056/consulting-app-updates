@@ -1,10 +1,10 @@
 {
- "ver": 552,
+ "ver": 553,
  "shell": 2,
- "file": "patch-552.html.gz",
- "sha256": "f5e6a1870005d0004c86efe157be97d38c5318b4794a27380ac34def8cbe2c95",
- "sig": "/LB/eMvDVQyuD9TulAI8NjIubYR0jtmCJZu2AN2nZAyBIzWPtI4tM1MTX1hW9NxGP+wFpTv/LYG/klN8PhrLDg==",
- "notes": "날짜 문구가 이번 달로 자동 변경",
+ "file": "patch-553.html.gz",
+ "sha256": "3e6ccacdd0e27a3016385746d104881beed83666217b19899d961122f45de284",
+ "sig": "zqSN3yxK0vum+VxKeaYyegVxCGlJNuHDknSgNPc6iEl7fkzegu/d8Xr2RbyKyACz2XWEk1O69tnn7pAA7cP7Cg==",
+ "notes": "비교표 보험료 칸에서 '1년 ○○원' 삭제",
  "core": {
   "ver": 45,
   "shell": 4,
