@@ -1,10 +1,10 @@
 {
- "ver": 542,
+ "ver": 543,
  "shell": 2,
- "file": "patch-542.html.gz",
- "sha256": "aaf84c07a750557292878064f7b28a6a44396846ec4a49a34c5ee3cea2ccb47c",
- "sig": "P+vy6khRoSHNwmkzA/iUTxrYZ5JH1ruUMmHpCIkzcayG3TjDEcrOIIWFnm0jl1knNz+X2p4ftSsIdisdXx4lCw==",
- "notes": "1일 인사: 바탕화면 폴더 이미지를 끌어 놓아 보내고, 이름 넣은 멘트 보내기",
+ "file": "patch-543.html.gz",
+ "sha256": "e43859f4b626513d299d6ed641438e764b9c91e7f91f31e978ab9ca42e61680d",
+ "sig": "bnvUplmw6sEILlThlhall4MKpMVzOsbg49giHbiSneYTpQO4SbwjkG7qmLba7AFUlZHpagof7bUmdCrM0Dv+Aw==",
+ "notes": "대면 상담: 변경 권장을 누르면 보험료·보장이 바로 바뀌는 켜기/끄기",
  "core": {
   "ver": 44,
   "shell": 4,
