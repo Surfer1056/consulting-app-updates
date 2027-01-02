@@ -1,16 +1,16 @@
 {
- "ver": 544,
+ "ver": 545,
  "shell": 2,
- "file": "patch-544.html.gz",
+ "file": "patch-545.html.gz",
  "sha256": "f58b431c52526801b5e353132207a2a6bda61edfa8b4e316b89b02b8c5fe122d",
- "sig": "Dm5QHZeD5jVttwI1isNUArqqzqzFtti2pjEIY5ozO2VxnJFa6kxos2q2dJtpzUKWnmUnn45Rud4X8W3ARLFHDA==",
- "notes": "'변경 바로 반영' 단추 이름에서 '대면 상담' 뺌",
+ "sig": "FJIbRC7CdGAfxKRo5rL03KwWGTkHx6wM5RQ2DANbA9LF8so8pUBqEYZTZYbMuEeGPie1S1piBDW+oZm8m8mOAQ==",
+ "notes": "심평원 병력 수집: 보험 종류·조회기간이 보이게 스크롤을 내린 뒤 조회",
  "core": {
-  "ver": 44,
+  "ver": 45,
   "shell": 4,
   "loader": 1,
-  "file": "core-44.json.gz",
-  "sha256": "bbe3b706ba0f909dbba16944aae5e7970f40f1ec94f6339d84d988b96184b179",
-  "sig": "PO4U/D8UJAK7fYpwlKX9YtEceC6sa627NmkeAolNoa5vtH+sCeNJ+FMSy8q8g0thQCeeLPH6JqW/9AKjQbPjAg=="
+  "file": "core-45.json.gz",
+  "sha256": "4c4adda28b5d02de88114df7579a12bd5c70dabb7d3e10894b07a41634be77c0",
+  "sig": "5mFlaQmL5yDpsNnrrPH1Y2bOKWlciNxQl8qC6iMJom9zGu+Vg1QhNy97RWIw2cI6kDYCMX7R9Xzmfux5cm/iBg=="
  }
 }
