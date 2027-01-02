@@ -1,10 +1,10 @@
 {
- "ver": 556,
+ "ver": 557,
  "shell": 2,
- "file": "patch-556.html.gz",
- "sha256": "53c6366598e6ae8c20e5977b431b8f6a8776c8ea940d3c96f27c3ec0176dcc8d",
- "sig": "d1WkWU1wEPmbBc69GpBi7fyqaeOQphGUWQy3gCmKNFxWKqgBCAdveUkdJZ++7LrH3qpZwmd9Kq9dUKlbk9wJBA==",
- "notes": "해지 후 보험료: 남는 보험 이름과 줄어든 금액 표시",
+ "file": "patch-557.html.gz",
+ "sha256": "70bab8aac5708d42c61668a80cef1fd83c1489200eae7e79c00116d6f3aa6e32",
+ "sig": "yrs2sBAj2EjuZIdh7EP9Fzx2ZG2VtUVlmzJOtmApxU5FChxev8MMOQeRrVGeMSiFtOCxQYAuJBxOosVzpbMhBA==",
+ "notes": "산정특례 진단비를 뇌혈관·허혈심장 치료비에서 뺌",
  "core": {
   "ver": 45,
   "shell": 4,
