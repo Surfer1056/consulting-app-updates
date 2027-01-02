@@ -1,10 +1,10 @@
 {
- "ver": 543,
+ "ver": 544,
  "shell": 2,
- "file": "patch-543.html.gz",
- "sha256": "e43859f4b626513d299d6ed641438e764b9c91e7f91f31e978ab9ca42e61680d",
- "sig": "bnvUplmw6sEILlThlhall4MKpMVzOsbg49giHbiSneYTpQO4SbwjkG7qmLba7AFUlZHpagof7bUmdCrM0Dv+Aw==",
- "notes": "대면 상담: 변경 권장을 누르면 보험료·보장이 바로 바뀌는 켜기/끄기",
+ "file": "patch-544.html.gz",
+ "sha256": "f58b431c52526801b5e353132207a2a6bda61edfa8b4e316b89b02b8c5fe122d",
+ "sig": "Dm5QHZeD5jVttwI1isNUArqqzqzFtti2pjEIY5ozO2VxnJFa6kxos2q2dJtpzUKWnmUnn45Rud4X8W3ARLFHDA==",
+ "notes": "'변경 바로 반영' 단추 이름에서 '대면 상담' 뺌",
  "core": {
   "ver": 44,
   "shell": 4,
