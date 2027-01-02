@@ -1,10 +1,10 @@
 {
- "ver": 554,
+ "ver": 555,
  "shell": 2,
- "file": "patch-554.html.gz",
- "sha256": "40b6e442cac3467c16c6cfea3fc9524465cd6e1bbfa6b60077cb5e50afea34ae",
- "sig": "BqCYovNuLDQcE+U6rfBgq64gYN9RaJcTnhNo7JE2oX2MuoHsOobhvEnMh4RFLTXc6i3hnC5xfu6cAKCTTuNMAA==",
- "notes": "계약 순서 옮기기가 늘 반영되고, 옮긴 순서가 고객별로 저장됨",
+ "file": "patch-555.html.gz",
+ "sha256": "52960e6e75d751e649ddad3c31ebe9d4fc9b27840303b516fe3a5d2159add00d",
+ "sig": "D1QFYcdkVIflTaqILRmfQD3axTO5eA4RVJKpqL0p1y5ErBEM9YgnMNkE6GEu0wuofeoC0sCtkNaEDuPBynbNAQ==",
+ "notes": "설계안 보험사 이름 가리기 (토스 추천 보험사로 표시)",
  "core": {
   "ver": 45,
   "shell": 4,
