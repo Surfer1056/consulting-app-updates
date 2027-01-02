@@ -1,10 +1,10 @@
 {
- "ver": 553,
+ "ver": 554,
  "shell": 2,
- "file": "patch-553.html.gz",
- "sha256": "3e6ccacdd0e27a3016385746d104881beed83666217b19899d961122f45de284",
- "sig": "zqSN3yxK0vum+VxKeaYyegVxCGlJNuHDknSgNPc6iEl7fkzegu/d8Xr2RbyKyACz2XWEk1O69tnn7pAA7cP7Cg==",
- "notes": "비교표 보험료 칸에서 '1년 ○○원' 삭제",
+ "file": "patch-554.html.gz",
+ "sha256": "40b6e442cac3467c16c6cfea3fc9524465cd6e1bbfa6b60077cb5e50afea34ae",
+ "sig": "BqCYovNuLDQcE+U6rfBgq64gYN9RaJcTnhNo7JE2oX2MuoHsOobhvEnMh4RFLTXc6i3hnC5xfu6cAKCTTuNMAA==",
+ "notes": "계약 순서 옮기기가 늘 반영되고, 옮긴 순서가 고객별로 저장됨",
  "core": {
   "ver": 45,
   "shell": 4,
