@@ -1,10 +1,10 @@
 {
- "ver": 557,
+ "ver": 558,
  "shell": 2,
- "file": "patch-557.html.gz",
- "sha256": "70bab8aac5708d42c61668a80cef1fd83c1489200eae7e79c00116d6f3aa6e32",
- "sig": "yrs2sBAj2EjuZIdh7EP9Fzx2ZG2VtUVlmzJOtmApxU5FChxev8MMOQeRrVGeMSiFtOCxQYAuJBxOosVzpbMhBA==",
- "notes": "산정특례 진단비를 뇌혈관·허혈심장 치료비에서 뺌",
+ "file": "patch-558.html.gz",
+ "sha256": "c7f81d7dc222c6142eb634bff863aac806371aae879634ca252b39207ede59ce",
+ "sig": "RgMNokctZOZ5UgFZRiphnJQ+d0W2CoR6mpLPaPmwb76gX8Xj9esLOQlb/9Hd272wUmKgkdNy0cvteySvbmXuAA==",
+ "notes": "비교표 증감 문구를 알기 쉽게 (주요치료비 추가, 신규 가입 금액)",
  "core": {
   "ver": 45,
   "shell": 4,
