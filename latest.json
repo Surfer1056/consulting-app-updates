@@ -1,10 +1,10 @@
 {
- "ver": 546,
+ "ver": 547,
  "shell": 2,
- "file": "patch-546.html.gz",
- "sha256": "543d21c422d045c3cab24ba32bbb446c092b414535e62654f6e530e3a7329ea9",
- "sig": "VEjJ5p9DSmShfDjkMkaFlg/58m9PTWPq0Ci/UfGjlvVK/7i4RURonuVcR8HL9/uAq9bMsSdrfT01EXXg4GLCCg==",
- "notes": "변경 바로 반영: 보장이 '원래 금액 → 바뀐 금액'으로 한 줄에 보임",
+ "file": "patch-547.html.gz",
+ "sha256": "1fe95b71b4a773cfb130c78c143d1e61f256bd78fdf66fe1d94e79660a2aa78a",
+ "sig": "bQVVGCDy7L+wPyleEpCQZ6/r8e4IoZvNMtvgmZYOTjh1V6kHYVvct8N+FmP6dlSRZvb9ynMb2sB6Mwfy6luUCQ==",
+ "notes": "인쇄용으로 나뉠 때 제목 옆에 1페이지·2페이지 표시",
  "core": {
   "ver": 45,
   "shell": 4,
