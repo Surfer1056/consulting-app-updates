@@ -1,10 +1,10 @@
 {
- "ver": 555,
+ "ver": 556,
  "shell": 2,
- "file": "patch-555.html.gz",
- "sha256": "52960e6e75d751e649ddad3c31ebe9d4fc9b27840303b516fe3a5d2159add00d",
- "sig": "D1QFYcdkVIflTaqILRmfQD3axTO5eA4RVJKpqL0p1y5ErBEM9YgnMNkE6GEu0wuofeoC0sCtkNaEDuPBynbNAQ==",
- "notes": "설계안 보험사 이름 가리기 (토스 추천 보험사로 표시)",
+ "file": "patch-556.html.gz",
+ "sha256": "53c6366598e6ae8c20e5977b431b8f6a8776c8ea940d3c96f27c3ec0176dcc8d",
+ "sig": "d1WkWU1wEPmbBc69GpBi7fyqaeOQphGUWQy3gCmKNFxWKqgBCAdveUkdJZ++7LrH3qpZwmd9Kq9dUKlbk9wJBA==",
+ "notes": "해지 후 보험료: 남는 보험 이름과 줄어든 금액 표시",
  "core": {
   "ver": 45,
   "shell": 4,
