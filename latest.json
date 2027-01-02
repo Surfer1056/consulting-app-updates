@@ -1,10 +1,10 @@
 {
- "ver": 561,
+ "ver": 562,
  "shell": 2,
- "file": "patch-561.html.gz",
- "sha256": "09838e1f7f6320a2690cf46f80da09faba545ccc6ae257ad41532aca43b38da8",
- "sig": "qJP1bZaaO7Xa6DwMivcFmfF0DOOcF6LfVFNiqGuOozDcCkQ04x5N8P9X6OJtLNlSA1UX9odh6pNYK2qScwpuBQ==",
- "notes": "관리자: 사용 막기·풀기 추가",
+ "file": "patch-562.html.gz",
+ "sha256": "54b21b51ee19252e042e69d8cfd28a3fe6ab54cd2fdd53c7d973ea222d3e8bd2",
+ "sig": "G+//MPbbpzfIFyMp2sbdaXzKLdalcEtIQaYGy0byh5GUa+sypB/D4pEKI68q7i2clplMqI/X32oExMWXXQbEDg==",
+ "notes": "화면을 처음 쓰는 분도 알기 쉽게 정리했어요\n· 왼쪽 메뉴는 지금 쓰는 기능만 펼쳐져서 한눈에 보여요\n· 자료를 넣기 전에는 아직 쓸 수 없는 칸이 안 보여요\n· 오른쪽 위 [사용법]을 누르면 그 화면 순서를 짧게 알려 줘요\n· 긴 설명은 접어 뒀어요 (기능은 그대로예요)",
  "core": {
   "ver": 46,
   "shell": 4,
