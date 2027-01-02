@@ -1,10 +1,10 @@
 {
- "ver": 548,
+ "ver": 549,
  "shell": 2,
- "file": "patch-548.html.gz",
- "sha256": "5c0cf12b5bc9ddaf2e434f200fc2972e766a49f923baf9be1cc7ab696f65b357",
- "sig": "ATOYA1WYKn2ClC3l19c51/dSFnO9DO0I84Irc22R4gQhM8Oj8rIqGeP5DePvAdLrVdhbaMI4JPEzvPC5v1tQBA==",
- "notes": "페이지 표시를 빨간색으로 · 미리보기 아래에서 직접 수정",
+ "file": "patch-549.html.gz",
+ "sha256": "007209ee95dc5cc16917b5fb772796b63e5d70b4c210e30cfd9fe329144acc5c",
+ "sig": "7Lc7K30ZtBZwj2GV4igIY01LDtjHz2c5uwZCO0rWpZ8pFhGQAdaLxZVaTTRdY55B9s4rNac8lA7VyMEsqw5GCA==",
+ "notes": "변액·상조 보험료를 연금&저축 보험료 칸에 이름과 함께 표시",
  "core": {
   "ver": 45,
   "shell": 4,
